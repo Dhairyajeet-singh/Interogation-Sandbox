@@ -1,0 +1,704 @@
+{
+  "rows": [
+    {
+      "case_id": "offline_8_100",
+      "n_suspects": 2,
+      "shared_tokens": 136,
+      "forked_prefill": 257,
+      "naive_prefill": 393,
+      "saved": 136,
+      "saved_pct": 34.60559796437659,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_100",
+      "n_suspects": 3,
+      "shared_tokens": 136,
+      "forked_prefill": 335,
+      "naive_prefill": 607,
+      "saved": 272,
+      "saved_pct": 44.81054365733114,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_100",
+      "n_suspects": 4,
+      "shared_tokens": 136,
+      "forked_prefill": 398,
+      "naive_prefill": 806,
+      "saved": 408,
+      "saved_pct": 50.62034739454094,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_100",
+      "n_suspects": 5,
+      "shared_tokens": 136,
+      "forked_prefill": 460,
+      "naive_prefill": 1004,
+      "saved": 544,
+      "saved_pct": 54.18326693227092,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_100",
+      "n_suspects": 6,
+      "shared_tokens": 136,
+      "forked_prefill": 518,
+      "naive_prefill": 1198,
+      "saved": 680,
+      "saved_pct": 56.76126878130217,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_100",
+      "n_suspects": 7,
+      "shared_tokens": 136,
+      "forked_prefill": 579,
+      "naive_prefill": 1395,
+      "saved": 816,
+      "saved_pct": 58.494623655913976,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_100",
+      "n_suspects": 8,
+      "shared_tokens": 136,
+      "forked_prefill": 639,
+      "naive_prefill": 1591,
+      "saved": 952,
+      "saved_pct": 59.83658076681333,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_101",
+      "n_suspects": 2,
+      "shared_tokens": 136,
+      "forked_prefill": 257,
+      "naive_prefill": 393,
+      "saved": 136,
+      "saved_pct": 34.60559796437659,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_101",
+      "n_suspects": 3,
+      "shared_tokens": 136,
+      "forked_prefill": 317,
+      "naive_prefill": 589,
+      "saved": 272,
+      "saved_pct": 46.17996604414262,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_101",
+      "n_suspects": 4,
+      "shared_tokens": 136,
+      "forked_prefill": 398,
+      "naive_prefill": 806,
+      "saved": 408,
+      "saved_pct": 50.62034739454094,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_101",
+      "n_suspects": 5,
+      "shared_tokens": 136,
+      "forked_prefill": 460,
+      "naive_prefill": 1004,
+      "saved": 544,
+      "saved_pct": 54.18326693227092,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_101",
+      "n_suspects": 6,
+      "shared_tokens": 136,
+      "forked_prefill": 518,
+      "naive_prefill": 1198,
+      "saved": 680,
+      "saved_pct": 56.76126878130217,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_101",
+      "n_suspects": 7,
+      "shared_tokens": 136,
+      "forked_prefill": 579,
+      "naive_prefill": 1395,
+      "saved": 816,
+      "saved_pct": 58.494623655913976,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_101",
+      "n_suspects": 8,
+      "shared_tokens": 136,
+      "forked_prefill": 639,
+      "naive_prefill": 1591,
+      "saved": 952,
+      "saved_pct": 59.83658076681333,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_102",
+      "n_suspects": 2,
+      "shared_tokens": 136,
+      "forked_prefill": 257,
+      "naive_prefill": 393,
+      "saved": 136,
+      "saved_pct": 34.60559796437659,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_102",
+      "n_suspects": 3,
+      "shared_tokens": 136,
+      "forked_prefill": 335,
+      "naive_prefill": 607,
+      "saved": 272,
+      "saved_pct": 44.81054365733114,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_102",
+      "n_suspects": 4,
+      "shared_tokens": 136,
+      "forked_prefill": 398,
+      "naive_prefill": 806,
+      "saved": 408,
+      "saved_pct": 50.62034739454094,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_102",
+      "n_suspects": 5,
+      "shared_tokens": 136,
+      "forked_prefill": 460,
+      "naive_prefill": 1004,
+      "saved": 544,
+      "saved_pct": 54.18326693227092,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_102",
+      "n_suspects": 6,
+      "shared_tokens": 136,
+      "forked_prefill": 518,
+      "naive_prefill": 1198,
+      "saved": 680,
+      "saved_pct": 56.76126878130217,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_102",
+      "n_suspects": 7,
+      "shared_tokens": 136,
+      "forked_prefill": 579,
+      "naive_prefill": 1395,
+      "saved": 816,
+      "saved_pct": 58.494623655913976,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_102",
+      "n_suspects": 8,
+      "shared_tokens": 136,
+      "forked_prefill": 639,
+      "naive_prefill": 1591,
+      "saved": 952,
+      "saved_pct": 59.83658076681333,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_103",
+      "n_suspects": 2,
+      "shared_tokens": 136,
+      "forked_prefill": 257,
+      "naive_prefill": 393,
+      "saved": 136,
+      "saved_pct": 34.60559796437659,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_103",
+      "n_suspects": 3,
+      "shared_tokens": 136,
+      "forked_prefill": 317,
+      "naive_prefill": 589,
+      "saved": 272,
+      "saved_pct": 46.17996604414262,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_103",
+      "n_suspects": 4,
+      "shared_tokens": 136,
+      "forked_prefill": 380,
+      "naive_prefill": 788,
+      "saved": 408,
+      "saved_pct": 51.776649746192895,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_103",
+      "n_suspects": 5,
+      "shared_tokens": 136,
+      "forked_prefill": 442,
+      "naive_prefill": 986,
+      "saved": 544,
+      "saved_pct": 55.172413793103445,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_103",
+      "n_suspects": 6,
+      "shared_tokens": 136,
+      "forked_prefill": 500,
+      "naive_prefill": 1180,
+      "saved": 680,
+      "saved_pct": 57.6271186440678,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_103",
+      "n_suspects": 7,
+      "shared_tokens": 136,
+      "forked_prefill": 561,
+      "naive_prefill": 1377,
+      "saved": 816,
+      "saved_pct": 59.25925925925926,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_103",
+      "n_suspects": 8,
+      "shared_tokens": 136,
+      "forked_prefill": 638,
+      "naive_prefill": 1590,
+      "saved": 952,
+      "saved_pct": 59.874213836477985,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_104",
+      "n_suspects": 2,
+      "shared_tokens": 136,
+      "forked_prefill": 275,
+      "naive_prefill": 411,
+      "saved": 136,
+      "saved_pct": 33.09002433090024,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_104",
+      "n_suspects": 3,
+      "shared_tokens": 136,
+      "forked_prefill": 335,
+      "naive_prefill": 607,
+      "saved": 272,
+      "saved_pct": 44.81054365733114,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_104",
+      "n_suspects": 4,
+      "shared_tokens": 136,
+      "forked_prefill": 398,
+      "naive_prefill": 806,
+      "saved": 408,
+      "saved_pct": 50.62034739454094,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_104",
+      "n_suspects": 5,
+      "shared_tokens": 136,
+      "forked_prefill": 460,
+      "naive_prefill": 1004,
+      "saved": 544,
+      "saved_pct": 54.18326693227092,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_104",
+      "n_suspects": 6,
+      "shared_tokens": 136,
+      "forked_prefill": 518,
+      "naive_prefill": 1198,
+      "saved": 680,
+      "saved_pct": 56.76126878130217,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_104",
+      "n_suspects": 7,
+      "shared_tokens": 136,
+      "forked_prefill": 579,
+      "naive_prefill": 1395,
+      "saved": 816,
+      "saved_pct": 58.494623655913976,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_104",
+      "n_suspects": 8,
+      "shared_tokens": 136,
+      "forked_prefill": 639,
+      "naive_prefill": 1591,
+      "saved": 952,
+      "saved_pct": 59.83658076681333,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_105",
+      "n_suspects": 2,
+      "shared_tokens": 136,
+      "forked_prefill": 257,
+      "naive_prefill": 393,
+      "saved": 136,
+      "saved_pct": 34.60559796437659,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_105",
+      "n_suspects": 3,
+      "shared_tokens": 136,
+      "forked_prefill": 317,
+      "naive_prefill": 589,
+      "saved": 272,
+      "saved_pct": 46.17996604414262,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_105",
+      "n_suspects": 4,
+      "shared_tokens": 136,
+      "forked_prefill": 380,
+      "naive_prefill": 788,
+      "saved": 408,
+      "saved_pct": 51.776649746192895,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_105",
+      "n_suspects": 5,
+      "shared_tokens": 136,
+      "forked_prefill": 442,
+      "naive_prefill": 986,
+      "saved": 544,
+      "saved_pct": 55.172413793103445,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_105",
+      "n_suspects": 6,
+      "shared_tokens": 136,
+      "forked_prefill": 517,
+      "naive_prefill": 1197,
+      "saved": 680,
+      "saved_pct": 56.808688387635755,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_105",
+      "n_suspects": 7,
+      "shared_tokens": 136,
+      "forked_prefill": 578,
+      "naive_prefill": 1394,
+      "saved": 816,
+      "saved_pct": 58.53658536585366,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_105",
+      "n_suspects": 8,
+      "shared_tokens": 136,
+      "forked_prefill": 638,
+      "naive_prefill": 1590,
+      "saved": 952,
+      "saved_pct": 59.874213836477985,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_106",
+      "n_suspects": 2,
+      "shared_tokens": 136,
+      "forked_prefill": 257,
+      "naive_prefill": 393,
+      "saved": 136,
+      "saved_pct": 34.60559796437659,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_106",
+      "n_suspects": 3,
+      "shared_tokens": 136,
+      "forked_prefill": 317,
+      "naive_prefill": 589,
+      "saved": 272,
+      "saved_pct": 46.17996604414262,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_106",
+      "n_suspects": 4,
+      "shared_tokens": 136,
+      "forked_prefill": 380,
+      "naive_prefill": 788,
+      "saved": 408,
+      "saved_pct": 51.776649746192895,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_106",
+      "n_suspects": 5,
+      "shared_tokens": 136,
+      "forked_prefill": 442,
+      "naive_prefill": 986,
+      "saved": 544,
+      "saved_pct": 55.172413793103445,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_106",
+      "n_suspects": 6,
+      "shared_tokens": 136,
+      "forked_prefill": 500,
+      "naive_prefill": 1180,
+      "saved": 680,
+      "saved_pct": 57.6271186440678,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_106",
+      "n_suspects": 7,
+      "shared_tokens": 136,
+      "forked_prefill": 561,
+      "naive_prefill": 1377,
+      "saved": 816,
+      "saved_pct": 59.25925925925926,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_106",
+      "n_suspects": 8,
+      "shared_tokens": 136,
+      "forked_prefill": 638,
+      "naive_prefill": 1590,
+      "saved": 952,
+      "saved_pct": 59.874213836477985,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_107",
+      "n_suspects": 2,
+      "shared_tokens": 136,
+      "forked_prefill": 257,
+      "naive_prefill": 393,
+      "saved": 136,
+      "saved_pct": 34.60559796437659,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_107",
+      "n_suspects": 3,
+      "shared_tokens": 136,
+      "forked_prefill": 317,
+      "naive_prefill": 589,
+      "saved": 272,
+      "saved_pct": 46.17996604414262,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_107",
+      "n_suspects": 4,
+      "shared_tokens": 136,
+      "forked_prefill": 398,
+      "naive_prefill": 806,
+      "saved": 408,
+      "saved_pct": 50.62034739454094,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_107",
+      "n_suspects": 5,
+      "shared_tokens": 136,
+      "forked_prefill": 460,
+      "naive_prefill": 1004,
+      "saved": 544,
+      "saved_pct": 54.18326693227092,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_107",
+      "n_suspects": 6,
+      "shared_tokens": 136,
+      "forked_prefill": 518,
+      "naive_prefill": 1198,
+      "saved": 680,
+      "saved_pct": 56.76126878130217,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_107",
+      "n_suspects": 7,
+      "shared_tokens": 136,
+      "forked_prefill": 579,
+      "naive_prefill": 1395,
+      "saved": 816,
+      "saved_pct": 58.494623655913976,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_107",
+      "n_suspects": 8,
+      "shared_tokens": 136,
+      "forked_prefill": 639,
+      "naive_prefill": 1591,
+      "saved": 952,
+      "saved_pct": 59.83658076681333,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_108",
+      "n_suspects": 2,
+      "shared_tokens": 136,
+      "forked_prefill": 257,
+      "naive_prefill": 393,
+      "saved": 136,
+      "saved_pct": 34.60559796437659,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_108",
+      "n_suspects": 3,
+      "shared_tokens": 136,
+      "forked_prefill": 335,
+      "naive_prefill": 607,
+      "saved": 272,
+      "saved_pct": 44.81054365733114,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_108",
+      "n_suspects": 4,
+      "shared_tokens": 136,
+      "forked_prefill": 398,
+      "naive_prefill": 806,
+      "saved": 408,
+      "saved_pct": 50.62034739454094,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_108",
+      "n_suspects": 5,
+      "shared_tokens": 136,
+      "forked_prefill": 460,
+      "naive_prefill": 1004,
+      "saved": 544,
+      "saved_pct": 54.18326693227092,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_108",
+      "n_suspects": 6,
+      "shared_tokens": 136,
+      "forked_prefill": 518,
+      "naive_prefill": 1198,
+      "saved": 680,
+      "saved_pct": 56.76126878130217,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_108",
+      "n_suspects": 7,
+      "shared_tokens": 136,
+      "forked_prefill": 579,
+      "naive_prefill": 1395,
+      "saved": 816,
+      "saved_pct": 58.494623655913976,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_108",
+      "n_suspects": 8,
+      "shared_tokens": 136,
+      "forked_prefill": 639,
+      "naive_prefill": 1591,
+      "saved": 952,
+      "saved_pct": 59.83658076681333,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_109",
+      "n_suspects": 2,
+      "shared_tokens": 136,
+      "forked_prefill": 257,
+      "naive_prefill": 393,
+      "saved": 136,
+      "saved_pct": 34.60559796437659,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_109",
+      "n_suspects": 3,
+      "shared_tokens": 136,
+      "forked_prefill": 317,
+      "naive_prefill": 589,
+      "saved": 272,
+      "saved_pct": 46.17996604414262,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_109",
+      "n_suspects": 4,
+      "shared_tokens": 136,
+      "forked_prefill": 380,
+      "naive_prefill": 788,
+      "saved": 408,
+      "saved_pct": 51.776649746192895,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_109",
+      "n_suspects": 5,
+      "shared_tokens": 136,
+      "forked_prefill": 459,
+      "naive_prefill": 1003,
+      "saved": 544,
+      "saved_pct": 54.23728813559322,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_109",
+      "n_suspects": 6,
+      "shared_tokens": 136,
+      "forked_prefill": 517,
+      "naive_prefill": 1197,
+      "saved": 680,
+      "saved_pct": 56.808688387635755,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_109",
+      "n_suspects": 7,
+      "shared_tokens": 136,
+      "forked_prefill": 578,
+      "naive_prefill": 1394,
+      "saved": 816,
+      "saved_pct": 58.53658536585366,
+      "bytes_per_token": 24576.0
+    },
+    {
+      "case_id": "offline_8_109",
+      "n_suspects": 8,
+      "shared_tokens": 136,
+      "forked_prefill": 638,
+      "naive_prefill": 1590,
+      "saved": 952,
+      "saved_pct": 59.874213836477985,
+      "bytes_per_token": 24576.0
+    }
+  ]
+}

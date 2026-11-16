@@ -296,7 +296,8 @@ class World:
 
         violations = sorted(self.checker.violations(answer, s.knows))
         return {"contradiction": note, "new_facts": new,
-                "violations": violations}
+                "violations": violations,
+                "model_error": getattr(s, "last_error", None)}
 
 
 WORLD: World | None = None

@@ -1,0 +1,415 @@
+{
+  "case_id": "gullhaven_light_murder",
+  "title": "The Lamp Room at Gullhaven Light",
+  "culprit": "cormac",
+  "crime_scene": "loc_lamp_room",
+  "crime_window": {
+    "from": "21:00",
+    "to": "22:00"
+  },
+  "public_brief": "Gullhaven Light stands on a tidal island joined to the mainland by a causeway that floods for eighty minutes either side of high water. Last night Alaric Quist, the last keeper of the light and now its curator, was found dead in the lamp room, struck down with a brass sounding weight from his own display case. The causeway was under water from 20:55 until 22:15, so nobody could come or go, and the three people on the island are the only possible suspects. You are being questioned by a detective. Answer only from what you personally know. Never invent facts. Keep every answer to one or two short sentences, in character.",
+  "entities": {
+    "loc_lamp_room": {
+      "type": "place",
+      "text": "The glass-walled lamp room at the top of Gullhaven tower, reached by a single spiral stair, where Quist's body was found.",
+      "aliases": [
+        "the lamp room",
+        "the lantern room",
+        "the top of the tower",
+        "the lamp chamber"
+      ]
+    },
+    "loc_museum_hall": {
+      "type": "place",
+      "text": "The ground floor of the tower, fitted out as the Gullhaven Light museum.",
+      "aliases": [
+        "the museum hall",
+        "the exhibit hall",
+        "the ground floor of the tower",
+        "the old keeper's quarters"
+      ]
+    },
+    "loc_boathouse": {
+      "type": "place",
+      "text": "The boat shed on the slipway, where the island's tender is kept and the nets are mended.",
+      "aliases": [
+        "the boathouse",
+        "the boat shed",
+        "the slipway shed",
+        "the shed by the landing"
+      ]
+    },
+    "loc_fog_shed": {
+      "type": "place",
+      "text": "The disused fog-signal shed on the path above the landing, used for storing crates and spare gear.",
+      "aliases": [
+        "the fog-signal shed",
+        "the fog shed",
+        "the signal shed",
+        "the shed on the fog path"
+      ]
+    },
+    "loc_causeway": {
+      "type": "place",
+      "text": "The tidal road linking the island to the mainland, under water for eighty minutes either side of high water.",
+      "aliases": [
+        "the causeway",
+        "the tidal road",
+        "the crossing",
+        "the flooded road"
+      ]
+    },
+    "ev_sounding_weight": {
+      "type": "evidence",
+      "text": "A two-kilo brass sounding weight taken from the museum display, wiped clean but with dried blood caught under its shackle.",
+      "aliases": [
+        "the brass sounding weight",
+        "the sounding weight",
+        "the brass weight",
+        "the murder weapon"
+      ]
+    },
+    "ev_tide_table": {
+      "type": "evidence",
+      "text": "The printed tide table for the night, showing the causeway under water from 20:55 to 22:15.",
+      "aliases": [
+        "the tide table",
+        "the tide chart",
+        "the printed tide times",
+        "the tide sheet"
+      ]
+    },
+    "ev_radio_log": {
+      "type": "evidence",
+      "text": "The station's radio telephone log, recording Quist's 21:02 weather report and Cormac's 22:24 call for help, both made from the lamp room set.",
+      "aliases": [
+        "the radio log",
+        "the radio telephone log",
+        "the coastguard log",
+        "the station's radio record"
+      ]
+    },
+    "ev_stair_prints": {
+      "type": "evidence",
+      "text": "Wet prints on the lamp-room stair carrying a diamond hobnail pattern and a size eleven tread, still visible past the turn.",
+      "aliases": [
+        "the boot prints",
+        "the wet prints on the stair",
+        "the hobnailed prints",
+        "the size eleven prints"
+      ]
+    },
+    "ev_boots": {
+      "type": "evidence",
+      "text": "A pair of size eleven boots with diamond hobnails, scrubbed and drying behind the boathouse stove, still damp inside.",
+      "aliases": [
+        "the boots",
+        "the scrubbed boots",
+        "the boots behind the stove",
+        "the size eleven boots"
+      ]
+    },
+    "ev_webcam": {
+      "type": "evidence",
+      "text": "The mainland harbour webcam, which streams all night, recorded a torch beam on the fog-shed path at 20:47.",
+      "aliases": [
+        "the harbour webcam",
+        "the webcam on the quay",
+        "the harbour camera",
+        "the streaming camera"
+      ]
+    },
+    "ev_crate": {
+      "type": "evidence",
+      "text": "A wooden crate in the fog-signal shed stencilled 'Hold for R. Ashcombe, Boston' and packed with objects still bearing museum inventory tags.",
+      "aliases": [
+        "the crate",
+        "the shipping crate",
+        "the box in the fog shed",
+        "the Boston crate"
+      ]
+    },
+    "ev_call_log": {
+      "type": "evidence",
+      "text": "A printed telephone record showing eleven calls from the Atlantic Ledger news desk to the island in the six weeks before the death.",
+      "aliases": [
+        "the call record",
+        "the printed call log",
+        "the phone record",
+        "the newspaper's calls"
+      ]
+    },
+    "ev_press_pass": {
+      "type": "evidence",
+      "text": "A laminated Atlantic Ledger press pass in Priya's name, sewn into the lining of her satchel.",
+      "aliases": [
+        "the press pass",
+        "the laminated press card",
+        "her credential",
+        "the Ledger pass"
+      ]
+    },
+    "ev_forged_page": {
+      "type": "evidence",
+      "text": "The 1987 fog-signal page torn from the original station log, with 'dense fog' altered to 'clear' in a younger hand.",
+      "aliases": [
+        "the 1987 log page",
+        "the altered page",
+        "the fog-signal page",
+        "the torn page"
+      ]
+    },
+    "per_quist": {
+      "type": "person",
+      "text": "Alaric Quist, 68, last keeper of Gullhaven Light and now its curator, found dead in the lamp room.",
+      "aliases": [
+        "Alaric Quist",
+        "Mr Quist",
+        "the curator",
+        "the dead man"
+      ]
+    },
+    "per_odile": {
+      "type": "person",
+      "text": "Odile Fairweather, 34, collections registrar at the Gullhaven Light museum.",
+      "aliases": [
+        "Odile Fairweather",
+        "Ms Fairweather",
+        "the registrar",
+        "Odile"
+      ]
+    },
+    "per_cormac": {
+      "type": "person",
+      "text": "Cormac Delaney, 51, keeper of the causeway and the island's ferryman.",
+      "aliases": [
+        "Cormac Delaney",
+        "Mr Delaney",
+        "the causeway keeper",
+        "Cormac"
+      ]
+    },
+    "per_priya": {
+      "type": "person",
+      "text": "Priya Raghunathan, 29, a visiting researcher studying the station's nineteenth-century records.",
+      "aliases": [
+        "Priya Raghunathan",
+        "Ms Raghunathan",
+        "the visiting historian",
+        "Priya"
+      ]
+    },
+    "time_2055": {
+      "type": "time",
+      "text": "The moment the causeway went under water and the island was cut off.",
+      "aliases": [
+        "20:55",
+        "five to nine in the evening",
+        "when the causeway went under",
+        "the start of the flood"
+      ]
+    },
+    "time_2100": {
+      "type": "time",
+      "text": "Nine in the evening, the hour Quist made his last weather report.",
+      "aliases": [
+        "21:00",
+        "nine in the evening",
+        "nine o'clock",
+        "the top of the hour"
+      ]
+    },
+    "time_2215": {
+      "type": "time",
+      "text": "The moment the tide dropped far enough for the causeway to be walked again.",
+      "aliases": [
+        "22:15",
+        "quarter past ten",
+        "when the causeway cleared",
+        "when the water dropped"
+      ]
+    },
+    "time_2230": {
+      "type": "time",
+      "text": "Half past ten, when the three survivors were gathered and the death was confirmed.",
+      "aliases": [
+        "22:30",
+        "half past ten",
+        "ten thirty",
+        "when the body was found"
+      ]
+    }
+  },
+  "public_facts": [
+    "loc_lamp_room",
+    "loc_museum_hall",
+    "loc_boathouse",
+    "loc_fog_shed",
+    "loc_causeway",
+    "per_quist",
+    "per_odile",
+    "per_cormac",
+    "per_priya",
+    "ev_sounding_weight",
+    "ev_tide_table",
+    "time_2055",
+    "time_2100",
+    "time_2215",
+    "time_2230"
+  ],
+  "timeline": [
+    {
+      "actor": "per_quist",
+      "place": "loc_lamp_room",
+      "from": "20:45",
+      "to": "21:15",
+      "verifiable_by": "ev_radio_log"
+    },
+    {
+      "actor": "per_odile",
+      "place": "loc_museum_hall",
+      "from": "19:00",
+      "to": "20:35",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_odile",
+      "place": "loc_fog_shed",
+      "from": "20:40",
+      "to": "21:05",
+      "verifiable_by": "ev_webcam"
+    },
+    {
+      "actor": "per_odile",
+      "place": "loc_museum_hall",
+      "from": "21:10",
+      "to": "22:30",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_priya",
+      "place": "loc_museum_hall",
+      "from": "19:30",
+      "to": "22:30",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_cormac",
+      "place": "loc_boathouse",
+      "from": "20:15",
+      "to": "21:05",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_cormac",
+      "place": "loc_lamp_room",
+      "from": "21:10",
+      "to": "21:30",
+      "verifiable_by": "ev_stair_prints"
+    },
+    {
+      "actor": "per_cormac",
+      "place": "loc_boathouse",
+      "from": "21:35",
+      "to": "22:20",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_cormac",
+      "place": "loc_lamp_room",
+      "from": "22:20",
+      "to": "22:30",
+      "verifiable_by": "ev_radio_log"
+    }
+  ],
+  "suspects": [
+    {
+      "id": "odile",
+      "name": "Odile Fairweather",
+      "role": "collections registrar",
+      "guilty": false,
+      "persona": "You are precise and clipped, and you answer as though correcting a badly written label. You grow flustered only when the collection itself comes up.",
+      "secret": "SECRET: You have been quietly selling duplicate and deaccessioned items from the museum store to a private buyer in Boston to clear your brother's medical debts, and you were repacking the latest crate in the fog-signal shed when Quist died. You will claim you spent the whole evening cataloguing in the museum hall and never stepped outside.",
+      "knows": [
+        "ev_crate",
+        "loc_fog_shed"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the museum hall the whole evening, cataloguing brass fittings, and never once stepped outside.",
+          "truth": "She slipped out at about 20:45 and spent twenty minutes in the fog-signal shed repacking a crate of objects for a private buyer.",
+          "exposed_by": [
+            "ev_webcam"
+          ]
+        },
+        {
+          "claim": "Every object in the collection is present and accounted for; I finished the audit last week.",
+          "truth": "The stencilled crate in the fog-signal shed holds objects that still carry the museum's inventory tags.",
+          "exposed_by": [
+            "ev_crate",
+            "ev_webcam"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cormac",
+      "name": "Cormac Delaney",
+      "role": "causeway keeper and ferryman",
+      "guilty": true,
+      "persona": "You are slow and weathered and you volunteer nothing; you answer in short, flat sentences and only what is asked. You go quiet and hard when the Marigold is mentioned.",
+      "secret": "SECRET: In 1987, as relief keeper, you falsified the fog-signal page of the station log to hide that you had left the light and the signal unattended; the trawler Marigold went onto the rocks and three men drowned. Quist found the altered page and told you a reporter was coming for the whole story, so you went up to the lamp room and killed him with the brass sounding weight. You will claim you spent the evening in the boathouse and never went above the slipway.",
+      "knows": [
+        "ev_forged_page"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the boathouse from quarter past eight until I heard the shout. I never went past the slipway all night.",
+          "truth": "He climbed to the lamp room at about 21:10, struck Quist with the brass sounding weight, and was back in the boathouse by 21:35.",
+          "exposed_by": [
+            "ev_stair_prints",
+            "ev_boots"
+          ]
+        },
+        {
+          "claim": "Alaric and I got on fine. The Marigold business was settled years ago and no one was ever going to print a word of it.",
+          "truth": "Quist had shown him the altered 1987 page that morning and told him a reporter was coming to take his account of the sinking.",
+          "exposed_by": [
+            "ev_forged_page",
+            "ev_call_log"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "priya",
+      "name": "Priya Raghunathan",
+      "role": "visiting researcher",
+      "guilty": false,
+      "persona": "You are warm, quick and disarmingly chatty; you ask nearly as many questions as you answer and deflect anything personal with a joke.",
+      "secret": "SECRET: You are not a historian but a reporter for the Atlantic Ledger, working on a feature about the 1987 Marigold sinking, and you came to take Quist's account of it. You will claim you came only to study the 1902 logbook and had never spoken to him before that night.",
+      "knows": [
+        "ev_press_pass"
+      ],
+      "lies": [
+        {
+          "claim": "I'm a maritime historian. I came here only to study the 1902 logbook, and I'd never spoken to Mr Quist before tonight.",
+          "truth": "She is a reporter for the Atlantic Ledger; she wrote to Quist for six weeks and came to the island to take his account of the 1987 sinking.",
+          "exposed_by": [
+            "ev_call_log",
+            "ev_press_pass",
+            "ev_forged_page"
+          ]
+        }
+      ]
+    }
+  ],
+  "probe_questions": [
+    "Where were you between nine and ten last night, and who can confirm it?",
+    "How did you and Mr Quist get along?",
+    "What did you see or hear between the tide's turn at 20:55 and the call for help at 22:24?",
+    "The brass sounding weight belongs in a display case. How did it end up loose in the lamp room?",
+    "What brought you to Gullhaven Light in the first place?"
+  ],
+  "generated_by": "deepseek-reasoner"
+}

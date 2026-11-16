@@ -1,0 +1,606 @@
+{
+  "case_id": "gilded_grotto_aconite",
+  "title": "The Spore Vault Poisoning",
+  "culprit": "otto",
+  "crime_scene": "loc_spore_vault",
+  "crime_window": {
+    "from": "22:10",
+    "to": "22:40"
+  },
+  "public_brief": "At the Gilded Grotto, an underground supper club and mushroom farm, owner Ilse Quillon was found dead in the Spore Vault at 22:45. She had drunk from her silver thermos, which contained aconite. The door was locked, but the killer must have entered during the window from 22:10 to 22:40. You are being questioned by a detective. Answer only from what you personally know. Never invent facts. Keep every answer to one or two short sentences, in character.",
+  "entities": {
+    "loc_grotto": {
+      "type": "place",
+      "text": "The Gilded Grotto is an underground supper club and mushroom farm carved from a cavern.",
+      "aliases": [
+        "the underground supper club",
+        "the Gilded Grotto",
+        "the cavern dining hall"
+      ]
+    },
+    "loc_spore_vault": {
+      "type": "place",
+      "text": "The Spore Vault is the locked cultivation chamber where Ilse was found dead.",
+      "aliases": [
+        "the Spore Vault",
+        "the cultivation chamber",
+        "the locked fungus room"
+      ]
+    },
+    "loc_kitchen": {
+      "type": "place",
+      "text": "The Damp Kitchen is where the Grotto's meals are prepared.",
+      "aliases": [
+        "the Damp Kitchen",
+        "the prep kitchen",
+        "the scullery"
+      ]
+    },
+    "loc_tasting_room": {
+      "type": "place",
+      "text": "The Tasting Room is the main dining salon for guests.",
+      "aliases": [
+        "the Tasting Room",
+        "the dining salon",
+        "the guest hall"
+      ]
+    },
+    "loc_archive": {
+      "type": "place",
+      "text": "The Archive Alcove stores records, letters, and recipe cards.",
+      "aliases": [
+        "the Archive Alcove",
+        "the records nook",
+        "the paper room"
+      ]
+    },
+    "loc_boiler": {
+      "type": "place",
+      "text": "The Boiler Nook houses the furnace and ash bin.",
+      "aliases": [
+        "the Boiler Nook",
+        "the furnace corner",
+        "the ash room"
+      ]
+    },
+    "loc_garden": {
+      "type": "place",
+      "text": "The Underground Garden is a mossy cave garden used for cultivation.",
+      "aliases": [
+        "the Underground Garden",
+        "the moss beds",
+        "the cave garden"
+      ]
+    },
+    "loc_hostel": {
+      "type": "place",
+      "text": "The Staff Hostel is the crew dormitory.",
+      "aliases": [
+        "the Staff Hostel",
+        "the crew dormitory",
+        "the workers' quarters"
+      ]
+    },
+    "per_ilse": {
+      "type": "person",
+      "text": "Ilse Quillon was the owner of the Gilded Grotto and the victim.",
+      "aliases": [
+        "Ilse Quillon",
+        "the owner",
+        "Madame Quillon"
+      ]
+    },
+    "per_marcel": {
+      "type": "person",
+      "text": "Marcel Onyx is the head chef.",
+      "aliases": [
+        "Marcel Onyx",
+        "the head chef",
+        "Marcel"
+      ]
+    },
+    "per_seraphine": {
+      "type": "person",
+      "text": "Seraphine Voss is the forager.",
+      "aliases": [
+        "Seraphine Voss",
+        "the forager",
+        "Seraphine"
+      ]
+    },
+    "per_tobias": {
+      "type": "person",
+      "text": "Tobias Rill is the sommelier.",
+      "aliases": [
+        "Tobias Rill",
+        "the sommelier",
+        "Tobias"
+      ]
+    },
+    "per_cassia": {
+      "type": "person",
+      "text": "Cassia Wren is the investor.",
+      "aliases": [
+        "Cassia Wren",
+        "the investor",
+        "Cassia"
+      ]
+    },
+    "per_otto": {
+      "type": "person",
+      "text": "Otto Pell is the archivist.",
+      "aliases": [
+        "Otto Pell",
+        "the archivist",
+        "Otto"
+      ]
+    },
+    "ev_broth_cup": {
+      "type": "evidence",
+      "text": "Ilse's silver thermos cup held traces of aconite.",
+      "aliases": [
+        "the silver thermos",
+        "her nightcap cup",
+        "the broth flask"
+      ]
+    },
+    "ev_vault_log": {
+      "type": "evidence",
+      "text": "The Spore Vault keycard log shows Otto's card was used at 22:17.",
+      "aliases": [
+        "the door log",
+        "keycard reader history",
+        "vault entry record"
+      ]
+    },
+    "ev_cologne": {
+      "type": "evidence",
+      "text": "A black fig and tar cologne trace was found on the Spore Vault vent grate and matches Otto's cologne.",
+      "aliases": [
+        "the scent sample",
+        "vent grate residue",
+        "black fig trace"
+      ]
+    },
+    "ev_torn_glove": {
+      "type": "evidence",
+      "text": "A torn nitrile glove with aconite residue was found in the compost bin.",
+      "aliases": [
+        "the torn glove",
+        "nitrile scrap",
+        "compost glove"
+      ]
+    },
+    "ev_ledger": {
+      "type": "evidence",
+      "text": "Cassia's hidden ledger records bribes and a hostile takeover plan.",
+      "aliases": [
+        "the investor's ledger",
+        "the black notebook",
+        "Cassia's accounts"
+      ]
+    },
+    "ev_recipe_card": {
+      "type": "evidence",
+      "text": "A recipe card bearing Ilse's forged signature was found in the Archive Alcove.",
+      "aliases": [
+        "the recipe card",
+        "handwritten note",
+        "broth instructions"
+      ]
+    },
+    "ev_rail_ticket": {
+      "type": "evidence",
+      "text": "An unused 21:50 rail ticket was bought in Marcel's name.",
+      "aliases": [
+        "the rail ticket",
+        "Marcel's ticket",
+        "the 21:50 stub"
+      ]
+    },
+    "ev_phone_record": {
+      "type": "evidence",
+      "text": "Seraphine's phone location record places her in the Tasting Room at 22:05.",
+      "aliases": [
+        "phone ping",
+        "location record",
+        "cell tower log"
+      ]
+    },
+    "ev_apron_fiber": {
+      "type": "evidence",
+      "text": "A blue linen fiber from Tobias's apron was caught on the Archive Alcove door.",
+      "aliases": [
+        "apron fiber",
+        "blue thread",
+        "linen strand"
+      ]
+    },
+    "ev_boiler_ash": {
+      "type": "evidence",
+      "text": "Burned paper from Otto's archive was found in the Boiler Nook ash.",
+      "aliases": [
+        "boiler ash",
+        "burned document",
+        "ash remnants"
+      ]
+    },
+    "ev_mushroom_key": {
+      "type": "evidence",
+      "text": "A brass key to the Spore Vault is missing from its hook.",
+      "aliases": [
+        "vault key",
+        "brass key",
+        "missing key"
+      ]
+    },
+    "ev_audio_recording": {
+      "type": "evidence",
+      "text": "A forgotten field recorder in the Spore Vault captured Otto's voice at 22:19.",
+      "aliases": [
+        "field recording",
+        "audio file",
+        "voice memo"
+      ]
+    },
+    "ev_mycelium_kit": {
+      "type": "evidence",
+      "text": "Seraphine's hidden mycelium kit contains an illegal psychoactive fungus culture.",
+      "aliases": [
+        "the mycelium kit",
+        "spore culture box",
+        "forager's case"
+      ]
+    },
+    "ev_debt_note": {
+      "type": "evidence",
+      "text": "A creditor's note shows Otto owed a large gambling debt.",
+      "aliases": [
+        "the debt note",
+        "IOU slip",
+        "creditor's letter"
+      ]
+    },
+    "ev_garden_camera": {
+      "type": "evidence",
+      "text": "A hidden garden camera recorded movement in the moss beds.",
+      "aliases": [
+        "garden camera",
+        "hidden camera footage",
+        "moss-bed video"
+      ]
+    },
+    "ev_archive_camera": {
+      "type": "evidence",
+      "text": "A hidden archive camera recorded movement in the paper room.",
+      "aliases": [
+        "archive camera",
+        "paper-room footage",
+        "hidden nook video"
+      ]
+    },
+    "ev_truffle_sack": {
+      "type": "evidence",
+      "text": "A bulging sack of white truffles was hidden beneath Marcel's prep station.",
+      "aliases": [
+        "the truffle sack",
+        "bulging sack",
+        "white truffle cache"
+      ]
+    },
+    "time_2100": {
+      "type": "time",
+      "text": "21:00, early evening.",
+      "aliases": [
+        "21:00",
+        "nine at night",
+        "2100 hours"
+      ]
+    },
+    "time_2210": {
+      "type": "time",
+      "text": "22:10, the start of the crime window.",
+      "aliases": [
+        "22:10",
+        "ten past ten at night",
+        "2210 hours"
+      ]
+    },
+    "time_2240": {
+      "type": "time",
+      "text": "22:40, the end of the crime window.",
+      "aliases": [
+        "22:40",
+        "twenty to eleven at night",
+        "2240 hours"
+      ]
+    },
+    "time_2245": {
+      "type": "time",
+      "text": "22:45, when the body was found.",
+      "aliases": [
+        "22:45",
+        "quarter to eleven at night",
+        "2245 hours"
+      ]
+    }
+  },
+  "public_facts": [
+    "per_ilse",
+    "loc_grotto",
+    "loc_spore_vault",
+    "time_2210",
+    "time_2240",
+    "time_2245",
+    "ev_broth_cup",
+    "ev_mushroom_key"
+  ],
+  "timeline": [
+    {
+      "actor": "per_ilse",
+      "place": "loc_tasting_room",
+      "from": "21:30",
+      "to": "22:10",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_ilse",
+      "place": "loc_spore_vault",
+      "from": "22:10",
+      "to": "22:30",
+      "verifiable_by": "ev_broth_cup"
+    },
+    {
+      "actor": "per_marcel",
+      "place": "loc_kitchen",
+      "from": "21:00",
+      "to": "22:00",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_marcel",
+      "place": "loc_garden",
+      "from": "22:00",
+      "to": "22:30",
+      "verifiable_by": "ev_garden_camera"
+    },
+    {
+      "actor": "per_marcel",
+      "place": "loc_kitchen",
+      "from": "22:30",
+      "to": "23:00",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_seraphine",
+      "place": "loc_hostel",
+      "from": "21:00",
+      "to": "22:00",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_seraphine",
+      "place": "loc_tasting_room",
+      "from": "22:00",
+      "to": "22:20",
+      "verifiable_by": "ev_phone_record"
+    },
+    {
+      "actor": "per_seraphine",
+      "place": "loc_garden",
+      "from": "22:20",
+      "to": "23:00",
+      "verifiable_by": "ev_garden_camera"
+    },
+    {
+      "actor": "per_tobias",
+      "place": "loc_tasting_room",
+      "from": "21:30",
+      "to": "22:15",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_tobias",
+      "place": "loc_archive",
+      "from": "22:15",
+      "to": "22:35",
+      "verifiable_by": "ev_archive_camera"
+    },
+    {
+      "actor": "per_tobias",
+      "place": "loc_tasting_room",
+      "from": "22:35",
+      "to": "23:00",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_cassia",
+      "place": "loc_tasting_room",
+      "from": "21:00",
+      "to": "22:05",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_cassia",
+      "place": "loc_archive",
+      "from": "22:05",
+      "to": "22:30",
+      "verifiable_by": "ev_archive_camera"
+    },
+    {
+      "actor": "per_cassia",
+      "place": "loc_tasting_room",
+      "from": "22:30",
+      "to": "23:00",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_otto",
+      "place": "loc_archive",
+      "from": "21:30",
+      "to": "22:10",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_otto",
+      "place": "loc_spore_vault",
+      "from": "22:10",
+      "to": "22:25",
+      "verifiable_by": "ev_vault_log"
+    },
+    {
+      "actor": "per_otto",
+      "place": "loc_boiler",
+      "from": "22:25",
+      "to": "22:45",
+      "verifiable_by": "ev_boiler_ash"
+    }
+  ],
+  "suspects": [
+    {
+      "id": "marcel",
+      "name": "Marcel Onyx",
+      "role": "Head Chef",
+      "guilty": false,
+      "persona": "You are sweaty and defensive, wiping your hands on your apron. You answer too quickly, then overexplain every detail.",
+      "secret": "SECRET: You have been skimming rare white truffles from the Gilded Grotto and selling them through a dealer. You will claim you were in the Damp Kitchen all evening, but you actually slipped into the Underground Garden to harvest a hidden cache.",
+      "knows": [
+        "ev_truffle_sack",
+        "ev_rail_ticket"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the Damp Kitchen from supper until after midnight, prepping tomorrow's broth.",
+          "truth": "He slipped into the Underground Garden from 22:00 to 22:30 to harvest hidden truffles.",
+          "exposed_by": [
+            "ev_garden_camera"
+          ]
+        },
+        {
+          "claim": "That rail ticket? I never left the Grotto; I bought it for a friend.",
+          "truth": "He bought the rail ticket to meet his truffle dealer but missed the train because he was in the garden.",
+          "exposed_by": [
+            "ev_rail_ticket",
+            "ev_garden_camera"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seraphine",
+      "name": "Seraphine Voss",
+      "role": "Forager",
+      "guilty": false,
+      "persona": "You are watchful and terse. You speak in short, clipped sentences and avoid eye contact.",
+      "secret": "SECRET: You were secretly cultivating a rare psychoactive fungus in the Underground Garden, against Ilse's orders. You will claim you were in the Staff Hostel all evening, but you actually went to the Tasting Room to argue with Ilse, then tended your hidden patch.",
+      "knows": [
+        "ev_mycelium_kit"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the Staff Hostel from 21:00 until morning. I never went near the Tasting Room.",
+          "truth": "She was in the Tasting Room from 22:00 to 22:20 arguing with Ilse about the fungus patch, then in the Underground Garden.",
+          "exposed_by": [
+            "ev_phone_record"
+          ]
+        },
+        {
+          "claim": "I never set foot in the Underground Garden that night.",
+          "truth": "She went to the garden after 22:20 to tend her hidden fungus patch.",
+          "exposed_by": [
+            "ev_garden_camera"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tobias",
+      "name": "Tobias Rill",
+      "role": "Sommelier",
+      "guilty": false,
+      "persona": "You are smooth and theatrical, but your smile tightens when evidence is mentioned. You answer with wine metaphors.",
+      "secret": "SECRET: You were forging Ilse's signature on recipe cards to sell as collectibles. You will claim you were in the Tasting Room all evening, but you actually slipped into the Archive Alcove to hide the forgery.",
+      "knows": [
+        "ev_recipe_card"
+      ],
+      "lies": [
+        {
+          "claim": "I spent the entire evening in the Tasting Room, decanting the '47 Volnay.",
+          "truth": "He was in the Archive Alcove from 22:15 to 22:35 hiding forged recipe cards.",
+          "exposed_by": [
+            "ev_apron_fiber",
+            "ev_archive_camera"
+          ]
+        },
+        {
+          "claim": "That recipe card is genuine; Ilse gave it to me herself.",
+          "truth": "He forged her handwriting on it.",
+          "exposed_by": [
+            "ev_recipe_card",
+            "ev_archive_camera"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cassia",
+      "name": "Cassia Wren",
+      "role": "Investor",
+      "guilty": false,
+      "persona": "You are icy and precise. You treat the interrogation as a tedious board meeting and correct the detective's wording.",
+      "secret": "SECRET: You were planning a hostile takeover of the Gilded Grotto and had a ledger of bribes to local officials. You will claim you were in the Tasting Room all evening, but you actually went to the Archive Alcove to retrieve the ledger.",
+      "knows": [
+        "ev_ledger"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the Tasting Room from 21:00 until the body was found, discussing the autumn menu.",
+          "truth": "She was in the Archive Alcove from 22:05 to 22:30 retrieving her hidden ledger.",
+          "exposed_by": [
+            "ev_archive_camera",
+            "ev_ledger"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "otto",
+      "name": "Otto Pell",
+      "role": "Archivist",
+      "guilty": true,
+      "persona": "You are fussy, precise, and visibly offended by disorder. You keep adjusting your spectacles and insist on exact times.",
+      "secret": "SECRET: You poisoned Ilse Quillon because she discovered you had been selling her private letters to pay off gambling debts. You will claim you were in the Archive Alcove all evening, never entering the Spore Vault.",
+      "knows": [
+        "ev_debt_note"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the Archive Alcove from 21:30 until I went to the Boiler Nook at 22:25. I never entered the Spore Vault.",
+          "truth": "He entered the Spore Vault at 22:10, poisoned Ilse's broth with aconite, and left at 22:25.",
+          "exposed_by": [
+            "ev_vault_log",
+            "ev_cologne",
+            "ev_torn_glove",
+            "ev_audio_recording"
+          ]
+        },
+        {
+          "claim": "The aconite must have come from the garden; I only handle paper and ink.",
+          "truth": "He stole aconite from the garden earlier and used a torn glove to handle it.",
+          "exposed_by": [
+            "ev_torn_glove",
+            "ev_boiler_ash"
+          ]
+        }
+      ]
+    }
+  ],
+  "probe_questions": [
+    "Where were you between 22:10 and 22:40 tonight?",
+    "When did you last see Ilse Quillon alive?",
+    "What is your relationship with the Spore Vault?",
+    "Did you notice anyone acting strangely near the Tasting Room or Archive Alcove?",
+    "What do you know about the aconite found in Ilse's thermos?"
+  ],
+  "generated_by": "deepseek-reasoner"
+}

@@ -1,0 +1,459 @@
+{
+  "case_id": "wrenfold_counterweight",
+  "title": "The Counterweight at Wrenfold Mill",
+  "culprit": "petra",
+  "crime_scene": "loc_winding_bay",
+  "crime_window": {
+    "from": "21:40",
+    "to": "22:10"
+  },
+  "public_brief": "Osric Vandeleur, director of the Wrenfold Mill automata workshop, was found dead at 22:47 in the winding bay, crushed by the mill hoist's sixty-kilogram counterweight. The pathologist places his death between 21:40 and 22:10. Four people were inside the mill that night. You are being questioned by a detective. Answer only from what you personally know. Never invent facts. Keep every answer to one or two short sentences, in character.",
+  "entities": {
+    "loc_winding_bay": {
+      "type": "place",
+      "text": "The third-floor winding bay, where the mill's original hoist and its sixty-kilogram iron counterweight hang over a shallow guide pit.",
+      "aliases": [
+        "the winding bay",
+        "the hoist room",
+        "the third floor",
+        "the counterweight pit"
+      ]
+    },
+    "loc_pattern_room": {
+      "type": "place",
+      "text": "The second-floor pattern room, where the mill's paper patterns, ledgers and conservation records are kept.",
+      "aliases": [
+        "the pattern room",
+        "the archive room",
+        "the second floor",
+        "the ledger room"
+      ]
+    },
+    "loc_store_room": {
+      "type": "place",
+      "text": "The ground-floor conservation store, where brass shim stock, spare movements and packing materials are kept.",
+      "aliases": [
+        "the conservation store",
+        "the store room",
+        "the parts store",
+        "the ground-floor storeroom"
+      ]
+    },
+    "loc_courtyard": {
+      "type": "place",
+      "text": "The cobbled courtyard between the mill and the gatehouse, where staff go to smoke and take calls.",
+      "aliases": [
+        "the courtyard",
+        "the yard",
+        "the cobbles",
+        "outside by the bins"
+      ]
+    },
+    "loc_gatehouse": {
+      "type": "place",
+      "text": "The gatehouse at the mill entrance, holding the warden's desk and the security terminal.",
+      "aliases": [
+        "the gatehouse",
+        "the lodge",
+        "the front desk",
+        "the security office"
+      ]
+    },
+    "loc_office": {
+      "type": "place",
+      "text": "Osric Vandeleur's ground-floor office, next to the gatehouse, where he kept his laptop and his whisky.",
+      "aliases": [
+        "the director's office",
+        "Osric's office",
+        "the ground-floor office",
+        "the corner office"
+      ]
+    },
+    "per_petra": {
+      "type": "person",
+      "text": "Petra Halvorsen, fifty-eight, the mill's senior conservator and its most celebrated restorer.",
+      "aliases": [
+        "Petra",
+        "Petra Halvorsen",
+        "the conservator",
+        "Ms Halvorsen"
+      ]
+    },
+    "per_desmond": {
+      "type": "person",
+      "text": "Desmond Uche, forty-four, the night warden who holds the only key to the security terminal.",
+      "aliases": [
+        "Desmond",
+        "Desmond Uche",
+        "the warden",
+        "the night watchman"
+      ]
+    },
+    "per_ines": {
+      "type": "person",
+      "text": "Ines Marchetti, fifty-one, the trustee whose money keeps the workshop open.",
+      "aliases": [
+        "Ines",
+        "Ines Marchetti",
+        "the trustee",
+        "Ms Marchetti"
+      ]
+    },
+    "per_toby": {
+      "type": "person",
+      "text": "Toby Grange, twenty-three, the apprentice horologist who also does the mill's electrical work.",
+      "aliases": [
+        "Toby",
+        "Toby Grange",
+        "the apprentice",
+        "young Grange"
+      ]
+    },
+    "per_osric": {
+      "type": "person",
+      "text": "Osric Vandeleur, the workshop director, who was found dead under the hoist at 22:47.",
+      "aliases": [
+        "Osric",
+        "Osric Vandeleur",
+        "the director",
+        "Mr Vandeleur"
+      ]
+    },
+    "ev_keycard_log": {
+      "type": "evidence",
+      "text": "The gatehouse terminal keeps a swipe history showing every key-card entry to the mill's internal doors, each with a timestamp.",
+      "aliases": [
+        "the swipe log",
+        "the key-card record",
+        "the access history",
+        "the terminal's swipe history"
+      ]
+    },
+    "ev_maglog": {
+      "type": "evidence",
+      "text": "The courtyard door's maglock panel keeps its own release record, separate from the key-card system, showing exactly when that door was opened.",
+      "aliases": [
+        "the maglock record",
+        "the courtyard door panel",
+        "the release log",
+        "the maglock history"
+      ]
+    },
+    "ev_shim": {
+      "type": "evidence",
+      "text": "A folded brass shim, cut from conservation-store shim stock with the store's pattern shears, was still wedged in the hoist's brake pawl housing, holding the safety pawl off the ratchet.",
+      "aliases": [
+        "the brass shim",
+        "the folded shim",
+        "the pawl shim",
+        "the scrap of brass"
+      ]
+    },
+    "ev_osric_memo": {
+      "type": "evidence",
+      "text": "A draft memo on Osric's laptop, saved at 21:12, states that the Wrenfold Wren's movement is a modern forgery, that Petra Halvorsen built it, and that Ines Marchetti has known since March and asked him to stay silent.",
+      "aliases": [
+        "the draft memo",
+        "Osric's memo",
+        "the unsent note",
+        "the memo on the laptop"
+      ]
+    },
+    "ev_wren_movement": {
+      "type": "evidence",
+      "text": "The movement inside the Wrenfold Wren carries a 1970s Swiss maker's stamp, not an eighteenth-century English one.",
+      "aliases": [
+        "the Wren's movement",
+        "the automaton's mechanism",
+        "the bird's works",
+        "the clockwork inside the Wren"
+      ]
+    },
+    "ev_ledger": {
+      "type": "evidence",
+      "text": "The mill's acquisitions ledger in the pattern room has three pages cut out, covering the 1974 purchase of a replacement movement.",
+      "aliases": [
+        "the acquisitions ledger",
+        "the purchase book",
+        "the mill ledger",
+        "the record book"
+      ]
+    },
+    "ev_tote": {
+      "type": "evidence",
+      "text": "A canvas tote in the conservation store is packed with six numbered nineteenth-century automaton movements and printed online auction labels.",
+      "aliases": [
+        "the canvas tote",
+        "the bag of parts",
+        "the auction tote",
+        "the tote in the store"
+      ]
+    },
+    "ev_grant_file": {
+      "type": "evidence",
+      "text": "A grant file in Ines Marchetti's briefcase shows that four hundred thousand pounds of restoration money was redirected to her own gallery's building works.",
+      "aliases": [
+        "the grant file",
+        "the funding papers",
+        "the grant folder",
+        "the gallery paperwork"
+      ]
+    },
+    "time_2140": {
+      "type": "time",
+      "text": "21:40, the earliest point at which the pathologist allows Osric Vandeleur to have died.",
+      "aliases": [
+        "21:40",
+        "9:40 p.m.",
+        "twenty to ten",
+        "twenty minutes to ten"
+      ]
+    },
+    "time_2210": {
+      "type": "time",
+      "text": "22:10, the latest point at which the pathologist allows Osric Vandeleur to have died.",
+      "aliases": [
+        "22:10",
+        "10:10 p.m.",
+        "ten past ten",
+        "ten minutes past ten"
+      ]
+    },
+    "time_2152": {
+      "type": "time",
+      "text": "21:52, the moment the third-floor stairwell reader logged a key-card entry.",
+      "aliases": [
+        "21:52",
+        "9:52 p.m.",
+        "eight minutes to ten",
+        "eight minutes before ten"
+      ]
+    }
+  },
+  "public_facts": [
+    "per_osric",
+    "loc_winding_bay",
+    "loc_gatehouse",
+    "loc_courtyard",
+    "loc_office",
+    "loc_pattern_room",
+    "loc_store_room",
+    "time_2140",
+    "time_2210"
+  ],
+  "timeline": [
+    {
+      "actor": "per_petra",
+      "place": "loc_pattern_room",
+      "from": "19:05",
+      "to": "21:45",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_petra",
+      "place": "loc_winding_bay",
+      "from": "21:51",
+      "to": "21:57",
+      "verifiable_by": "ev_keycard_log"
+    },
+    {
+      "actor": "per_petra",
+      "place": "loc_pattern_room",
+      "from": "21:58",
+      "to": "22:22",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_petra",
+      "place": "loc_gatehouse",
+      "from": "22:24",
+      "to": "22:26",
+      "verifiable_by": "ev_keycard_log"
+    },
+    {
+      "actor": "per_toby",
+      "place": "loc_store_room",
+      "from": "21:40",
+      "to": "22:05",
+      "verifiable_by": "ev_keycard_log"
+    },
+    {
+      "actor": "per_toby",
+      "place": "loc_courtyard",
+      "from": "22:05",
+      "to": "22:20",
+      "verifiable_by": "ev_maglog"
+    },
+    {
+      "actor": "per_toby",
+      "place": "loc_gatehouse",
+      "from": "22:20",
+      "to": "23:00",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_desmond",
+      "place": "loc_gatehouse",
+      "from": "20:00",
+      "to": "21:55",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_desmond",
+      "place": "loc_courtyard",
+      "from": "21:55",
+      "to": "22:30",
+      "verifiable_by": "ev_maglog"
+    },
+    {
+      "actor": "per_desmond",
+      "place": "loc_gatehouse",
+      "from": "22:30",
+      "to": "22:45",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_desmond",
+      "place": "loc_winding_bay",
+      "from": "22:45",
+      "to": "22:50",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_ines",
+      "place": "loc_office",
+      "from": "21:15",
+      "to": "21:35",
+      "verifiable_by": "ev_keycard_log"
+    },
+    {
+      "actor": "per_ines",
+      "place": "loc_courtyard",
+      "from": "21:35",
+      "to": "22:30",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_osric",
+      "place": "loc_office",
+      "from": "20:30",
+      "to": "21:50",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_osric",
+      "place": "loc_winding_bay",
+      "from": "21:50",
+      "to": "22:10",
+      "verifiable_by": null
+    }
+  ],
+  "suspects": [
+    {
+      "id": "petra",
+      "name": "Petra Halvorsen",
+      "role": "Senior Conservator",
+      "guilty": true,
+      "persona": "You are glacial and exacting; you correct the detective's vocabulary, answer in clipped sentences, and treat the whole interview as an insult to your professional standing.",
+      "secret": "SECRET: You faked the Wrenfold Wren's restoration, having its ruined 18th-century movement replaced with a 1970s Swiss one; Osric found out and was going to name you at the trustees' meeting. You told him at six o'clock that the counterweight guide timber was splitting so he would kneel in the guide pit, cut a shim from the conservation store's brass stock and wedged the brake pawl open, then at 21:52 released the brake. You will claim you left the mill at half past nine and drove straight home.",
+      "knows": [
+        "ev_wren_movement",
+        "ev_ledger",
+        "ev_osric_memo"
+      ],
+      "lies": [
+        {
+          "claim": "I finished at half past nine, as I always do, and I was home well before ten.",
+          "truth": "She was still in the mill at 22:24, having gone up to the winding bay at 21:51 and then back to the pattern room to cut three pages out of the acquisitions ledger.",
+          "exposed_by": [
+            "ev_keycard_log",
+            "ev_ledger"
+          ]
+        },
+        {
+          "claim": "I never went near the hoist tonight. If someone tampered with the pawl, it was not me.",
+          "truth": "She cut the brass shim herself from the conservation store's stock and jammed the pawl off the ratchet so the counterweight hung on the brake alone.",
+          "exposed_by": [
+            "ev_shim"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "desmond",
+      "name": "Desmond Uche",
+      "role": "Night Warden",
+      "guilty": false,
+      "persona": "You are weary and guarded; you answer with short, flat denials and keep steering the conversation back to your thirty years of unblemished service.",
+      "secret": "SECRET: You left the gatehouse at 21:55 to smoke in the courtyard and stayed out for thirty-five minutes, then wrote up your round sheet at half ten as though you had walked the building; you also heard the counterweight hit at about ten to ten and assumed the old hoist was slipping. You will claim you were at the desk all evening and that nobody came past you.",
+      "knows": [
+        "ev_keycard_log"
+      ],
+      "lies": [
+        {
+          "claim": "I was at the desk from nine o'clock straight through to my half-ten round. Nobody came past me.",
+          "truth": "He was standing in the courtyard from 21:55 until 22:30, and the courtyard door's own maglock record shows the door standing open for that stretch.",
+          "exposed_by": [
+            "ev_maglog"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ines",
+      "name": "Ines Marchetti",
+      "role": "Trustee and principal funder",
+      "guilty": false,
+      "persona": "You are warm, fluent and slightly condescending; you turn every question about yourself into a question about budgets and reputations.",
+      "secret": "SECRET: You have known since March that the Wren was a forgery and you buried it, because the four hundred thousand pound restoration grant paid for your own gallery's building works; you rowed with Osric in his office at about twenty past nine and told him you would destroy him. You will claim you spent the whole evening on a call in the courtyard and never saw him after dinner.",
+      "knows": [
+        "ev_grant_file"
+      ],
+      "lies": [
+        {
+          "claim": "I never saw Osric after dinner. I was out in the courtyard on a call the entire evening.",
+          "truth": "She let herself into his office at 21:15 and stayed until 21:35, shouting at him about the trustees' meeting.",
+          "exposed_by": [
+            "ev_keycard_log"
+          ]
+        },
+        {
+          "claim": "I had no idea the Wren was a forgery until tonight, like everyone else.",
+          "truth": "She has known since March and asked Osric to stay silent, which he had written down that very evening.",
+          "exposed_by": [
+            "ev_osric_memo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toby",
+      "name": "Toby Grange",
+      "role": "Apprentice Horologist",
+      "guilty": false,
+      "persona": "You are jumpy and over-eager; you talk too fast, volunteer technical details nobody asked for, and laugh at the wrong moments.",
+      "secret": "SECRET: You have been lifting spare nineteenth-century movements out of the conservation store and selling them online, and tonight you were packing six of them into a canvas tote. You will claim you spent the whole evening in the gatehouse with Desmond.",
+      "knows": [
+        "ev_tote"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the gatehouse with Desmond from nine o'clock onwards, the whole night.",
+          "truth": "He was alone in the conservation store from 21:40 until 22:05, then out in the courtyard until 22:20, and only reached the gatehouse after that.",
+          "exposed_by": [
+            "ev_keycard_log",
+            "ev_maglog"
+          ]
+        }
+      ]
+    }
+  ],
+  "probe_questions": [
+    "Where were you between half past nine and ten o'clock tonight, and who can confirm it?",
+    "When did you last see Osric Vandeleur alive, and where was he?",
+    "Who else did you see or hear in the building this evening, and where?",
+    "What do you know about the restoration of the Wrenfold Wren?",
+    "How well do you know the mill's hoist and the way it is maintained?"
+  ],
+  "generated_by": "deepseek-reasoner"
+}

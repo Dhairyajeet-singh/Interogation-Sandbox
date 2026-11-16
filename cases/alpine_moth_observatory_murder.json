@@ -1,0 +1,484 @@
+{
+  "case_id": "alpine_moth_observatory_murder",
+  "title": "The Aconite Tea at the Moth Observatory",
+  "culprit": "arun",
+  "crime_scene": "loc_moth_observatory",
+  "crime_window": {
+    "from": "22:00",
+    "to": "22:30"
+  },
+  "public_brief": "Dr. Lenora Quill, a renowned lepidopterist, was found dead in the moth observatory at the Alpine Moth Research Station. She had been poisoned with aconite, and the time of death is estimated between 10:00 PM and 10:30 PM. All five residents were present at the station that evening. You are being questioned by a detective. Answer only from what you personally know. Never invent facts. Keep every answer to one or two short sentences, in character.",
+  "entities": {
+    "per_victim": {
+      "type": "person",
+      "text": "Dr. Lenora Quill, the victim, a renowned lepidopterist.",
+      "aliases": [
+        "Lenora",
+        "Dr. Quill",
+        "the victim"
+      ]
+    },
+    "per_arun": {
+      "type": "person",
+      "text": "Dr. Arun Mehta, senior entomologist and rival of the victim.",
+      "aliases": [
+        "Arun",
+        "Dr. Mehta",
+        "the entomologist"
+      ]
+    },
+    "per_cora": {
+      "type": "person",
+      "text": "Cora Vale, the station manager.",
+      "aliases": [
+        "Cora",
+        "Ms. Vale",
+        "the manager"
+      ]
+    },
+    "per_silas": {
+      "type": "person",
+      "text": "Silas Pike, the station handyman.",
+      "aliases": [
+        "Silas",
+        "Mr. Pike",
+        "the handyman"
+      ]
+    },
+    "per_lyra": {
+      "type": "person",
+      "text": "Dr. Lyra Chen, the station botanist.",
+      "aliases": [
+        "Lyra",
+        "Dr. Chen",
+        "the botanist"
+      ]
+    },
+    "per_jonah": {
+      "type": "person",
+      "text": "Jonah Reed, a graduate student.",
+      "aliases": [
+        "Jonah",
+        "Mr. Reed",
+        "the student"
+      ]
+    },
+    "loc_moth_observatory": {
+      "type": "place",
+      "text": "The moth observatory, a glass-domed room where the victim was found.",
+      "aliases": [
+        "the observatory",
+        "moth dome",
+        "crime scene"
+      ]
+    },
+    "loc_kitchen": {
+      "type": "place",
+      "text": "The station kitchen, where tea and meals are prepared.",
+      "aliases": [
+        "the kitchen",
+        "cookhouse",
+        "galley"
+      ]
+    },
+    "loc_herbarium": {
+      "type": "place",
+      "text": "The herbarium, where plant specimens are stored.",
+      "aliases": [
+        "the herbarium",
+        "plant room",
+        "specimen room"
+      ]
+    },
+    "loc_greenhouse": {
+      "type": "place",
+      "text": "The attached greenhouse, filled with exotic plants.",
+      "aliases": [
+        "the greenhouse",
+        "glasshouse",
+        "conservatory"
+      ]
+    },
+    "loc_basement": {
+      "type": "place",
+      "text": "The basement, housing the generator and storage.",
+      "aliases": [
+        "the basement",
+        "cellar",
+        "generator room"
+      ]
+    },
+    "loc_office": {
+      "type": "place",
+      "text": "The station office, where administrative work is done.",
+      "aliases": [
+        "the office",
+        "admin room",
+        "front desk"
+      ]
+    },
+    "loc_dormitory": {
+      "type": "place",
+      "text": "The staff dormitory, where the residents sleep.",
+      "aliases": [
+        "the dormitory",
+        "sleeping quarters",
+        "dorms"
+      ]
+    },
+    "loc_library": {
+      "type": "place",
+      "text": "The station library, a quiet room with research books.",
+      "aliases": [
+        "the library",
+        "reading room",
+        "study"
+      ]
+    },
+    "ev_tea_cup": {
+      "type": "evidence",
+      "text": "The victim's teacup, containing traces of aconite.",
+      "aliases": [
+        "the teacup",
+        "poisoned cup",
+        "Lenora's tea"
+      ]
+    },
+    "ev_sugar_bowl": {
+      "type": "evidence",
+      "text": "A sugar bowl in the kitchen with aconite-laced cubes and Arun's fingerprints.",
+      "aliases": [
+        "the sugar bowl",
+        "poisoned sugar",
+        "sugar cubes"
+      ]
+    },
+    "ev_security_log": {
+      "type": "evidence",
+      "text": "An electronic door-entry log showing who entered which room.",
+      "aliases": [
+        "the security log",
+        "door log",
+        "entry records"
+      ]
+    },
+    "ev_muddy_footprints": {
+      "type": "evidence",
+      "text": "Muddy footprints in the greenhouse matching Silas's boots.",
+      "aliases": [
+        "the footprints",
+        "muddy prints",
+        "boot marks"
+      ]
+    },
+    "ev_thermos": {
+      "type": "evidence",
+      "text": "A thermos with two cups in the greenhouse, suggesting a shared break.",
+      "aliases": [
+        "the thermos",
+        "two cups",
+        "shared flask"
+      ]
+    },
+    "ev_library_log": {
+      "type": "evidence",
+      "text": "A library sign-in sheet showing Jonah never signed in that evening.",
+      "aliases": [
+        "the library log",
+        "sign-in sheet",
+        "library records"
+      ]
+    },
+    "ev_orchid_petal": {
+      "type": "evidence",
+      "text": "A rare orchid petal found in Silas's pocket.",
+      "aliases": [
+        "the orchid petal",
+        "rare petal",
+        "flower fragment"
+      ]
+    },
+    "ev_love_note": {
+      "type": "evidence",
+      "text": "A handwritten note from Lyra to Jonah planning a secret meeting.",
+      "aliases": [
+        "the love note",
+        "secret note",
+        "handwritten message"
+      ]
+    },
+    "time_2200": {
+      "type": "time",
+      "text": "10:00 PM, the time the victim drank her tea.",
+      "aliases": [
+        "22:00",
+        "10 PM",
+        "ten at night"
+      ]
+    },
+    "time_2215": {
+      "type": "time",
+      "text": "10:15 PM, when the victim was last seen alive.",
+      "aliases": [
+        "22:15",
+        "10:15 PM",
+        "quarter past ten"
+      ]
+    },
+    "time_2230": {
+      "type": "time",
+      "text": "10:30 PM, when the body was discovered.",
+      "aliases": [
+        "22:30",
+        "10:30 PM",
+        "half past ten"
+      ]
+    }
+  },
+  "public_facts": [
+    "per_victim",
+    "per_arun",
+    "per_cora",
+    "per_silas",
+    "per_lyra",
+    "per_jonah",
+    "loc_moth_observatory",
+    "loc_kitchen",
+    "loc_herbarium",
+    "loc_greenhouse",
+    "loc_basement",
+    "loc_office",
+    "loc_dormitory",
+    "loc_library",
+    "time_2200",
+    "time_2215",
+    "time_2230",
+    "ev_tea_cup"
+  ],
+  "timeline": [
+    {
+      "actor": "per_victim",
+      "place": "loc_moth_observatory",
+      "from": "21:50",
+      "to": "22:20",
+      "verifiable_by": "ev_tea_cup"
+    },
+    {
+      "actor": "per_arun",
+      "place": "loc_kitchen",
+      "from": "21:30",
+      "to": "21:50",
+      "verifiable_by": "ev_security_log"
+    },
+    {
+      "actor": "per_arun",
+      "place": "loc_herbarium",
+      "from": "21:50",
+      "to": "22:00",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_arun",
+      "place": "loc_moth_observatory",
+      "from": "22:00",
+      "to": "22:20",
+      "verifiable_by": "ev_security_log"
+    },
+    {
+      "actor": "per_arun",
+      "place": "loc_dormitory",
+      "from": "22:20",
+      "to": "23:00",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_cora",
+      "place": "loc_office",
+      "from": "21:00",
+      "to": "21:45",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_cora",
+      "place": "loc_kitchen",
+      "from": "21:45",
+      "to": "21:55",
+      "verifiable_by": "ev_security_log"
+    },
+    {
+      "actor": "per_cora",
+      "place": "loc_office",
+      "from": "21:55",
+      "to": "23:00",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_silas",
+      "place": "loc_basement",
+      "from": "21:00",
+      "to": "22:00",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_silas",
+      "place": "loc_greenhouse",
+      "from": "22:00",
+      "to": "22:15",
+      "verifiable_by": "ev_muddy_footprints"
+    },
+    {
+      "actor": "per_silas",
+      "place": "loc_basement",
+      "from": "22:15",
+      "to": "22:30",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_silas",
+      "place": "loc_dormitory",
+      "from": "22:30",
+      "to": "23:00",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_lyra",
+      "place": "loc_herbarium",
+      "from": "21:00",
+      "to": "21:45",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_lyra",
+      "place": "loc_greenhouse",
+      "from": "21:45",
+      "to": "22:30",
+      "verifiable_by": "ev_thermos"
+    },
+    {
+      "actor": "per_jonah",
+      "place": "loc_library",
+      "from": "21:00",
+      "to": "21:45",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_jonah",
+      "place": "loc_greenhouse",
+      "from": "21:45",
+      "to": "22:30",
+      "verifiable_by": "ev_thermos"
+    }
+  ],
+  "suspects": [
+    {
+      "id": "arun",
+      "name": "Dr. Arun Mehta",
+      "role": "senior entomologist",
+      "guilty": true,
+      "persona": "You are arrogant and dismissive, but your voice tightens when asked about your research.",
+      "secret": "SECRET: You poisoned Lenora's tea with aconite because she was about to publish a paper proving you plagiarized her work. You will claim you were in the herbarium all evening.",
+      "knows": [
+        "ev_sugar_bowl"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the herbarium from 21:30 until 22:30, working on specimens.",
+          "truth": "I was in the kitchen at 21:30-21:50 poisoning the sugar cubes, then in the observatory from 22:00-22:20 with Lenora.",
+          "exposed_by": [
+            "ev_security_log",
+            "ev_sugar_bowl"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cora",
+      "name": "Cora Vale",
+      "role": "station manager",
+      "guilty": false,
+      "persona": "You are nervous and overly helpful, constantly checking your watch.",
+      "secret": "SECRET: You embezzled money from the station's funds. You will claim you were in the office all evening, but you actually slipped into the kitchen to steal cash from the petty cash box.",
+      "knows": [],
+      "lies": [
+        {
+          "claim": "I was in the office the entire evening, catching up on paperwork.",
+          "truth": "I went to the kitchen at 21:45 to steal money from the petty cash box, then returned to the office.",
+          "exposed_by": [
+            "ev_security_log"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "silas",
+      "name": "Silas Pike",
+      "role": "handyman",
+      "guilty": false,
+      "persona": "You are gruff and defensive, with a habit of cracking your knuckles.",
+      "secret": "SECRET: You are a former poacher on parole and you were stealing rare orchids from the greenhouse to sell. You will claim you were in the basement fixing the generator.",
+      "knows": [
+        "ev_orchid_petal"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the basement all night fixing the generator.",
+          "truth": "I was in the greenhouse from 22:00 to 22:15 stealing orchids.",
+          "exposed_by": [
+            "ev_muddy_footprints"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lyra",
+      "name": "Dr. Lyra Chen",
+      "role": "botanist",
+      "guilty": false,
+      "persona": "You are calm and precise, but you avoid eye contact when asked about your personal life.",
+      "secret": "SECRET: You are having a secret affair with Jonah. You will claim you were alone in the greenhouse, but you were actually there with Jonah.",
+      "knows": [
+        "ev_thermos",
+        "ev_love_note"
+      ],
+      "lies": [
+        {
+          "claim": "I was alone in the greenhouse from 21:45 to 22:30, tending the plants.",
+          "truth": "I was in the greenhouse with Jonah; we were having a secret meeting.",
+          "exposed_by": [
+            "ev_thermos",
+            "ev_security_log"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jonah",
+      "name": "Jonah Reed",
+      "role": "graduate student",
+      "guilty": false,
+      "persona": "You are anxious and eager to please, but you stammer when asked about your whereabouts.",
+      "secret": "SECRET: You stole Lenora's research notebook to plagiarize her work. You will claim you were in the library studying, but you were actually in the greenhouse with Lyra.",
+      "knows": [
+        "ev_thermos"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the library all evening, studying for my exams.",
+          "truth": "I was in the greenhouse with Lyra from 21:45 to 22:30.",
+          "exposed_by": [
+            "ev_library_log",
+            "ev_thermos"
+          ]
+        }
+      ]
+    }
+  ],
+  "probe_questions": [
+    "Where were you between 9:00 PM and 10:30 PM?",
+    "When did you last see Dr. Quill alive?",
+    "What was your relationship with the victim?",
+    "Did you notice anyone acting suspiciously tonight?",
+    "What do you know about the aconite poisoning?"
+  ],
+  "generated_by": "deepseek-reasoner"
+}

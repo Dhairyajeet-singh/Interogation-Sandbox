@@ -1,0 +1,568 @@
+{
+  "case_id": "amberglass_orchid_vault",
+  "title": "The Amberglass Orchid Vault",
+  "culprit": "hollis",
+  "crime_scene": "loc_orchid_vault",
+  "crime_window": {
+    "from": "22:10",
+    "to": "22:40"
+  },
+  "public_brief": "Dr. Imelda Rusk, curator of the Amberglass Conservatory's Orchid Vault, was found dead at 23:05 inside the vault itself, struck once on the back of the head with the vault's own brass vent crank. The vault's keypad lock failed on Tuesday, so the door has been held shut with a brass turnbuckle and cannot record who comes or goes. A heavy downpour soaked the site from 22:00 to 23:00, and the vault stands two hundred metres from the Glass Hall offices along the open Fern Walk. You are being questioned by a detective. Answer only from what you personally know. Never invent facts. Keep every answer to one or two short sentences, in character.",
+  "entities": {
+    "per_hollis": {
+      "type": "person",
+      "text": "Hollis Pryce, 48, the conservatory's development director, who controls the collection's donor and acquisition paperwork.",
+      "aliases": [
+        "Hollis",
+        "Pryce",
+        "the development director",
+        "the fundraiser"
+      ]
+    },
+    "per_marek": {
+      "type": "person",
+      "text": "Marek Voss, 41, the conservatory's security lead, who runs the night gatehouse and the patrol radios.",
+      "aliases": [
+        "Marek",
+        "Voss",
+        "the security lead",
+        "the security man"
+      ]
+    },
+    "per_sunita": {
+      "type": "person",
+      "text": "Sunita Ellery, 34, the glasshouse systems engineer who maintains the vault's climate controls.",
+      "aliases": [
+        "Sunita",
+        "Ellery",
+        "the systems engineer",
+        "the climate engineer"
+      ]
+    },
+    "per_juno": {
+      "type": "person",
+      "text": "Juno Fairweather, 22, the orchid intern on a six-month placement from the horticultural college.",
+      "aliases": [
+        "Juno",
+        "Fairweather",
+        "the intern",
+        "the placement student"
+      ]
+    },
+    "per_thibault": {
+      "type": "person",
+      "text": "Thibault Renn, 39, the head propagator who raises the collection's plants from seed.",
+      "aliases": [
+        "Thibault",
+        "Renn",
+        "the head propagator",
+        "the grower"
+      ]
+    },
+    "per_rusk": {
+      "type": "person",
+      "text": "Dr. Imelda Rusk, 55, the murdered curator of the Orchid Vault.",
+      "aliases": [
+        "Imelda Rusk",
+        "Dr. Rusk",
+        "the curator",
+        "the murdered curator"
+      ]
+    },
+    "loc_orchid_vault": {
+      "type": "place",
+      "text": "The Orchid Vault, a sealed and climate-controlled glasshouse holding the conservatory's rarest specimens.",
+      "aliases": [
+        "the Orchid Vault",
+        "the vault",
+        "the orchid house",
+        "the sealed glasshouse"
+      ]
+    },
+    "loc_glass_hall": {
+      "type": "place",
+      "text": "The Glass Hall, the conservatory's office block of parquet floors and desks, where the curator, the development director and the propagator all work.",
+      "aliases": [
+        "the Glass Hall",
+        "the office block",
+        "the admin hall",
+        "the parquet hall"
+      ]
+    },
+    "loc_fern_walk": {
+      "type": "place",
+      "text": "The Fern Walk, the open outdoor path that links the Glass Hall to the Orchid Vault with no cover at all.",
+      "aliases": [
+        "the Fern Walk",
+        "the fern path",
+        "the outdoor walkway",
+        "the path to the vault"
+      ]
+    },
+    "loc_potting_shed": {
+      "type": "place",
+      "text": "The potting shed, a small equipment store against the west range, three hundred metres from the gatehouse.",
+      "aliases": [
+        "the potting shed",
+        "the tool shed",
+        "the west range store",
+        "the shed by the west range"
+      ]
+    },
+    "loc_nursery_block": {
+      "type": "place",
+      "text": "The propagation nursery, the indoor growing block where seedlings are raised and trays are labelled.",
+      "aliases": [
+        "the propagation nursery",
+        "the nursery",
+        "the growing house",
+        "the propagation block"
+      ]
+    },
+    "loc_boiler_room": {
+      "type": "place",
+      "text": "The boiler room, the services room that houses the remote terminal for the vault's climate controls.",
+      "aliases": [
+        "the boiler room",
+        "the services room",
+        "the plant room",
+        "the EC room"
+      ]
+    },
+    "loc_gatehouse": {
+      "type": "place",
+      "text": "The gatehouse, the small security room beside the automatic vehicle gate.",
+      "aliases": [
+        "the gatehouse",
+        "the security room",
+        "the guard hut",
+        "the gate lodge"
+      ]
+    },
+    "ev_vault_door": {
+      "type": "evidence",
+      "text": "The Orchid Vault's keypad lock died on Tuesday and the door has been held shut with a brass turnbuckle ever since, so the door records nothing about who passes through it.",
+      "aliases": [
+        "the broken lock",
+        "the vault door",
+        "the turnbuckle",
+        "the failed keypad"
+      ]
+    },
+    "ev_vent_crank": {
+      "type": "evidence",
+      "text": "The heavy brass vent crank from the vault's roof louvre, wiped clean but identified as the weapon that killed Dr. Rusk.",
+      "aliases": [
+        "the vent crank",
+        "the brass crank",
+        "the murder weapon",
+        "the louvre handle"
+      ]
+    },
+    "ev_rain": {
+      "type": "evidence",
+      "text": "A heavy downpour soaked the whole site from 22:00 until 23:00.",
+      "aliases": [
+        "the downpour",
+        "the rain",
+        "the storm",
+        "the wet weather"
+      ]
+    },
+    "ev_office_motion_log": {
+      "type": "evidence",
+      "text": "The Glass Hall's occupancy sensors log movement room by room, and Hollis Pryce's office shows no movement whatsoever between 22:15 and 22:45.",
+      "aliases": [
+        "the motion log",
+        "the occupancy sensor log",
+        "the office sensor record",
+        "the room sensor data"
+      ]
+    },
+    "ev_gate_log": {
+      "type": "evidence",
+      "text": "The automatic vehicle gate photographs and logs every number plate, including service vans, which the staff wrongly believe pass unrecorded.",
+      "aliases": [
+        "the gate log",
+        "the vehicle log",
+        "the plate record",
+        "the gate camera record"
+      ]
+    },
+    "ev_radio_log": {
+      "type": "evidence",
+      "text": "The site radio system logs which antenna relay carried each transmission, and Marek Voss's 22:00 and 22:45 check-ins were relayed by the potting-shed antenna, three hundred metres from the gatehouse.",
+      "aliases": [
+        "the radio log",
+        "the radio relay record",
+        "the transmission log",
+        "the antenna log"
+      ]
+    },
+    "ev_phone_recording": {
+      "type": "evidence",
+      "text": "Dr. Rusk habitually voice-recorded confrontations, and her phone holds a 21:45 to 21:53 recording of Thibault Renn shouting that she would regret her decision.",
+      "aliases": [
+        "the phone recording",
+        "Rusk's recording",
+        "the voice memo",
+        "the audio file"
+      ]
+    },
+    "ev_climate_logger": {
+      "type": "evidence",
+      "text": "The vault's climate logger is tamper-evident and recorded a sudden humidity spike at 22:22, exactly what happens when the door stands open for four minutes.",
+      "aliases": [
+        "the climate logger",
+        "the humidity log",
+        "the vault data logger",
+        "the climate record"
+      ]
+    },
+    "ev_boot_print": {
+      "type": "evidence",
+      "text": "A single clean boot print, a women's size 39 with a Vibram sole, sits in the silt of the vault's flooded spill tray.",
+      "aliases": [
+        "the boot print",
+        "the footprint",
+        "the size 39 print",
+        "the silt print"
+      ]
+    },
+    "ev_locker_pods": {
+      "type": "evidence",
+      "text": "Three unregistered orchid seed pods in a labelled jar were found in the intern locker bank.",
+      "aliases": [
+        "the seed pods",
+        "the pod jar",
+        "the locker jar",
+        "the stolen pods"
+      ]
+    },
+    "ev_audit_draft": {
+      "type": "evidence",
+      "text": "Dr. Rusk's draft inventory audit, found in her desk drawer, lists forty-one specimens missing from the collection and bears the handwritten note 'H.P. \u2014 Monday'.",
+      "aliases": [
+        "the audit draft",
+        "the inventory audit",
+        "Rusk's audit",
+        "the missing specimens list"
+      ]
+    },
+    "ev_pub_receipt": {
+      "type": "evidence",
+      "text": "A card receipt from the Bell and Anchor pub, four kilometres away, timed 22:19 and issued to Thibault Renn.",
+      "aliases": [
+        "the pub receipt",
+        "the Bell and Anchor receipt",
+        "the bar tab",
+        "the 22:19 receipt"
+      ]
+    },
+    "time_death_window": {
+      "type": "time",
+      "text": "The coroner places Dr. Rusk's death between 22:10 and 22:40.",
+      "aliases": [
+        "22:10",
+        "the coroner's window",
+        "the death window",
+        "the time of death window"
+      ]
+    }
+  },
+  "public_facts": [
+    "per_rusk",
+    "loc_orchid_vault",
+    "loc_glass_hall",
+    "loc_fern_walk",
+    "loc_potting_shed",
+    "loc_nursery_block",
+    "loc_boiler_room",
+    "loc_gatehouse",
+    "ev_vault_door",
+    "ev_vent_crank",
+    "ev_rain",
+    "time_death_window"
+  ],
+  "timeline": [
+    {
+      "actor": "per_rusk",
+      "place": "loc_glass_hall",
+      "from": "20:30",
+      "to": "21:53",
+      "verifiable_by": "ev_phone_recording"
+    },
+    {
+      "actor": "per_rusk",
+      "place": "loc_orchid_vault",
+      "from": "22:05",
+      "to": "22:25",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_juno",
+      "place": "loc_orchid_vault",
+      "from": "20:50",
+      "to": "21:40",
+      "verifiable_by": "per_sunita"
+    },
+    {
+      "actor": "per_juno",
+      "place": "loc_nursery_block",
+      "from": "21:55",
+      "to": "23:00",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_sunita",
+      "place": "loc_boiler_room",
+      "from": "20:30",
+      "to": "21:10",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_sunita",
+      "place": "loc_orchid_vault",
+      "from": "21:10",
+      "to": "21:35",
+      "verifiable_by": "per_juno"
+    },
+    {
+      "actor": "per_sunita",
+      "place": "loc_boiler_room",
+      "from": "21:40",
+      "to": "23:35",
+      "verifiable_by": "ev_climate_logger"
+    },
+    {
+      "actor": "per_sunita",
+      "place": "loc_gatehouse",
+      "from": "23:35",
+      "to": "23:41",
+      "verifiable_by": "ev_gate_log"
+    },
+    {
+      "actor": "per_thibault",
+      "place": "loc_nursery_block",
+      "from": "19:00",
+      "to": "21:40",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_thibault",
+      "place": "loc_glass_hall",
+      "from": "21:45",
+      "to": "21:55",
+      "verifiable_by": "ev_phone_recording"
+    },
+    {
+      "actor": "per_marek",
+      "place": "loc_gatehouse",
+      "from": "21:00",
+      "to": "21:50",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_marek",
+      "place": "loc_potting_shed",
+      "from": "21:50",
+      "to": "22:55",
+      "verifiable_by": "ev_radio_log"
+    },
+    {
+      "actor": "per_marek",
+      "place": "loc_orchid_vault",
+      "from": "23:05",
+      "to": "23:20",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_hollis",
+      "place": "loc_glass_hall",
+      "from": "20:00",
+      "to": "22:14",
+      "verifiable_by": "ev_office_motion_log"
+    },
+    {
+      "actor": "per_hollis",
+      "place": "loc_fern_walk",
+      "from": "22:14",
+      "to": "22:18",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_hollis",
+      "place": "loc_orchid_vault",
+      "from": "22:18",
+      "to": "22:32",
+      "verifiable_by": "ev_boot_print"
+    },
+    {
+      "actor": "per_hollis",
+      "place": "loc_fern_walk",
+      "from": "22:32",
+      "to": "22:38",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_hollis",
+      "place": "loc_glass_hall",
+      "from": "22:46",
+      "to": "23:10",
+      "verifiable_by": "ev_office_motion_log"
+    }
+  ],
+  "suspects": [
+    {
+      "id": "hollis",
+      "name": "Hollis Pryce",
+      "role": "development director",
+      "guilty": true,
+      "persona": "You are polished, warm and faintly offended to be asked anything at all. You answer in the language of fundraising \u2014 'let me be transparent with you' \u2014 and you never raise your voice, not once.",
+      "secret": "SECRET: For two years you have been lifting rare specimens out of the vault, replacing them with convincing divisions, and selling the originals through a buyer in Rotterdam to cover the conservatory's shortfall and take a share for yourself. Rusk's audit found forty-one missing plants and she told you on Friday that she would name you on Monday. You will claim you were at your desk in the Glass Hall all evening and never went near the vault.",
+      "knows": [
+        "ev_audit_draft"
+      ],
+      "lies": [
+        {
+          "claim": "I was in my office in the Glass Hall from eight o'clock until the guard knocked on my door just after eleven. I never left the building.",
+          "truth": "She left the Glass Hall at 22:14, walked the open Fern Walk to the Orchid Vault, struck Rusk with the brass vent crank at about 22:22, and was back at her desk by 22:46.",
+          "exposed_by": [
+            "ev_office_motion_log",
+            "ev_boot_print"
+          ]
+        },
+        {
+          "claim": "I never went anywhere near the vault that night. I don't know anything about a crank or a muddy footprint.",
+          "truth": "Her size 39 boots left the print in the vault's spill tray, and the logger's 22:22 humidity spike matches the four minutes she stood there with the door open.",
+          "exposed_by": [
+            "ev_boot_print",
+            "ev_climate_logger"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "marek",
+      "name": "Marek Voss",
+      "role": "security lead",
+      "guilty": false,
+      "persona": "You are blunt and tired, arms crossed, answering in short flat sentences. You get sharp and evasive the moment anyone mentions a bottle.",
+      "secret": "SECRET: You left the gatehouse unwatched and spent the evening in the potting shed with a half-bottle of rye, asleep in the chair until nearly eleven. You radioed a check-in at 22:00 purely to sound alert. You will claim you were at the gatehouse monitors all evening, and you will insist your radio call came from the gatehouse.",
+      "knows": [
+        "ev_gate_log",
+        "loc_gatehouse"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the gatehouse from nine onwards, watching the monitors, and I didn't move until my eleven o'clock round.",
+          "truth": "He was in the potting shed with a half-bottle of rye, asleep, and only radioed in at 22:00 to sound alert.",
+          "exposed_by": [
+            "ev_radio_log"
+          ]
+        },
+        {
+          "claim": "My ten o'clock radio check came from the gatehouse, same as always.",
+          "truth": "The relay carried his call from the potting-shed antenna, three hundred metres away from the gatehouse.",
+          "exposed_by": [
+            "ev_radio_log"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sunita",
+      "name": "Sunita Ellery",
+      "role": "glasshouse systems engineer",
+      "guilty": false,
+      "persona": "You are precise and technical, and you correct the detective's terminology before answering. You go clipped and cold the moment you feel cornered.",
+      "secret": "SECRET: A thermostat fault you failed to report killed eleven Miltonia specimens a month ago, and you have been quietly editing the vault's climate records ever since to hide it. You stayed until nearly midnight rewriting the logger from the boiler room terminal. You will claim you clocked off at nine, drove home, and never entered the vault.",
+      "knows": [
+        "ev_climate_logger"
+      ],
+      "lies": [
+        {
+          "claim": "I clocked off at nine and drove home. I wasn't on site when it happened.",
+          "truth": "She stayed until 23:41, working at the climate terminal in the boiler room and rewriting the vault's records.",
+          "exposed_by": [
+            "ev_gate_log",
+            "ev_climate_logger"
+          ]
+        },
+        {
+          "claim": "I never set foot in the vault that night.",
+          "truth": "She was inside the vault from 21:10 to 21:35, pulling the logger's local card.",
+          "exposed_by": [
+            "per_juno"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "juno",
+      "name": "Juno Fairweather",
+      "role": "orchid intern",
+      "guilty": false,
+      "persona": "You are anxious and over-talkative, apologising for things nobody asked about and filling every silence before the detective can.",
+      "secret": "SECRET: You took three unregistered orchid seed pods from the vault to sell to a collector online, because you owe money you cannot explain. You will claim you spent the whole evening labelling seed trays in the propagation nursery and that you know nothing about missing specimens.",
+      "knows": [
+        "ev_locker_pods",
+        "loc_orchid_vault"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the propagation nursery all evening, labelling seed trays.",
+          "truth": "She was in the Orchid Vault from 20:50 to 21:40, taking unregistered seed pods.",
+          "exposed_by": [
+            "per_sunita",
+            "ev_locker_pods"
+          ]
+        },
+        {
+          "claim": "I don't know anything about missing specimens. Why would I?",
+          "truth": "Three unregistered pods were sitting in a labelled jar in her own locker.",
+          "exposed_by": [
+            "ev_locker_pods",
+            "per_sunita"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "thibault",
+      "name": "Thibault Renn",
+      "role": "head propagator",
+      "guilty": false,
+      "persona": "You are guarded and slow, answering a question with a question of your own, and you go very quiet whenever Rusk's name comes up.",
+      "secret": "SECRET: Rusk caught you selling division stock on the side and told you at 21:45 that your contract would not be renewed; you shouted at her in the Glass Hall. Afterwards you drove to the Bell and Anchor and drank until midnight, though you told your partner you were working late. You will claim you left at six and went straight home, and that you and Rusk never argued.",
+      "knows": [
+        "ev_pub_receipt"
+      ],
+      "lies": [
+        {
+          "claim": "Imelda and I were on good terms. We never argued about anything.",
+          "truth": "They argued in the Glass Hall from 21:45 to 21:53, after she told him his contract was ending.",
+          "exposed_by": [
+            "ev_phone_recording"
+          ]
+        },
+        {
+          "claim": "I left at six and went straight home.",
+          "truth": "He was on site until 21:55 and then drove to the Bell and Anchor, where he was drinking by 22:19.",
+          "exposed_by": [
+            "ev_gate_log",
+            "ev_pub_receipt"
+          ]
+        }
+      ]
+    }
+  ],
+  "probe_questions": [
+    "Where were you between half past nine and eleven o'clock last night?",
+    "When did you last see Dr. Rusk alive, and what did she say?",
+    "The vault lock has been broken since Tuesday and the door cannot record anyone. Who knew that?",
+    "It rained hard from ten o'clock. Did you step outside at any point?",
+    "Do you know anything about specimens that have gone missing from the collection?"
+  ],
+  "generated_by": "deepseek-reasoner"
+}

@@ -56,6 +56,44 @@ HEADROOM_GB = 0.9
 DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
 
 
+def compute_capability():
+    if not torch.cuda.is_available():
+        return (0, 0)
+    return torch.cuda.get_device_capability(0)
+
+
+def pick_dtype(device=None):
+    """
+    Which precision to load in, and why.
+
+    On Volta and newer, fp16 runs on tensor cores and is a clear win:
+    half the memory and much faster.
+
+    On Pascal (compute capability 6.x) it is not. Native fp16 arithmetic
+    there runs at a small fraction of fp32 throughput, so fp16 buys
+    memory and COSTS speed. It is also the precision that overflows
+    inside attention on longer prompts, which shows up as NaN logits and
+    a suspect who answers "[...]".
+
+    So on pre-Volta the default is fp32: faster, and it does not blow up.
+    The cost is that it halves the model size you can fit, which on a
+    4 GB card means 0.5B rather than 1.5B.
+
+        set SANDBOX_DTYPE=fp16     override, if you want the memory back
+        set SANDBOX_DTYPE=fp32
+    """
+    forced = os.environ.get("SANDBOX_DTYPE", "").strip().lower()
+    if forced in ("fp16", "float16", "half"):
+        return torch.float16
+    if forced in ("fp32", "float32", "full"):
+        return torch.float32
+
+    device = device or DEVICE
+    if device != "cuda":
+        return torch.float32
+    return torch.float16 if compute_capability()[0] >= 7 else torch.float32
+
+
 def vram_gb():
     if not torch.cuda.is_available():
         return 0.0
@@ -79,14 +117,17 @@ def pick_model(budget_gb=None, allow_offload=None):
 
     budget = (budget_gb if budget_gb is not None else vram_gb()) - HEADROOM_GB
 
+    # fp32 weights are twice the size, so the budget buys half the model
+    scale = 1.0 if pick_dtype() == torch.float16 else 2.0
+
     for name in PREFERENCE:
-        if REGISTRY.get(name, 999) <= budget:
+        if REGISTRY.get(name, 999) * scale <= budget:
             return name, False
 
     if allow_offload:
         # one step above what fits, spilled to CPU
         for name in PREFERENCE:
-            if REGISTRY.get(name, 999) <= budget * 2.2:
+            if REGISTRY.get(name, 999) * scale <= budget * 2.2:
                 return name, True
 
     return PREFERENCE[-1], False
@@ -110,13 +151,18 @@ def load_model(name=None, device=None, quiet=False, offload=None):
 
     if not quiet:
         size = REGISTRY.get(name)
+        dt_name = "fp16" if pick_dtype(device) == torch.float16 else "fp32"
+        mult = 1 if dt_name == "fp16" else 2
         where = f"{device}{' + cpu offload' if offload else ''}"
-        print(f"loading {name} on {where} ..."
-              + (f"  (~{size:.1f} GB fp16, card has {vram_gb():.1f} GB)"
+        print(f"loading {name} on {where} as {dt_name} ..."
+              + (f"  (~{size*mult:.1f} GB, card has {vram_gb():.1f} GB)"
                  if size and device == "cuda" else ""))
+        if device == "cuda" and compute_capability()[0] < 7 and dt_name == "fp32":
+            print("  fp32 chosen: this card's fp16 is slower than fp32 and "
+                  "overflows in attention")
 
     tok = AutoTokenizer.from_pretrained(name)
-    dt = torch.float16 if device == "cuda" else torch.float32
+    dt = pick_dtype(device)
 
     kwargs = {"attn_implementation": "eager"}
     if offload and device == "cuda":
@@ -170,8 +216,13 @@ def tolerance(model):
 if __name__ == "__main__":
     print(f"cuda: {torch.cuda.is_available()}")
     if torch.cuda.is_available():
+        cc = compute_capability()
         print(f"card: {torch.cuda.get_device_name(0)}  "
-              f"{vram_gb():.1f} GB  cc {torch.cuda.get_device_capability(0)}")
+              f"{vram_gb():.1f} GB  cc {cc[0]}.{cc[1]}")
+    dt = pick_dtype()
+    print(f"dtype: {dt}"
+          + ("   (pre-Volta: fp16 here is slower than fp32 and overflows)"
+             if compute_capability()[0] in (6,) and dt == torch.float32 else ""))
     print()
     for budget in (4, 6, 8, 12, 16, 24):
         fits, off = pick_model(budget_gb=budget)

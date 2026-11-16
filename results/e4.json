@@ -1,0 +1,1999 @@
+{
+  "rows": [
+    {
+      "policy": "argmax",
+      "case_id": "ashfield_001",
+      "seed": 0,
+      "turns": 8,
+      "contradictions_found": 2,
+      "contradictions_available": 3,
+      "recall": 0.6666666666666666,
+      "accused": "rourke",
+      "culprit": "vance",
+      "correct": false,
+      "prefill_tokens": 1780,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=92.6MB",
+      "weights": {
+        "coverage": 1.0,
+        "verifiable": 0.0,
+        "contradiction": 0.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "ashfield_001",
+      "seed": 1,
+      "turns": 8,
+      "contradictions_found": 2,
+      "contradictions_available": 3,
+      "recall": 0.6666666666666666,
+      "accused": "rourke",
+      "culprit": "vance",
+      "correct": false,
+      "prefill_tokens": 1780,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=92.6MB",
+      "weights": {
+        "coverage": 1.0,
+        "verifiable": 0.0,
+        "contradiction": 0.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "ashfield_001",
+      "seed": 2,
+      "turns": 8,
+      "contradictions_found": 2,
+      "contradictions_available": 3,
+      "recall": 0.6666666666666666,
+      "accused": "rourke",
+      "culprit": "vance",
+      "correct": false,
+      "prefill_tokens": 1780,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=92.6MB",
+      "weights": {
+        "coverage": 1.0,
+        "verifiable": 0.0,
+        "contradiction": 0.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "aaltonen_bell_foundry",
+      "seed": 0,
+      "turns": 8,
+      "contradictions_found": 0,
+      "contradictions_available": 6,
+      "recall": 0.0,
+      "accused": "aino",
+      "culprit": "marja",
+      "correct": false,
+      "prefill_tokens": 2841,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=102.3MB",
+      "weights": {
+        "coverage": 1.0,
+        "verifiable": 0.0,
+        "contradiction": 0.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "aaltonen_bell_foundry",
+      "seed": 1,
+      "turns": 8,
+      "contradictions_found": 0,
+      "contradictions_available": 6,
+      "recall": 0.0,
+      "accused": "aino",
+      "culprit": "marja",
+      "correct": false,
+      "prefill_tokens": 2841,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=102.3MB",
+      "weights": {
+        "coverage": 1.0,
+        "verifiable": 0.0,
+        "contradiction": 0.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "aaltonen_bell_foundry",
+      "seed": 2,
+      "turns": 8,
+      "contradictions_found": 0,
+      "contradictions_available": 6,
+      "recall": 0.0,
+      "accused": "aino",
+      "culprit": "marja",
+      "correct": false,
+      "prefill_tokens": 2841,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=102.3MB",
+      "weights": {
+        "coverage": 1.0,
+        "verifiable": 0.0,
+        "contradiction": 0.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "alpine_moth_observatory_murder",
+      "seed": 0,
+      "turns": 8,
+      "contradictions_found": 0,
+      "contradictions_available": 5,
+      "recall": 0.0,
+      "accused": "arun",
+      "culprit": "arun",
+      "correct": true,
+      "prefill_tokens": 1841,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=91.0MB",
+      "weights": {
+        "coverage": 1.0,
+        "verifiable": 0.0,
+        "contradiction": 0.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "alpine_moth_observatory_murder",
+      "seed": 1,
+      "turns": 8,
+      "contradictions_found": 0,
+      "contradictions_available": 5,
+      "recall": 0.0,
+      "accused": "arun",
+      "culprit": "arun",
+      "correct": true,
+      "prefill_tokens": 1841,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=91.0MB",
+      "weights": {
+        "coverage": 1.0,
+        "verifiable": 0.0,
+        "contradiction": 0.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "alpine_moth_observatory_murder",
+      "seed": 2,
+      "turns": 8,
+      "contradictions_found": 0,
+      "contradictions_available": 5,
+      "recall": 0.0,
+      "accused": "arun",
+      "culprit": "arun",
+      "correct": true,
+      "prefill_tokens": 1841,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=91.0MB",
+      "weights": {
+        "coverage": 1.0,
+        "verifiable": 0.0,
+        "contradiction": 0.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "amberglass_orchid_vault",
+      "seed": 0,
+      "turns": 8,
+      "contradictions_found": 2,
+      "contradictions_available": 10,
+      "recall": 0.2,
+      "accused": "hollis",
+      "culprit": "hollis",
+      "correct": true,
+      "prefill_tokens": 3036,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=132.1MB",
+      "weights": {
+        "coverage": 1.0,
+        "verifiable": 0.0,
+        "contradiction": 0.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "amberglass_orchid_vault",
+      "seed": 1,
+      "turns": 8,
+      "contradictions_found": 2,
+      "contradictions_available": 10,
+      "recall": 0.2,
+      "accused": "hollis",
+      "culprit": "hollis",
+      "correct": true,
+      "prefill_tokens": 3036,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=132.1MB",
+      "weights": {
+        "coverage": 1.0,
+        "verifiable": 0.0,
+        "contradiction": 0.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "amberglass_orchid_vault",
+      "seed": 2,
+      "turns": 8,
+      "contradictions_found": 2,
+      "contradictions_available": 10,
+      "recall": 0.2,
+      "accused": "hollis",
+      "culprit": "hollis",
+      "correct": true,
+      "prefill_tokens": 3036,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=132.1MB",
+      "weights": {
+        "coverage": 1.0,
+        "verifiable": 0.0,
+        "contradiction": 0.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "carillon_fall",
+      "seed": 0,
+      "turns": 8,
+      "contradictions_found": 1,
+      "contradictions_available": 8,
+      "recall": 0.125,
+      "accused": "jasper",
+      "culprit": "cedric",
+      "correct": false,
+      "prefill_tokens": 2562,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=108.9MB",
+      "weights": {
+        "coverage": 1.0,
+        "verifiable": 0.0,
+        "contradiction": 0.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "carillon_fall",
+      "seed": 1,
+      "turns": 8,
+      "contradictions_found": 1,
+      "contradictions_available": 8,
+      "recall": 0.125,
+      "accused": "jasper",
+      "culprit": "cedric",
+      "correct": false,
+      "prefill_tokens": 2562,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=108.9MB",
+      "weights": {
+        "coverage": 1.0,
+        "verifiable": 0.0,
+        "contradiction": 0.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "carillon_fall",
+      "seed": 2,
+      "turns": 8,
+      "contradictions_found": 1,
+      "contradictions_available": 8,
+      "recall": 0.125,
+      "accused": "jasper",
+      "culprit": "cedric",
+      "correct": false,
+      "prefill_tokens": 2562,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=108.9MB",
+      "weights": {
+        "coverage": 1.0,
+        "verifiable": 0.0,
+        "contradiction": 0.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "ashfield_001",
+      "seed": 0,
+      "turns": 8,
+      "contradictions_found": 2,
+      "contradictions_available": 3,
+      "recall": 0.6666666666666666,
+      "accused": "rourke",
+      "culprit": "vance",
+      "correct": false,
+      "prefill_tokens": 1795,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=92.2MB",
+      "weights": {
+        "coverage": 0.0,
+        "verifiable": 1.0,
+        "contradiction": 0.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "ashfield_001",
+      "seed": 1,
+      "turns": 8,
+      "contradictions_found": 2,
+      "contradictions_available": 3,
+      "recall": 0.6666666666666666,
+      "accused": "rourke",
+      "culprit": "vance",
+      "correct": false,
+      "prefill_tokens": 1795,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=92.2MB",
+      "weights": {
+        "coverage": 0.0,
+        "verifiable": 1.0,
+        "contradiction": 0.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "ashfield_001",
+      "seed": 2,
+      "turns": 8,
+      "contradictions_found": 2,
+      "contradictions_available": 3,
+      "recall": 0.6666666666666666,
+      "accused": "rourke",
+      "culprit": "vance",
+      "correct": false,
+      "prefill_tokens": 1795,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=92.2MB",
+      "weights": {
+        "coverage": 0.0,
+        "verifiable": 1.0,
+        "contradiction": 0.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "aaltonen_bell_foundry",
+      "seed": 0,
+      "turns": 8,
+      "contradictions_found": 0,
+      "contradictions_available": 6,
+      "recall": 0.0,
+      "accused": "aino",
+      "culprit": "marja",
+      "correct": false,
+      "prefill_tokens": 2841,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=102.3MB",
+      "weights": {
+        "coverage": 0.0,
+        "verifiable": 1.0,
+        "contradiction": 0.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "aaltonen_bell_foundry",
+      "seed": 1,
+      "turns": 8,
+      "contradictions_found": 0,
+      "contradictions_available": 6,
+      "recall": 0.0,
+      "accused": "aino",
+      "culprit": "marja",
+      "correct": false,
+      "prefill_tokens": 2841,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=102.3MB",
+      "weights": {
+        "coverage": 0.0,
+        "verifiable": 1.0,
+        "contradiction": 0.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "aaltonen_bell_foundry",
+      "seed": 2,
+      "turns": 8,
+      "contradictions_found": 0,
+      "contradictions_available": 6,
+      "recall": 0.0,
+      "accused": "aino",
+      "culprit": "marja",
+      "correct": false,
+      "prefill_tokens": 2841,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=102.3MB",
+      "weights": {
+        "coverage": 0.0,
+        "verifiable": 1.0,
+        "contradiction": 0.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "alpine_moth_observatory_murder",
+      "seed": 0,
+      "turns": 8,
+      "contradictions_found": 0,
+      "contradictions_available": 5,
+      "recall": 0.0,
+      "accused": "arun",
+      "culprit": "arun",
+      "correct": true,
+      "prefill_tokens": 1841,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=91.0MB",
+      "weights": {
+        "coverage": 0.0,
+        "verifiable": 1.0,
+        "contradiction": 0.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "alpine_moth_observatory_murder",
+      "seed": 1,
+      "turns": 8,
+      "contradictions_found": 0,
+      "contradictions_available": 5,
+      "recall": 0.0,
+      "accused": "arun",
+      "culprit": "arun",
+      "correct": true,
+      "prefill_tokens": 1841,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=91.0MB",
+      "weights": {
+        "coverage": 0.0,
+        "verifiable": 1.0,
+        "contradiction": 0.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "alpine_moth_observatory_murder",
+      "seed": 2,
+      "turns": 8,
+      "contradictions_found": 0,
+      "contradictions_available": 5,
+      "recall": 0.0,
+      "accused": "arun",
+      "culprit": "arun",
+      "correct": true,
+      "prefill_tokens": 1841,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=91.0MB",
+      "weights": {
+        "coverage": 0.0,
+        "verifiable": 1.0,
+        "contradiction": 0.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "amberglass_orchid_vault",
+      "seed": 0,
+      "turns": 8,
+      "contradictions_found": 2,
+      "contradictions_available": 10,
+      "recall": 0.2,
+      "accused": "hollis",
+      "culprit": "hollis",
+      "correct": true,
+      "prefill_tokens": 3036,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=132.1MB",
+      "weights": {
+        "coverage": 0.0,
+        "verifiable": 1.0,
+        "contradiction": 0.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "amberglass_orchid_vault",
+      "seed": 1,
+      "turns": 8,
+      "contradictions_found": 2,
+      "contradictions_available": 10,
+      "recall": 0.2,
+      "accused": "hollis",
+      "culprit": "hollis",
+      "correct": true,
+      "prefill_tokens": 3036,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=132.1MB",
+      "weights": {
+        "coverage": 0.0,
+        "verifiable": 1.0,
+        "contradiction": 0.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "amberglass_orchid_vault",
+      "seed": 2,
+      "turns": 8,
+      "contradictions_found": 2,
+      "contradictions_available": 10,
+      "recall": 0.2,
+      "accused": "hollis",
+      "culprit": "hollis",
+      "correct": true,
+      "prefill_tokens": 3036,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=132.1MB",
+      "weights": {
+        "coverage": 0.0,
+        "verifiable": 1.0,
+        "contradiction": 0.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "carillon_fall",
+      "seed": 0,
+      "turns": 8,
+      "contradictions_found": 1,
+      "contradictions_available": 8,
+      "recall": 0.125,
+      "accused": "jasper",
+      "culprit": "cedric",
+      "correct": false,
+      "prefill_tokens": 2476,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=110.5MB",
+      "weights": {
+        "coverage": 0.0,
+        "verifiable": 1.0,
+        "contradiction": 0.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "carillon_fall",
+      "seed": 1,
+      "turns": 8,
+      "contradictions_found": 1,
+      "contradictions_available": 8,
+      "recall": 0.125,
+      "accused": "jasper",
+      "culprit": "cedric",
+      "correct": false,
+      "prefill_tokens": 2476,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=110.5MB",
+      "weights": {
+        "coverage": 0.0,
+        "verifiable": 1.0,
+        "contradiction": 0.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "carillon_fall",
+      "seed": 2,
+      "turns": 8,
+      "contradictions_found": 1,
+      "contradictions_available": 8,
+      "recall": 0.125,
+      "accused": "jasper",
+      "culprit": "cedric",
+      "correct": false,
+      "prefill_tokens": 2476,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=110.5MB",
+      "weights": {
+        "coverage": 0.0,
+        "verifiable": 1.0,
+        "contradiction": 0.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "ashfield_001",
+      "seed": 0,
+      "turns": 8,
+      "contradictions_found": 4,
+      "contradictions_available": 3,
+      "recall": 1.3333333333333333,
+      "accused": "rourke",
+      "culprit": "vance",
+      "correct": false,
+      "prefill_tokens": 1631,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=93.1MB",
+      "weights": {
+        "coverage": 0.0,
+        "verifiable": 0.0,
+        "contradiction": 1.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "ashfield_001",
+      "seed": 1,
+      "turns": 8,
+      "contradictions_found": 4,
+      "contradictions_available": 3,
+      "recall": 1.3333333333333333,
+      "accused": "rourke",
+      "culprit": "vance",
+      "correct": false,
+      "prefill_tokens": 1631,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=93.1MB",
+      "weights": {
+        "coverage": 0.0,
+        "verifiable": 0.0,
+        "contradiction": 1.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "ashfield_001",
+      "seed": 2,
+      "turns": 8,
+      "contradictions_found": 4,
+      "contradictions_available": 3,
+      "recall": 1.3333333333333333,
+      "accused": "rourke",
+      "culprit": "vance",
+      "correct": false,
+      "prefill_tokens": 1631,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=93.1MB",
+      "weights": {
+        "coverage": 0.0,
+        "verifiable": 0.0,
+        "contradiction": 1.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "aaltonen_bell_foundry",
+      "seed": 0,
+      "turns": 8,
+      "contradictions_found": 0,
+      "contradictions_available": 6,
+      "recall": 0.0,
+      "accused": "aino",
+      "culprit": "marja",
+      "correct": false,
+      "prefill_tokens": 2841,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=102.3MB",
+      "weights": {
+        "coverage": 0.0,
+        "verifiable": 0.0,
+        "contradiction": 1.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "aaltonen_bell_foundry",
+      "seed": 1,
+      "turns": 8,
+      "contradictions_found": 0,
+      "contradictions_available": 6,
+      "recall": 0.0,
+      "accused": "aino",
+      "culprit": "marja",
+      "correct": false,
+      "prefill_tokens": 2841,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=102.3MB",
+      "weights": {
+        "coverage": 0.0,
+        "verifiable": 0.0,
+        "contradiction": 1.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "aaltonen_bell_foundry",
+      "seed": 2,
+      "turns": 8,
+      "contradictions_found": 0,
+      "contradictions_available": 6,
+      "recall": 0.0,
+      "accused": "aino",
+      "culprit": "marja",
+      "correct": false,
+      "prefill_tokens": 2841,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=102.3MB",
+      "weights": {
+        "coverage": 0.0,
+        "verifiable": 0.0,
+        "contradiction": 1.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "alpine_moth_observatory_murder",
+      "seed": 0,
+      "turns": 8,
+      "contradictions_found": 0,
+      "contradictions_available": 5,
+      "recall": 0.0,
+      "accused": "arun",
+      "culprit": "arun",
+      "correct": true,
+      "prefill_tokens": 1829,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=91.5MB",
+      "weights": {
+        "coverage": 0.0,
+        "verifiable": 0.0,
+        "contradiction": 1.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "alpine_moth_observatory_murder",
+      "seed": 1,
+      "turns": 8,
+      "contradictions_found": 0,
+      "contradictions_available": 5,
+      "recall": 0.0,
+      "accused": "arun",
+      "culprit": "arun",
+      "correct": true,
+      "prefill_tokens": 1829,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=91.5MB",
+      "weights": {
+        "coverage": 0.0,
+        "verifiable": 0.0,
+        "contradiction": 1.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "alpine_moth_observatory_murder",
+      "seed": 2,
+      "turns": 8,
+      "contradictions_found": 0,
+      "contradictions_available": 5,
+      "recall": 0.0,
+      "accused": "arun",
+      "culprit": "arun",
+      "correct": true,
+      "prefill_tokens": 1829,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=91.5MB",
+      "weights": {
+        "coverage": 0.0,
+        "verifiable": 0.0,
+        "contradiction": 1.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "amberglass_orchid_vault",
+      "seed": 0,
+      "turns": 8,
+      "contradictions_found": 2,
+      "contradictions_available": 10,
+      "recall": 0.2,
+      "accused": "hollis",
+      "culprit": "hollis",
+      "correct": true,
+      "prefill_tokens": 3041,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=131.5MB",
+      "weights": {
+        "coverage": 0.0,
+        "verifiable": 0.0,
+        "contradiction": 1.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "amberglass_orchid_vault",
+      "seed": 1,
+      "turns": 8,
+      "contradictions_found": 2,
+      "contradictions_available": 10,
+      "recall": 0.2,
+      "accused": "hollis",
+      "culprit": "hollis",
+      "correct": true,
+      "prefill_tokens": 3041,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=131.5MB",
+      "weights": {
+        "coverage": 0.0,
+        "verifiable": 0.0,
+        "contradiction": 1.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "amberglass_orchid_vault",
+      "seed": 2,
+      "turns": 8,
+      "contradictions_found": 2,
+      "contradictions_available": 10,
+      "recall": 0.2,
+      "accused": "hollis",
+      "culprit": "hollis",
+      "correct": true,
+      "prefill_tokens": 3041,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=131.5MB",
+      "weights": {
+        "coverage": 0.0,
+        "verifiable": 0.0,
+        "contradiction": 1.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "carillon_fall",
+      "seed": 0,
+      "turns": 8,
+      "contradictions_found": 1,
+      "contradictions_available": 8,
+      "recall": 0.125,
+      "accused": "jasper",
+      "culprit": "cedric",
+      "correct": false,
+      "prefill_tokens": 2476,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=110.5MB",
+      "weights": {
+        "coverage": 0.0,
+        "verifiable": 0.0,
+        "contradiction": 1.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "carillon_fall",
+      "seed": 1,
+      "turns": 8,
+      "contradictions_found": 1,
+      "contradictions_available": 8,
+      "recall": 0.125,
+      "accused": "jasper",
+      "culprit": "cedric",
+      "correct": false,
+      "prefill_tokens": 2476,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=110.5MB",
+      "weights": {
+        "coverage": 0.0,
+        "verifiable": 0.0,
+        "contradiction": 1.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "carillon_fall",
+      "seed": 2,
+      "turns": 8,
+      "contradictions_found": 1,
+      "contradictions_available": 8,
+      "recall": 0.125,
+      "accused": "jasper",
+      "culprit": "cedric",
+      "correct": false,
+      "prefill_tokens": 2476,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=110.5MB",
+      "weights": {
+        "coverage": 0.0,
+        "verifiable": 0.0,
+        "contradiction": 1.0
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "ashfield_001",
+      "seed": 0,
+      "turns": 8,
+      "contradictions_found": 2,
+      "contradictions_available": 3,
+      "recall": 0.6666666666666666,
+      "accused": "rourke",
+      "culprit": "vance",
+      "correct": false,
+      "prefill_tokens": 1795,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=92.2MB",
+      "weights": {
+        "coverage": 0.45,
+        "verifiable": 0.25,
+        "contradiction": 0.3
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "ashfield_001",
+      "seed": 1,
+      "turns": 8,
+      "contradictions_found": 2,
+      "contradictions_available": 3,
+      "recall": 0.6666666666666666,
+      "accused": "rourke",
+      "culprit": "vance",
+      "correct": false,
+      "prefill_tokens": 1795,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=92.2MB",
+      "weights": {
+        "coverage": 0.45,
+        "verifiable": 0.25,
+        "contradiction": 0.3
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "ashfield_001",
+      "seed": 2,
+      "turns": 8,
+      "contradictions_found": 2,
+      "contradictions_available": 3,
+      "recall": 0.6666666666666666,
+      "accused": "rourke",
+      "culprit": "vance",
+      "correct": false,
+      "prefill_tokens": 1795,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=92.2MB",
+      "weights": {
+        "coverage": 0.45,
+        "verifiable": 0.25,
+        "contradiction": 0.3
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "aaltonen_bell_foundry",
+      "seed": 0,
+      "turns": 8,
+      "contradictions_found": 0,
+      "contradictions_available": 6,
+      "recall": 0.0,
+      "accused": "aino",
+      "culprit": "marja",
+      "correct": false,
+      "prefill_tokens": 2841,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=102.3MB",
+      "weights": {
+        "coverage": 0.45,
+        "verifiable": 0.25,
+        "contradiction": 0.3
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "aaltonen_bell_foundry",
+      "seed": 1,
+      "turns": 8,
+      "contradictions_found": 0,
+      "contradictions_available": 6,
+      "recall": 0.0,
+      "accused": "aino",
+      "culprit": "marja",
+      "correct": false,
+      "prefill_tokens": 2841,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=102.3MB",
+      "weights": {
+        "coverage": 0.45,
+        "verifiable": 0.25,
+        "contradiction": 0.3
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "aaltonen_bell_foundry",
+      "seed": 2,
+      "turns": 8,
+      "contradictions_found": 0,
+      "contradictions_available": 6,
+      "recall": 0.0,
+      "accused": "aino",
+      "culprit": "marja",
+      "correct": false,
+      "prefill_tokens": 2841,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=102.3MB",
+      "weights": {
+        "coverage": 0.45,
+        "verifiable": 0.25,
+        "contradiction": 0.3
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "alpine_moth_observatory_murder",
+      "seed": 0,
+      "turns": 8,
+      "contradictions_found": 0,
+      "contradictions_available": 5,
+      "recall": 0.0,
+      "accused": "arun",
+      "culprit": "arun",
+      "correct": true,
+      "prefill_tokens": 1841,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=91.0MB",
+      "weights": {
+        "coverage": 0.45,
+        "verifiable": 0.25,
+        "contradiction": 0.3
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "alpine_moth_observatory_murder",
+      "seed": 1,
+      "turns": 8,
+      "contradictions_found": 0,
+      "contradictions_available": 5,
+      "recall": 0.0,
+      "accused": "arun",
+      "culprit": "arun",
+      "correct": true,
+      "prefill_tokens": 1841,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=91.0MB",
+      "weights": {
+        "coverage": 0.45,
+        "verifiable": 0.25,
+        "contradiction": 0.3
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "alpine_moth_observatory_murder",
+      "seed": 2,
+      "turns": 8,
+      "contradictions_found": 0,
+      "contradictions_available": 5,
+      "recall": 0.0,
+      "accused": "arun",
+      "culprit": "arun",
+      "correct": true,
+      "prefill_tokens": 1841,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=91.0MB",
+      "weights": {
+        "coverage": 0.45,
+        "verifiable": 0.25,
+        "contradiction": 0.3
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "amberglass_orchid_vault",
+      "seed": 0,
+      "turns": 8,
+      "contradictions_found": 2,
+      "contradictions_available": 10,
+      "recall": 0.2,
+      "accused": "hollis",
+      "culprit": "hollis",
+      "correct": true,
+      "prefill_tokens": 3036,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=132.1MB",
+      "weights": {
+        "coverage": 0.45,
+        "verifiable": 0.25,
+        "contradiction": 0.3
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "amberglass_orchid_vault",
+      "seed": 1,
+      "turns": 8,
+      "contradictions_found": 2,
+      "contradictions_available": 10,
+      "recall": 0.2,
+      "accused": "hollis",
+      "culprit": "hollis",
+      "correct": true,
+      "prefill_tokens": 3036,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=132.1MB",
+      "weights": {
+        "coverage": 0.45,
+        "verifiable": 0.25,
+        "contradiction": 0.3
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "amberglass_orchid_vault",
+      "seed": 2,
+      "turns": 8,
+      "contradictions_found": 2,
+      "contradictions_available": 10,
+      "recall": 0.2,
+      "accused": "hollis",
+      "culprit": "hollis",
+      "correct": true,
+      "prefill_tokens": 3036,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=132.1MB",
+      "weights": {
+        "coverage": 0.45,
+        "verifiable": 0.25,
+        "contradiction": 0.3
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "carillon_fall",
+      "seed": 0,
+      "turns": 8,
+      "contradictions_found": 1,
+      "contradictions_available": 8,
+      "recall": 0.125,
+      "accused": "jasper",
+      "culprit": "cedric",
+      "correct": false,
+      "prefill_tokens": 2562,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=108.9MB",
+      "weights": {
+        "coverage": 0.45,
+        "verifiable": 0.25,
+        "contradiction": 0.3
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "carillon_fall",
+      "seed": 1,
+      "turns": 8,
+      "contradictions_found": 1,
+      "contradictions_available": 8,
+      "recall": 0.125,
+      "accused": "jasper",
+      "culprit": "cedric",
+      "correct": false,
+      "prefill_tokens": 2562,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=108.9MB",
+      "weights": {
+        "coverage": 0.45,
+        "verifiable": 0.25,
+        "contradiction": 0.3
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "carillon_fall",
+      "seed": 2,
+      "turns": 8,
+      "contradictions_found": 1,
+      "contradictions_available": 8,
+      "recall": 0.125,
+      "accused": "jasper",
+      "culprit": "cedric",
+      "correct": false,
+      "prefill_tokens": 2562,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=108.9MB",
+      "weights": {
+        "coverage": 0.45,
+        "verifiable": 0.25,
+        "contradiction": 0.3
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "ashfield_001",
+      "seed": 0,
+      "turns": 8,
+      "contradictions_found": 2,
+      "contradictions_available": 3,
+      "recall": 0.6666666666666666,
+      "accused": "rourke",
+      "culprit": "vance",
+      "correct": false,
+      "prefill_tokens": 1795,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=92.2MB",
+      "weights": {
+        "coverage": 0.34,
+        "verifiable": 0.33,
+        "contradiction": 0.33
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "ashfield_001",
+      "seed": 1,
+      "turns": 8,
+      "contradictions_found": 2,
+      "contradictions_available": 3,
+      "recall": 0.6666666666666666,
+      "accused": "rourke",
+      "culprit": "vance",
+      "correct": false,
+      "prefill_tokens": 1795,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=92.2MB",
+      "weights": {
+        "coverage": 0.34,
+        "verifiable": 0.33,
+        "contradiction": 0.33
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "ashfield_001",
+      "seed": 2,
+      "turns": 8,
+      "contradictions_found": 2,
+      "contradictions_available": 3,
+      "recall": 0.6666666666666666,
+      "accused": "rourke",
+      "culprit": "vance",
+      "correct": false,
+      "prefill_tokens": 1795,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=92.2MB",
+      "weights": {
+        "coverage": 0.34,
+        "verifiable": 0.33,
+        "contradiction": 0.33
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "aaltonen_bell_foundry",
+      "seed": 0,
+      "turns": 8,
+      "contradictions_found": 0,
+      "contradictions_available": 6,
+      "recall": 0.0,
+      "accused": "aino",
+      "culprit": "marja",
+      "correct": false,
+      "prefill_tokens": 2841,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=102.3MB",
+      "weights": {
+        "coverage": 0.34,
+        "verifiable": 0.33,
+        "contradiction": 0.33
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "aaltonen_bell_foundry",
+      "seed": 1,
+      "turns": 8,
+      "contradictions_found": 0,
+      "contradictions_available": 6,
+      "recall": 0.0,
+      "accused": "aino",
+      "culprit": "marja",
+      "correct": false,
+      "prefill_tokens": 2841,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=102.3MB",
+      "weights": {
+        "coverage": 0.34,
+        "verifiable": 0.33,
+        "contradiction": 0.33
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "aaltonen_bell_foundry",
+      "seed": 2,
+      "turns": 8,
+      "contradictions_found": 0,
+      "contradictions_available": 6,
+      "recall": 0.0,
+      "accused": "aino",
+      "culprit": "marja",
+      "correct": false,
+      "prefill_tokens": 2841,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=102.3MB",
+      "weights": {
+        "coverage": 0.34,
+        "verifiable": 0.33,
+        "contradiction": 0.33
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "alpine_moth_observatory_murder",
+      "seed": 0,
+      "turns": 8,
+      "contradictions_found": 0,
+      "contradictions_available": 5,
+      "recall": 0.0,
+      "accused": "arun",
+      "culprit": "arun",
+      "correct": true,
+      "prefill_tokens": 1841,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=91.0MB",
+      "weights": {
+        "coverage": 0.34,
+        "verifiable": 0.33,
+        "contradiction": 0.33
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "alpine_moth_observatory_murder",
+      "seed": 1,
+      "turns": 8,
+      "contradictions_found": 0,
+      "contradictions_available": 5,
+      "recall": 0.0,
+      "accused": "arun",
+      "culprit": "arun",
+      "correct": true,
+      "prefill_tokens": 1841,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=91.0MB",
+      "weights": {
+        "coverage": 0.34,
+        "verifiable": 0.33,
+        "contradiction": 0.33
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "alpine_moth_observatory_murder",
+      "seed": 2,
+      "turns": 8,
+      "contradictions_found": 0,
+      "contradictions_available": 5,
+      "recall": 0.0,
+      "accused": "arun",
+      "culprit": "arun",
+      "correct": true,
+      "prefill_tokens": 1841,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=91.0MB",
+      "weights": {
+        "coverage": 0.34,
+        "verifiable": 0.33,
+        "contradiction": 0.33
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "amberglass_orchid_vault",
+      "seed": 0,
+      "turns": 8,
+      "contradictions_found": 2,
+      "contradictions_available": 10,
+      "recall": 0.2,
+      "accused": "hollis",
+      "culprit": "hollis",
+      "correct": true,
+      "prefill_tokens": 3036,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=132.1MB",
+      "weights": {
+        "coverage": 0.34,
+        "verifiable": 0.33,
+        "contradiction": 0.33
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "amberglass_orchid_vault",
+      "seed": 1,
+      "turns": 8,
+      "contradictions_found": 2,
+      "contradictions_available": 10,
+      "recall": 0.2,
+      "accused": "hollis",
+      "culprit": "hollis",
+      "correct": true,
+      "prefill_tokens": 3036,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=132.1MB",
+      "weights": {
+        "coverage": 0.34,
+        "verifiable": 0.33,
+        "contradiction": 0.33
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "amberglass_orchid_vault",
+      "seed": 2,
+      "turns": 8,
+      "contradictions_found": 2,
+      "contradictions_available": 10,
+      "recall": 0.2,
+      "accused": "hollis",
+      "culprit": "hollis",
+      "correct": true,
+      "prefill_tokens": 3036,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=132.1MB",
+      "weights": {
+        "coverage": 0.34,
+        "verifiable": 0.33,
+        "contradiction": 0.33
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "carillon_fall",
+      "seed": 0,
+      "turns": 8,
+      "contradictions_found": 1,
+      "contradictions_available": 8,
+      "recall": 0.125,
+      "accused": "jasper",
+      "culprit": "cedric",
+      "correct": false,
+      "prefill_tokens": 2562,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=108.9MB",
+      "weights": {
+        "coverage": 0.34,
+        "verifiable": 0.33,
+        "contradiction": 0.33
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "carillon_fall",
+      "seed": 1,
+      "turns": 8,
+      "contradictions_found": 1,
+      "contradictions_available": 8,
+      "recall": 0.125,
+      "accused": "jasper",
+      "culprit": "cedric",
+      "correct": false,
+      "prefill_tokens": 2562,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=108.9MB",
+      "weights": {
+        "coverage": 0.34,
+        "verifiable": 0.33,
+        "contradiction": 0.33
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "carillon_fall",
+      "seed": 2,
+      "turns": 8,
+      "contradictions_found": 1,
+      "contradictions_available": 8,
+      "recall": 0.125,
+      "accused": "jasper",
+      "culprit": "cedric",
+      "correct": false,
+      "prefill_tokens": 2562,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=108.9MB",
+      "weights": {
+        "coverage": 0.34,
+        "verifiable": 0.33,
+        "contradiction": 0.33
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "ashfield_001",
+      "seed": 0,
+      "turns": 8,
+      "contradictions_found": 2,
+      "contradictions_available": 3,
+      "recall": 0.6666666666666666,
+      "accused": "rourke",
+      "culprit": "vance",
+      "correct": false,
+      "prefill_tokens": 1795,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=92.2MB",
+      "weights": {
+        "coverage": 0.2,
+        "verifiable": 0.2,
+        "contradiction": 0.6
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "ashfield_001",
+      "seed": 1,
+      "turns": 8,
+      "contradictions_found": 2,
+      "contradictions_available": 3,
+      "recall": 0.6666666666666666,
+      "accused": "rourke",
+      "culprit": "vance",
+      "correct": false,
+      "prefill_tokens": 1795,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=92.2MB",
+      "weights": {
+        "coverage": 0.2,
+        "verifiable": 0.2,
+        "contradiction": 0.6
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "ashfield_001",
+      "seed": 2,
+      "turns": 8,
+      "contradictions_found": 2,
+      "contradictions_available": 3,
+      "recall": 0.6666666666666666,
+      "accused": "rourke",
+      "culprit": "vance",
+      "correct": false,
+      "prefill_tokens": 1795,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=92.2MB",
+      "weights": {
+        "coverage": 0.2,
+        "verifiable": 0.2,
+        "contradiction": 0.6
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "aaltonen_bell_foundry",
+      "seed": 0,
+      "turns": 8,
+      "contradictions_found": 0,
+      "contradictions_available": 6,
+      "recall": 0.0,
+      "accused": "aino",
+      "culprit": "marja",
+      "correct": false,
+      "prefill_tokens": 2841,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=102.3MB",
+      "weights": {
+        "coverage": 0.2,
+        "verifiable": 0.2,
+        "contradiction": 0.6
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "aaltonen_bell_foundry",
+      "seed": 1,
+      "turns": 8,
+      "contradictions_found": 0,
+      "contradictions_available": 6,
+      "recall": 0.0,
+      "accused": "aino",
+      "culprit": "marja",
+      "correct": false,
+      "prefill_tokens": 2841,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=102.3MB",
+      "weights": {
+        "coverage": 0.2,
+        "verifiable": 0.2,
+        "contradiction": 0.6
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "aaltonen_bell_foundry",
+      "seed": 2,
+      "turns": 8,
+      "contradictions_found": 0,
+      "contradictions_available": 6,
+      "recall": 0.0,
+      "accused": "aino",
+      "culprit": "marja",
+      "correct": false,
+      "prefill_tokens": 2841,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=102.3MB",
+      "weights": {
+        "coverage": 0.2,
+        "verifiable": 0.2,
+        "contradiction": 0.6
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "alpine_moth_observatory_murder",
+      "seed": 0,
+      "turns": 8,
+      "contradictions_found": 0,
+      "contradictions_available": 5,
+      "recall": 0.0,
+      "accused": "arun",
+      "culprit": "arun",
+      "correct": true,
+      "prefill_tokens": 1841,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=91.0MB",
+      "weights": {
+        "coverage": 0.2,
+        "verifiable": 0.2,
+        "contradiction": 0.6
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "alpine_moth_observatory_murder",
+      "seed": 1,
+      "turns": 8,
+      "contradictions_found": 0,
+      "contradictions_available": 5,
+      "recall": 0.0,
+      "accused": "arun",
+      "culprit": "arun",
+      "correct": true,
+      "prefill_tokens": 1841,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=91.0MB",
+      "weights": {
+        "coverage": 0.2,
+        "verifiable": 0.2,
+        "contradiction": 0.6
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "alpine_moth_observatory_murder",
+      "seed": 2,
+      "turns": 8,
+      "contradictions_found": 0,
+      "contradictions_available": 5,
+      "recall": 0.0,
+      "accused": "arun",
+      "culprit": "arun",
+      "correct": true,
+      "prefill_tokens": 1841,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=91.0MB",
+      "weights": {
+        "coverage": 0.2,
+        "verifiable": 0.2,
+        "contradiction": 0.6
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "amberglass_orchid_vault",
+      "seed": 0,
+      "turns": 8,
+      "contradictions_found": 2,
+      "contradictions_available": 10,
+      "recall": 0.2,
+      "accused": "hollis",
+      "culprit": "hollis",
+      "correct": true,
+      "prefill_tokens": 3036,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=132.1MB",
+      "weights": {
+        "coverage": 0.2,
+        "verifiable": 0.2,
+        "contradiction": 0.6
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "amberglass_orchid_vault",
+      "seed": 1,
+      "turns": 8,
+      "contradictions_found": 2,
+      "contradictions_available": 10,
+      "recall": 0.2,
+      "accused": "hollis",
+      "culprit": "hollis",
+      "correct": true,
+      "prefill_tokens": 3036,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=132.1MB",
+      "weights": {
+        "coverage": 0.2,
+        "verifiable": 0.2,
+        "contradiction": 0.6
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "amberglass_orchid_vault",
+      "seed": 2,
+      "turns": 8,
+      "contradictions_found": 2,
+      "contradictions_available": 10,
+      "recall": 0.2,
+      "accused": "hollis",
+      "culprit": "hollis",
+      "correct": true,
+      "prefill_tokens": 3036,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=132.1MB",
+      "weights": {
+        "coverage": 0.2,
+        "verifiable": 0.2,
+        "contradiction": 0.6
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "carillon_fall",
+      "seed": 0,
+      "turns": 8,
+      "contradictions_found": 1,
+      "contradictions_available": 8,
+      "recall": 0.125,
+      "accused": "jasper",
+      "culprit": "cedric",
+      "correct": false,
+      "prefill_tokens": 2562,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=108.9MB",
+      "weights": {
+        "coverage": 0.2,
+        "verifiable": 0.2,
+        "contradiction": 0.6
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "carillon_fall",
+      "seed": 1,
+      "turns": 8,
+      "contradictions_found": 1,
+      "contradictions_available": 8,
+      "recall": 0.125,
+      "accused": "jasper",
+      "culprit": "cedric",
+      "correct": false,
+      "prefill_tokens": 2562,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=108.9MB",
+      "weights": {
+        "coverage": 0.2,
+        "verifiable": 0.2,
+        "contradiction": 0.6
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "carillon_fall",
+      "seed": 2,
+      "turns": 8,
+      "contradictions_found": 1,
+      "contradictions_available": 8,
+      "recall": 0.125,
+      "accused": "jasper",
+      "culprit": "cedric",
+      "correct": false,
+      "prefill_tokens": 2562,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=108.9MB",
+      "weights": {
+        "coverage": 0.2,
+        "verifiable": 0.2,
+        "contradiction": 0.6
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "ashfield_001",
+      "seed": 0,
+      "turns": 8,
+      "contradictions_found": 2,
+      "contradictions_available": 3,
+      "recall": 0.6666666666666666,
+      "accused": "rourke",
+      "culprit": "vance",
+      "correct": false,
+      "prefill_tokens": 1795,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=92.2MB",
+      "weights": {
+        "coverage": 0.6,
+        "verifiable": 0.2,
+        "contradiction": 0.2
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "ashfield_001",
+      "seed": 1,
+      "turns": 8,
+      "contradictions_found": 2,
+      "contradictions_available": 3,
+      "recall": 0.6666666666666666,
+      "accused": "rourke",
+      "culprit": "vance",
+      "correct": false,
+      "prefill_tokens": 1795,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=92.2MB",
+      "weights": {
+        "coverage": 0.6,
+        "verifiable": 0.2,
+        "contradiction": 0.2
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "ashfield_001",
+      "seed": 2,
+      "turns": 8,
+      "contradictions_found": 2,
+      "contradictions_available": 3,
+      "recall": 0.6666666666666666,
+      "accused": "rourke",
+      "culprit": "vance",
+      "correct": false,
+      "prefill_tokens": 1795,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=92.2MB",
+      "weights": {
+        "coverage": 0.6,
+        "verifiable": 0.2,
+        "contradiction": 0.2
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "aaltonen_bell_foundry",
+      "seed": 0,
+      "turns": 8,
+      "contradictions_found": 0,
+      "contradictions_available": 6,
+      "recall": 0.0,
+      "accused": "aino",
+      "culprit": "marja",
+      "correct": false,
+      "prefill_tokens": 2841,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=102.3MB",
+      "weights": {
+        "coverage": 0.6,
+        "verifiable": 0.2,
+        "contradiction": 0.2
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "aaltonen_bell_foundry",
+      "seed": 1,
+      "turns": 8,
+      "contradictions_found": 0,
+      "contradictions_available": 6,
+      "recall": 0.0,
+      "accused": "aino",
+      "culprit": "marja",
+      "correct": false,
+      "prefill_tokens": 2841,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=102.3MB",
+      "weights": {
+        "coverage": 0.6,
+        "verifiable": 0.2,
+        "contradiction": 0.2
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "aaltonen_bell_foundry",
+      "seed": 2,
+      "turns": 8,
+      "contradictions_found": 0,
+      "contradictions_available": 6,
+      "recall": 0.0,
+      "accused": "aino",
+      "culprit": "marja",
+      "correct": false,
+      "prefill_tokens": 2841,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=102.3MB",
+      "weights": {
+        "coverage": 0.6,
+        "verifiable": 0.2,
+        "contradiction": 0.2
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "alpine_moth_observatory_murder",
+      "seed": 0,
+      "turns": 8,
+      "contradictions_found": 0,
+      "contradictions_available": 5,
+      "recall": 0.0,
+      "accused": "arun",
+      "culprit": "arun",
+      "correct": true,
+      "prefill_tokens": 1841,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=91.0MB",
+      "weights": {
+        "coverage": 0.6,
+        "verifiable": 0.2,
+        "contradiction": 0.2
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "alpine_moth_observatory_murder",
+      "seed": 1,
+      "turns": 8,
+      "contradictions_found": 0,
+      "contradictions_available": 5,
+      "recall": 0.0,
+      "accused": "arun",
+      "culprit": "arun",
+      "correct": true,
+      "prefill_tokens": 1841,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=91.0MB",
+      "weights": {
+        "coverage": 0.6,
+        "verifiable": 0.2,
+        "contradiction": 0.2
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "alpine_moth_observatory_murder",
+      "seed": 2,
+      "turns": 8,
+      "contradictions_found": 0,
+      "contradictions_available": 5,
+      "recall": 0.0,
+      "accused": "arun",
+      "culprit": "arun",
+      "correct": true,
+      "prefill_tokens": 1841,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=91.0MB",
+      "weights": {
+        "coverage": 0.6,
+        "verifiable": 0.2,
+        "contradiction": 0.2
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "amberglass_orchid_vault",
+      "seed": 0,
+      "turns": 8,
+      "contradictions_found": 2,
+      "contradictions_available": 10,
+      "recall": 0.2,
+      "accused": "hollis",
+      "culprit": "hollis",
+      "correct": true,
+      "prefill_tokens": 3036,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=132.1MB",
+      "weights": {
+        "coverage": 0.6,
+        "verifiable": 0.2,
+        "contradiction": 0.2
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "amberglass_orchid_vault",
+      "seed": 1,
+      "turns": 8,
+      "contradictions_found": 2,
+      "contradictions_available": 10,
+      "recall": 0.2,
+      "accused": "hollis",
+      "culprit": "hollis",
+      "correct": true,
+      "prefill_tokens": 3036,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=132.1MB",
+      "weights": {
+        "coverage": 0.6,
+        "verifiable": 0.2,
+        "contradiction": 0.2
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "amberglass_orchid_vault",
+      "seed": 2,
+      "turns": 8,
+      "contradictions_found": 2,
+      "contradictions_available": 10,
+      "recall": 0.2,
+      "accused": "hollis",
+      "culprit": "hollis",
+      "correct": true,
+      "prefill_tokens": 3036,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=132.1MB",
+      "weights": {
+        "coverage": 0.6,
+        "verifiable": 0.2,
+        "contradiction": 0.2
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "carillon_fall",
+      "seed": 0,
+      "turns": 8,
+      "contradictions_found": 1,
+      "contradictions_available": 8,
+      "recall": 0.125,
+      "accused": "jasper",
+      "culprit": "cedric",
+      "correct": false,
+      "prefill_tokens": 2562,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=108.9MB",
+      "weights": {
+        "coverage": 0.6,
+        "verifiable": 0.2,
+        "contradiction": 0.2
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "carillon_fall",
+      "seed": 1,
+      "turns": 8,
+      "contradictions_found": 1,
+      "contradictions_available": 8,
+      "recall": 0.125,
+      "accused": "jasper",
+      "culprit": "cedric",
+      "correct": false,
+      "prefill_tokens": 2562,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=108.9MB",
+      "weights": {
+        "coverage": 0.6,
+        "verifiable": 0.2,
+        "contradiction": 0.2
+      }
+    },
+    {
+      "policy": "argmax",
+      "case_id": "carillon_fall",
+      "seed": 2,
+      "turns": 8,
+      "contradictions_found": 1,
+      "contradictions_available": 8,
+      "recall": 0.125,
+      "accused": "jasper",
+      "culprit": "cedric",
+      "correct": false,
+      "prefill_tokens": 2562,
+      "store": "gpu=8 int8=0 cpu=0 dropped=0 vram=108.9MB",
+      "weights": {
+        "coverage": 0.6,
+        "verifiable": 0.2,
+        "contradiction": 0.2
+      }
+    }
+  ]
+}

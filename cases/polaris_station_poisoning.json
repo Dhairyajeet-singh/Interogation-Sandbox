@@ -1,0 +1,639 @@
+{
+  "case_id": "polaris_station_poisoning",
+  "title": "Poison at Polaris Station",
+  "culprit": "priya",
+  "crime_scene": "loc_galley",
+  "crime_window": {
+    "from": "06:00",
+    "to": "06:30"
+  },
+  "public_brief": "Dr. Harold Finch, the station geologist, was found dead in the galley this morning at 06:30. He had been poisoned with antifreeze slipped into his coffee. The station is snowed in, and no one can leave until the detective arrives. Everyone is a suspect. You are being questioned by a detective. Answer only from what you personally know. Never invent facts. Keep every answer to one or two short sentences, in character.",
+  "entities": {
+    "loc_galley": {
+      "type": "place",
+      "text": "The station's galley, where meals are prepared and eaten, located on the main level.",
+      "aliases": [
+        "kitchen",
+        "dining area",
+        "the mess hall",
+        "cookhouse"
+      ]
+    },
+    "loc_server_room": {
+      "type": "place",
+      "text": "The server room, housing the station's main computer and communication equipment, down the corridor from the galley.",
+      "aliases": [
+        "server room",
+        "computer room",
+        "IT room",
+        "data center"
+      ]
+    },
+    "loc_generator_room": {
+      "type": "place",
+      "text": "The generator room, containing the backup power generators, at the far end of the station.",
+      "aliases": [
+        "generator room",
+        "power room",
+        "genny room",
+        "engine room"
+      ]
+    },
+    "loc_lab": {
+      "type": "place",
+      "text": "The biology lab, where Yuki Tanaka conducts research on ice core samples.",
+      "aliases": [
+        "lab",
+        "laboratory",
+        "bio lab",
+        "research lab"
+      ]
+    },
+    "loc_radio_room": {
+      "type": "place",
+      "text": "The radio room, used for communication with the outside world, next to the server room.",
+      "aliases": [
+        "radio room",
+        "comms room",
+        "communication room",
+        "ham radio room"
+      ]
+    },
+    "loc_dorm": {
+      "type": "place",
+      "text": "The dormitory wing, where the station personnel sleep.",
+      "aliases": [
+        "dorm",
+        "dormitory",
+        "bedrooms",
+        "sleeping quarters"
+      ]
+    },
+    "loc_storage": {
+      "type": "place",
+      "text": "The storage room, where supplies and equipment are kept, near the galley.",
+      "aliases": [
+        "storage",
+        "storeroom",
+        "supply room",
+        "pantry"
+      ]
+    },
+    "loc_medbay": {
+      "type": "place",
+      "text": "The medical bay, where Elena treats minor injuries.",
+      "aliases": [
+        "med bay",
+        "clinic",
+        "infirmary",
+        "sick bay"
+      ]
+    },
+    "ev_coffee_mug": {
+      "type": "evidence",
+      "text": "The victim's coffee mug, found on the galley counter with traces of antifreeze.",
+      "aliases": [
+        "mug",
+        "coffee cup",
+        "Harold's mug",
+        "the cup"
+      ]
+    },
+    "ev_antifreeze_bottle": {
+      "type": "evidence",
+      "text": "An empty antifreeze bottle found in the galley trash can.",
+      "aliases": [
+        "antifreeze bottle",
+        "bottle of antifreeze",
+        "the bottle",
+        "ethylene glycol bottle"
+      ]
+    },
+    "ev_keycard_log": {
+      "type": "evidence",
+      "text": "The electronic keycard access log, showing entries and exits for each room.",
+      "aliases": [
+        "keycard log",
+        "access log",
+        "door log",
+        "entry log"
+      ]
+    },
+    "ev_thermos": {
+      "type": "evidence",
+      "text": "A thermos flask found in Priya's room, containing coffee with antifreeze.",
+      "aliases": [
+        "thermos",
+        "flask",
+        "vacuum flask",
+        "Priya's thermos"
+      ]
+    },
+    "ev_note": {
+      "type": "evidence",
+      "text": "A handwritten note found in the victim's pocket: 'I know what you did. Meet me in the galley at 6.'",
+      "aliases": [
+        "note",
+        "handwritten note",
+        "message",
+        "the note"
+      ]
+    },
+    "ev_footprint": {
+      "type": "evidence",
+      "text": "A muddy footprint near the galley entrance, size 7.",
+      "aliases": [
+        "footprint",
+        "muddy print",
+        "shoe print",
+        "print"
+      ]
+    },
+    "ev_timecard": {
+      "type": "evidence",
+      "text": "The station's timecard system, recording when each person clocked in for shifts.",
+      "aliases": [
+        "timecard",
+        "time log",
+        "shift log",
+        "time records"
+      ]
+    },
+    "ev_storage_motion": {
+      "type": "evidence",
+      "text": "A motion sensor log from the storage room, showing movement at 06:12.",
+      "aliases": [
+        "motion sensor log",
+        "storage motion record",
+        "movement log",
+        "storage sensor log"
+      ]
+    },
+    "ev_server_log": {
+      "type": "evidence",
+      "text": "A server room environmental log showing the door was opened at 06:15 and closed at 06:30.",
+      "aliases": [
+        "server room log",
+        "server environmental log",
+        "server room record",
+        "server room door record"
+      ]
+    },
+    "ev_radio_log": {
+      "type": "evidence",
+      "text": "A radio room transmission log recording an outgoing satellite call at 06:05.",
+      "aliases": [
+        "radio log",
+        "transmission log",
+        "satellite call log",
+        "comms log"
+      ]
+    },
+    "ev_valve_log": {
+      "type": "evidence",
+      "text": "A generator room maintenance log recording a manual valve reset at 06:10.",
+      "aliases": [
+        "valve log",
+        "maintenance log",
+        "generator log",
+        "valve reset record"
+      ]
+    },
+    "time_0545": {
+      "type": "time",
+      "text": "05:45",
+      "aliases": [
+        "05:45",
+        "quarter to six",
+        "5:45 AM",
+        "0545"
+      ]
+    },
+    "time_0600": {
+      "type": "time",
+      "text": "06:00",
+      "aliases": [
+        "06:00",
+        "six o'clock",
+        "6:00 AM",
+        "0600"
+      ]
+    },
+    "time_0615": {
+      "type": "time",
+      "text": "06:15",
+      "aliases": [
+        "06:15",
+        "quarter past six",
+        "6:15 AM",
+        "0615"
+      ]
+    },
+    "time_0630": {
+      "type": "time",
+      "text": "06:30",
+      "aliases": [
+        "06:30",
+        "half past six",
+        "6:30 AM",
+        "0630"
+      ]
+    },
+    "time_0645": {
+      "type": "time",
+      "text": "06:45",
+      "aliases": [
+        "06:45",
+        "quarter to seven",
+        "6:45 AM",
+        "0645"
+      ]
+    },
+    "time_0700": {
+      "type": "time",
+      "text": "07:00",
+      "aliases": [
+        "07:00",
+        "seven o'clock",
+        "7:00 AM",
+        "0700"
+      ]
+    },
+    "per_harold": {
+      "type": "person",
+      "text": "Dr. Harold Finch, the station's geologist, found dead in the galley.",
+      "aliases": [
+        "Harold",
+        "Dr. Finch",
+        "the victim",
+        "Finch"
+      ]
+    },
+    "per_elena": {
+      "type": "person",
+      "text": "Dr. Elena Vasquez, the station physician.",
+      "aliases": [
+        "Elena",
+        "Dr. Vasquez",
+        "the doctor",
+        "Vasquez"
+      ]
+    },
+    "per_marcus": {
+      "type": "person",
+      "text": "Marcus Chen, the station engineer.",
+      "aliases": [
+        "Marcus",
+        "Chen",
+        "the engineer",
+        "Marcus Chen"
+      ]
+    },
+    "per_priya": {
+      "type": "person",
+      "text": "Priya Sharma, the station meteorologist.",
+      "aliases": [
+        "Priya",
+        "Sharma",
+        "the meteorologist",
+        "Priya Sharma"
+      ]
+    },
+    "per_tom": {
+      "type": "person",
+      "text": "Tom O'Brien, the station cook.",
+      "aliases": [
+        "Tom",
+        "O'Brien",
+        "the cook",
+        "Tom O'Brien"
+      ]
+    },
+    "per_yuki": {
+      "type": "person",
+      "text": "Yuki Tanaka, the station biologist.",
+      "aliases": [
+        "Yuki",
+        "Tanaka",
+        "the biologist",
+        "Yuki Tanaka"
+      ]
+    },
+    "per_liam": {
+      "type": "person",
+      "text": "Liam O'Connor, the station commander.",
+      "aliases": [
+        "Liam",
+        "O'Connor",
+        "the commander",
+        "Liam O'Connor"
+      ]
+    }
+  },
+  "public_facts": [
+    "loc_galley",
+    "loc_server_room",
+    "loc_generator_room",
+    "loc_lab",
+    "loc_radio_room",
+    "loc_dorm",
+    "loc_storage",
+    "loc_medbay",
+    "per_harold",
+    "per_elena",
+    "per_marcus",
+    "per_priya",
+    "per_tom",
+    "per_yuki",
+    "per_liam",
+    "ev_coffee_mug",
+    "ev_antifreeze_bottle",
+    "ev_note",
+    "ev_keycard_log",
+    "time_0600",
+    "time_0630"
+  ],
+  "timeline": [
+    {
+      "actor": "per_tom",
+      "place": "loc_galley",
+      "from": "05:45",
+      "to": "06:10",
+      "verifiable_by": "ev_keycard_log"
+    },
+    {
+      "actor": "per_tom",
+      "place": "loc_storage",
+      "from": "06:10",
+      "to": "06:25",
+      "verifiable_by": "ev_keycard_log"
+    },
+    {
+      "actor": "per_tom",
+      "place": "loc_galley",
+      "from": "06:25",
+      "to": "06:30",
+      "verifiable_by": "ev_keycard_log"
+    },
+    {
+      "actor": "per_priya",
+      "place": "loc_dorm",
+      "from": "05:30",
+      "to": "05:55",
+      "verifiable_by": "ev_keycard_log"
+    },
+    {
+      "actor": "per_priya",
+      "place": "loc_galley",
+      "from": "05:55",
+      "to": "06:30",
+      "verifiable_by": "ev_keycard_log"
+    },
+    {
+      "actor": "per_priya",
+      "place": "loc_dorm",
+      "from": "06:30",
+      "to": "07:00",
+      "verifiable_by": "ev_keycard_log"
+    },
+    {
+      "actor": "per_harold",
+      "place": "loc_galley",
+      "from": "06:00",
+      "to": "06:30",
+      "verifiable_by": "ev_coffee_mug"
+    },
+    {
+      "actor": "per_marcus",
+      "place": "loc_generator_room",
+      "from": "05:30",
+      "to": "06:15",
+      "verifiable_by": "ev_timecard"
+    },
+    {
+      "actor": "per_marcus",
+      "place": "loc_server_room",
+      "from": "06:15",
+      "to": "06:30",
+      "verifiable_by": "ev_keycard_log"
+    },
+    {
+      "actor": "per_marcus",
+      "place": "loc_generator_room",
+      "from": "06:30",
+      "to": "07:00",
+      "verifiable_by": "ev_timecard"
+    },
+    {
+      "actor": "per_elena",
+      "place": "loc_medbay",
+      "from": "05:45",
+      "to": "06:20",
+      "verifiable_by": "ev_keycard_log"
+    },
+    {
+      "actor": "per_elena",
+      "place": "loc_galley",
+      "from": "06:20",
+      "to": "06:25",
+      "verifiable_by": "ev_keycard_log"
+    },
+    {
+      "actor": "per_elena",
+      "place": "loc_medbay",
+      "from": "06:25",
+      "to": "07:00",
+      "verifiable_by": "ev_keycard_log"
+    },
+    {
+      "actor": "per_yuki",
+      "place": "loc_lab",
+      "from": "05:00",
+      "to": "06:00",
+      "verifiable_by": "ev_keycard_log"
+    },
+    {
+      "actor": "per_yuki",
+      "place": "loc_radio_room",
+      "from": "06:00",
+      "to": "06:10",
+      "verifiable_by": "ev_keycard_log"
+    },
+    {
+      "actor": "per_yuki",
+      "place": "loc_lab",
+      "from": "06:10",
+      "to": "08:00",
+      "verifiable_by": "ev_keycard_log"
+    },
+    {
+      "actor": "per_liam",
+      "place": "loc_radio_room",
+      "from": "05:45",
+      "to": "06:05",
+      "verifiable_by": "ev_keycard_log"
+    },
+    {
+      "actor": "per_liam",
+      "place": "loc_generator_room",
+      "from": "06:05",
+      "to": "06:20",
+      "verifiable_by": "ev_keycard_log"
+    },
+    {
+      "actor": "per_liam",
+      "place": "loc_radio_room",
+      "from": "06:20",
+      "to": "07:00",
+      "verifiable_by": "ev_keycard_log"
+    }
+  ],
+  "suspects": [
+    {
+      "id": "priya",
+      "name": "Priya Sharma",
+      "role": "Meteorologist",
+      "guilty": true,
+      "persona": "You are nervous and defensive. You keep glancing at the door and fidgeting with your sleeves. You answer in short, clipped sentences and try to steer the conversation away from your whereabouts.",
+      "secret": "SECRET: You were having an affair with Harold, and he discovered you were falsifying climate data to secure more funding. He threatened to expose you. You poisoned his coffee with antifreeze. You will claim you were in your dorm all morning.",
+      "knows": [
+        "per_harold",
+        "ev_note",
+        "loc_galley"
+      ],
+      "lies": [
+        {
+          "claim": "I was in my dorm room from 05:30 until 07:00, then I went to the galley for breakfast.",
+          "truth": "I was in the galley from 05:55 to 06:30, and I poisoned Harold's coffee with antifreeze.",
+          "exposed_by": [
+            "ev_keycard_log",
+            "ev_thermos"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tom",
+      "name": "Tom O'Brien",
+      "role": "Cook",
+      "guilty": false,
+      "persona": "You are jovial and talkative, but you get defensive when asked about your exact movements. You keep wiping your hands on your apron and laughing nervously.",
+      "secret": "SECRET: You have been stealing food supplies to sell on the black market. You left the galley to hide a box of stolen goods in the storage room. You will claim you never left the galley.",
+      "knows": [
+        "loc_galley",
+        "loc_storage",
+        "per_harold"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the galley the entire time from 05:45 to 06:30. I never left.",
+          "truth": "I left the galley at 06:10 to hide stolen food in the storage room, and returned at 06:25.",
+          "exposed_by": [
+            "ev_keycard_log",
+            "ev_storage_motion"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "marcus",
+      "name": "Marcus Chen",
+      "role": "Engineer",
+      "guilty": false,
+      "persona": "You are calm and technical, but you become evasive when asked about the server room. You cross your arms and answer in precise, measured tones.",
+      "secret": "SECRET: You have been running an illegal bitcoin mining operation in the server room, using station power. You left the generator room to check on your mining rig. You will claim you were in the generator room the whole time.",
+      "knows": [
+        "loc_generator_room",
+        "loc_server_room",
+        "ev_timecard"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the generator room from 05:30 to 07:00 without leaving.",
+          "truth": "I left at 06:15 to check my bitcoin mining rig in the server room, returning at 06:30.",
+          "exposed_by": [
+            "ev_keycard_log",
+            "ev_server_log"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "elena",
+      "name": "Dr. Elena Vasquez",
+      "role": "Physician",
+      "guilty": false,
+      "persona": "You are cool and professional, but you have a slight tremor in your hands. You avoid eye contact when asked about the med bay and speak in a soft, controlled voice.",
+      "secret": "SECRET: You are addicted to prescription painkillers and have been stealing from the medical supplies. You went to the galley to sneak a bottle of vodka. You will claim you never left the med bay.",
+      "knows": [
+        "loc_medbay",
+        "loc_galley",
+        "per_harold"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the med bay the entire time from 05:45 to 07:00.",
+          "truth": "I went to the galley at 06:20 to sneak a bottle of vodka, saw Harold alive, and left at 06:25.",
+          "exposed_by": [
+            "ev_keycard_log",
+            "ev_footprint"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yuki",
+      "name": "Yuki Tanaka",
+      "role": "Biologist",
+      "guilty": false,
+      "persona": "You are polite and soft-spoken, but you become flustered when asked about your communications. You keep adjusting your glasses and looking at the floor.",
+      "secret": "SECRET: You are secretly communicating with a rival research group, leaking ice core data. You left the lab to make a satellite call. You will claim you were in the lab all morning.",
+      "knows": [
+        "loc_lab",
+        "loc_radio_room",
+        "per_harold"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the lab from 05:00 to 08:00 without leaving.",
+          "truth": "I left the lab at 06:00 to make a secret satellite call in the radio room, returning at 06:10.",
+          "exposed_by": [
+            "ev_keycard_log",
+            "ev_radio_log"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "liam",
+      "name": "Liam O'Connor",
+      "role": "Station Commander",
+      "guilty": false,
+      "persona": "You are authoritative and impatient, but you become defensive when asked about the generator room. You speak in a loud, commanding voice and tap your fingers on the table.",
+      "secret": "SECRET: You are covering up a malfunction in the station's life support system that could get everyone killed. You left the radio room to manually reset a valve. You will claim you were in the radio room the whole time.",
+      "knows": [
+        "loc_radio_room",
+        "loc_generator_room",
+        "per_harold"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the radio room from 05:45 to 07:00 without leaving.",
+          "truth": "I left at 06:05 to manually reset a valve in the generator room, returning at 06:20.",
+          "exposed_by": [
+            "ev_keycard_log",
+            "ev_valve_log"
+          ]
+        }
+      ]
+    }
+  ],
+  "probe_questions": [
+    "Can you walk me through your morning from the moment you woke up?",
+    "When did you last see Harold Finch alive?",
+    "What is your relationship with Harold Finch?",
+    "Did you visit the galley at any point this morning?",
+    "Is there anything you're not telling me about your whereabouts?"
+  ],
+  "generated_by": "deepseek-reasoner"
+}

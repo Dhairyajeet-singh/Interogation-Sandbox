@@ -1,0 +1,606 @@
+{
+  "case_id": "skygreens_vertical_farm_murder",
+  "title": "The Nutrient Room Poisoning",
+  "culprit": "sofia",
+  "crime_scene": "loc_nutrient_room",
+  "crime_window": {
+    "from": "14:00",
+    "to": "15:00"
+  },
+  "public_brief": "Dr. Aris Thorne was found dead in the nutrient mixing room at SkyGreens Vertical Farm at 15:10. He was poisoned with concentrated nicotine. The time of death is between 14:00 and 15:00. Five people were present. You are being questioned by a detective. Answer only from what you personally know. Never invent facts. Keep every answer to one or two short sentences, in character.",
+  "entities": {
+    "per_victim": {
+      "type": "person",
+      "text": "Dr. Aris Thorne, the head agronomist, who was found dead in the nutrient mixing room.",
+      "aliases": [
+        "Aris Thorne",
+        "Dr. Thorne",
+        "the victim",
+        "the head agronomist"
+      ]
+    },
+    "per_mei": {
+      "type": "person",
+      "text": "Mei Lin, the CEO of SkyGreens Vertical Farm.",
+      "aliases": [
+        "Mei Lin",
+        "Ms. Lin",
+        "the CEO",
+        "Mei"
+      ]
+    },
+    "per_raj": {
+      "type": "person",
+      "text": "Raj Patel, the head of security.",
+      "aliases": [
+        "Raj Patel",
+        "Mr. Patel",
+        "the security head",
+        "Raj"
+      ]
+    },
+    "per_sofia": {
+      "type": "person",
+      "text": "Sofia Ramirez, the plant geneticist.",
+      "aliases": [
+        "Sofia Ramirez",
+        "Ms. Ramirez",
+        "the geneticist",
+        "Sofia"
+      ]
+    },
+    "per_kenji": {
+      "type": "person",
+      "text": "Kenji Tanaka, the maintenance engineer.",
+      "aliases": [
+        "Kenji Tanaka",
+        "Mr. Tanaka",
+        "the engineer",
+        "Kenji"
+      ]
+    },
+    "per_olivia": {
+      "type": "person",
+      "text": "Olivia Chen, an investigative journalist.",
+      "aliases": [
+        "Olivia Chen",
+        "Ms. Chen",
+        "the journalist",
+        "Olivia"
+      ]
+    },
+    "loc_nutrient_room": {
+      "type": "place",
+      "text": "The nutrient mixing room where the victim was found.",
+      "aliases": [
+        "nutrient mixing room",
+        "the mixing room",
+        "nutrient room",
+        "crime scene"
+      ]
+    },
+    "loc_lab": {
+      "type": "place",
+      "text": "The main plant genetics laboratory.",
+      "aliases": [
+        "main lab",
+        "genetics lab",
+        "laboratory",
+        "the lab"
+      ]
+    },
+    "loc_office": {
+      "type": "place",
+      "text": "The CEO's office on the top floor.",
+      "aliases": [
+        "CEO's office",
+        "Mei's office",
+        "the office",
+        "top floor office"
+      ]
+    },
+    "loc_security_room": {
+      "type": "place",
+      "text": "The security monitoring room.",
+      "aliases": [
+        "security room",
+        "monitoring room",
+        "security office",
+        "the security hub"
+      ]
+    },
+    "loc_greenhouse": {
+      "type": "place",
+      "text": "The experimental greenhouse on the roof.",
+      "aliases": [
+        "greenhouse",
+        "roof greenhouse",
+        "experimental greenhouse",
+        "the glasshouse"
+      ]
+    },
+    "loc_cafeteria": {
+      "type": "place",
+      "text": "The staff cafeteria on the ground floor.",
+      "aliases": [
+        "cafeteria",
+        "staff cafeteria",
+        "canteen",
+        "the dining hall"
+      ]
+    },
+    "loc_parking": {
+      "type": "place",
+      "text": "The underground parking garage.",
+      "aliases": [
+        "parking garage",
+        "parking lot",
+        "underground parking",
+        "the garage"
+      ]
+    },
+    "loc_maintenance": {
+      "type": "place",
+      "text": "The maintenance and HVAC room.",
+      "aliases": [
+        "maintenance room",
+        "HVAC room",
+        "maintenance area",
+        "the workshop"
+      ]
+    },
+    "ev_security_footage": {
+      "type": "evidence",
+      "text": "Security camera footage showing entry and exit from the nutrient room and greenhouse.",
+      "aliases": [
+        "security footage",
+        "camera footage",
+        "CCTV",
+        "surveillance video"
+      ]
+    },
+    "ev_lab_log": {
+      "type": "evidence",
+      "text": "Electronic log of keycard entries to the main lab.",
+      "aliases": [
+        "lab log",
+        "keycard log",
+        "entry log",
+        "laboratory access log"
+      ]
+    },
+    "ev_office_phone_log": {
+      "type": "evidence",
+      "text": "Phone records from the CEO's office.",
+      "aliases": [
+        "phone log",
+        "office phone records",
+        "call log",
+        "CEO's phone records"
+      ]
+    },
+    "ev_greenhouse_footage": {
+      "type": "evidence",
+      "text": "Security footage from the greenhouse showing two people meeting.",
+      "aliases": [
+        "greenhouse footage",
+        "greenhouse camera",
+        "roof camera",
+        "greenhouse surveillance"
+      ]
+    },
+    "ev_security_log": {
+      "type": "evidence",
+      "text": "The security duty log kept by Raj Patel.",
+      "aliases": [
+        "security log",
+        "duty log",
+        "guard log",
+        "security duty log"
+      ]
+    },
+    "ev_maintenance_log": {
+      "type": "evidence",
+      "text": "The maintenance work order log.",
+      "aliases": [
+        "maintenance log",
+        "work order log",
+        "HVAC log",
+        "repair log"
+      ]
+    },
+    "ev_parking_footage": {
+      "type": "evidence",
+      "text": "Parking garage camera footage.",
+      "aliases": [
+        "parking footage",
+        "garage camera",
+        "parking lot video",
+        "underground parking CCTV"
+      ]
+    },
+    "ev_cafeteria_receipt": {
+      "type": "evidence",
+      "text": "Cafeteria receipts showing times of purchases.",
+      "aliases": [
+        "cafeteria receipt",
+        "coffee receipt",
+        "cafeteria records",
+        "purchase receipt"
+      ]
+    },
+    "ev_office_footage": {
+      "type": "evidence",
+      "text": "Hidden camera footage from the CEO's office.",
+      "aliases": [
+        "office footage",
+        "office camera",
+        "CEO office video",
+        "office surveillance"
+      ]
+    },
+    "ev_poison_bottle": {
+      "type": "evidence",
+      "text": "A small bottle of concentrated nicotine found in Sofia's lab coat.",
+      "aliases": [
+        "poison bottle",
+        "nicotine bottle",
+        "concentrated nicotine",
+        "the vial"
+      ]
+    },
+    "ev_tea_cup": {
+      "type": "evidence",
+      "text": "The teacup from which the victim drank, containing nicotine residue.",
+      "aliases": [
+        "tea cup",
+        "victim's cup",
+        "poisoned cup",
+        "teacup"
+      ]
+    },
+    "ev_note": {
+      "type": "evidence",
+      "text": "A handwritten note from the victim to Sofia asking her to meet him in the nutrient room at 14:00.",
+      "aliases": [
+        "note",
+        "handwritten note",
+        "meeting note",
+        "the message"
+      ]
+    },
+    "ev_keycard": {
+      "type": "evidence",
+      "text": "Sofia's keycard, which was used to access the nutrient room at 14:00.",
+      "aliases": [
+        "keycard",
+        "Sofia's keycard",
+        "access card",
+        "key card"
+      ]
+    },
+    "time_1400": {
+      "type": "time",
+      "text": "14:00, the time the victim was supposed to meet someone in the nutrient room.",
+      "aliases": [
+        "14:00",
+        "2:00 PM",
+        "two in the afternoon",
+        "1400 hours"
+      ]
+    },
+    "time_1430": {
+      "type": "time",
+      "text": "14:30, when several suspects were seen in other locations.",
+      "aliases": [
+        "14:30",
+        "2:30 PM",
+        "half past two",
+        "1430 hours"
+      ]
+    },
+    "time_1500": {
+      "type": "time",
+      "text": "15:00, the end of the crime window.",
+      "aliases": [
+        "15:00",
+        "3:00 PM",
+        "three in the afternoon",
+        "1500 hours"
+      ]
+    },
+    "time_1510": {
+      "type": "time",
+      "text": "15:10, when the body was discovered.",
+      "aliases": [
+        "15:10",
+        "3:10 PM",
+        "ten past three",
+        "1510 hours"
+      ]
+    }
+  },
+  "public_facts": [
+    "per_victim",
+    "per_mei",
+    "per_raj",
+    "per_sofia",
+    "per_kenji",
+    "per_olivia",
+    "loc_nutrient_room",
+    "time_1400",
+    "time_1500",
+    "ev_tea_cup"
+  ],
+  "timeline": [
+    {
+      "actor": "per_victim",
+      "place": "loc_lab",
+      "from": "13:30",
+      "to": "14:00",
+      "verifiable_by": "ev_lab_log"
+    },
+    {
+      "actor": "per_victim",
+      "place": "loc_nutrient_room",
+      "from": "14:00",
+      "to": "14:45",
+      "verifiable_by": "ev_security_footage"
+    },
+    {
+      "actor": "per_sofia",
+      "place": "loc_lab",
+      "from": "13:00",
+      "to": "14:00",
+      "verifiable_by": "ev_lab_log"
+    },
+    {
+      "actor": "per_sofia",
+      "place": "loc_nutrient_room",
+      "from": "14:00",
+      "to": "14:30",
+      "verifiable_by": "ev_security_footage"
+    },
+    {
+      "actor": "per_sofia",
+      "place": "loc_lab",
+      "from": "14:30",
+      "to": "15:00",
+      "verifiable_by": "ev_lab_log"
+    },
+    {
+      "actor": "per_mei",
+      "place": "loc_office",
+      "from": "13:00",
+      "to": "14:30",
+      "verifiable_by": "ev_office_phone_log"
+    },
+    {
+      "actor": "per_mei",
+      "place": "loc_greenhouse",
+      "from": "14:30",
+      "to": "14:50",
+      "verifiable_by": "ev_greenhouse_footage"
+    },
+    {
+      "actor": "per_mei",
+      "place": "loc_office",
+      "from": "14:50",
+      "to": "15:10",
+      "verifiable_by": "ev_office_phone_log"
+    },
+    {
+      "actor": "per_raj",
+      "place": "loc_security_room",
+      "from": "13:00",
+      "to": "14:30",
+      "verifiable_by": "ev_security_log"
+    },
+    {
+      "actor": "per_raj",
+      "place": "loc_greenhouse",
+      "from": "14:30",
+      "to": "14:50",
+      "verifiable_by": "ev_greenhouse_footage"
+    },
+    {
+      "actor": "per_raj",
+      "place": "loc_security_room",
+      "from": "14:50",
+      "to": "15:10",
+      "verifiable_by": "ev_security_log"
+    },
+    {
+      "actor": "per_kenji",
+      "place": "loc_maintenance",
+      "from": "13:00",
+      "to": "14:30",
+      "verifiable_by": "ev_maintenance_log"
+    },
+    {
+      "actor": "per_kenji",
+      "place": "loc_parking",
+      "from": "14:30",
+      "to": "15:00",
+      "verifiable_by": "ev_parking_footage"
+    },
+    {
+      "actor": "per_kenji",
+      "place": "loc_maintenance",
+      "from": "15:00",
+      "to": "15:10",
+      "verifiable_by": "ev_maintenance_log"
+    },
+    {
+      "actor": "per_olivia",
+      "place": "loc_cafeteria",
+      "from": "13:00",
+      "to": "14:30",
+      "verifiable_by": "ev_cafeteria_receipt"
+    },
+    {
+      "actor": "per_olivia",
+      "place": "loc_office",
+      "from": "14:30",
+      "to": "15:00",
+      "verifiable_by": "ev_office_footage"
+    },
+    {
+      "actor": "per_olivia",
+      "place": "loc_cafeteria",
+      "from": "15:00",
+      "to": "15:10",
+      "verifiable_by": "ev_cafeteria_receipt"
+    }
+  ],
+  "suspects": [
+    {
+      "id": "sofia",
+      "name": "Sofia Ramirez",
+      "role": "Plant Geneticist",
+      "guilty": true,
+      "persona": "You are calm and precise, but your eyes dart around when asked about your whereabouts. You answer in short, clipped sentences.",
+      "secret": "SECRET: You were stealing rare plant specimens to sell on the black market. Dr. Thorne found out and was going to report you. You poisoned his tea with concentrated nicotine. You will claim you were in the lab the whole time.",
+      "knows": [
+        "per_sofia",
+        "loc_lab",
+        "loc_nutrient_room",
+        "ev_lab_log",
+        "ev_poison_bottle",
+        "ev_keycard",
+        "ev_note",
+        "time_1400",
+        "time_1430",
+        "time_1500"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the main lab the entire afternoon from 13:00 to 15:00, working on plant samples.",
+          "truth": "I received a note from Dr. Thorne to meet him in the nutrient room at 14:00. We argued about the stolen specimens, and I poured concentrated nicotine into his tea. He drank it and collapsed. I returned to the lab at 14:30.",
+          "exposed_by": [
+            "ev_security_footage",
+            "ev_lab_log",
+            "ev_poison_bottle",
+            "ev_keycard"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mei",
+      "name": "Mei Lin",
+      "role": "CEO",
+      "guilty": false,
+      "persona": "You are used to being in charge and speak with authority, but you become evasive when asked about your personal life.",
+      "secret": "SECRET: You are having a secret affair with Raj Patel. You will claim you were in your office the whole time to hide the affair.",
+      "knows": [
+        "per_mei",
+        "loc_office",
+        "loc_greenhouse",
+        "ev_office_phone_log",
+        "time_1400",
+        "time_1430",
+        "time_1500"
+      ],
+      "lies": [
+        {
+          "claim": "I was in my office the entire afternoon from 13:00 to 15:10, making phone calls.",
+          "truth": "I left my office at 14:30 and went to the greenhouse to meet Raj Patel for a private conversation, returning at 14:50.",
+          "exposed_by": [
+            "ev_greenhouse_footage",
+            "ev_office_phone_log"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "raj",
+      "name": "Raj Patel",
+      "role": "Head of Security",
+      "guilty": false,
+      "persona": "You are defensive and speak in a low, deliberate voice. You frequently look at the door as if wanting to leave.",
+      "secret": "SECRET: You are stealing company secrets to sell to a competitor. You will claim you were monitoring cameras to hide your meetings.",
+      "knows": [
+        "per_raj",
+        "loc_security_room",
+        "loc_greenhouse",
+        "ev_security_log",
+        "time_1400",
+        "time_1430",
+        "time_1500"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the security room monitoring the cameras the whole time from 13:00 to 15:10.",
+          "truth": "I left the security room at 14:30 and met Mei Lin in the greenhouse, returning at 14:50.",
+          "exposed_by": [
+            "ev_greenhouse_footage",
+            "ev_security_log"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kenji",
+      "name": "Kenji Tanaka",
+      "role": "Maintenance Engineer",
+      "guilty": false,
+      "persona": "You are nervous and fidgety, often wiping your hands on your overalls. You speak in short, breathless bursts.",
+      "secret": "SECRET: You have massive gambling debts and were meeting a loan shark in the parking garage. You will claim you were fixing the HVAC to hide this.",
+      "knows": [
+        "per_kenji",
+        "loc_maintenance",
+        "loc_parking",
+        "ev_maintenance_log",
+        "time_1400",
+        "time_1430",
+        "time_1500"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the maintenance room working on the HVAC system from 13:00 to 15:00.",
+          "truth": "I went to the parking garage at 14:30 to meet a loan shark and returned at 15:00.",
+          "exposed_by": [
+            "ev_parking_footage",
+            "ev_maintenance_log"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "olivia",
+      "name": "Olivia Chen",
+      "role": "Investigative Journalist",
+      "guilty": false,
+      "persona": "You are sharp and inquisitive, constantly taking notes. You appear eager to help but are careful not to incriminate yourself.",
+      "secret": "SECRET: You are writing an expos\u00e9 on the farm's unethical practices and were snooping in the CEO's office. You will claim you were interviewing staff to hide this.",
+      "knows": [
+        "per_olivia",
+        "loc_cafeteria",
+        "loc_office",
+        "ev_cafeteria_receipt",
+        "time_1400",
+        "time_1430",
+        "time_1500"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the cafeteria interviewing staff from 13:00 to 15:00.",
+          "truth": "I snuck into the CEO's office at 14:30 to search for documents, returning to the cafeteria at 15:00.",
+          "exposed_by": [
+            "ev_office_footage",
+            "ev_cafeteria_receipt"
+          ]
+        }
+      ]
+    }
+  ],
+  "probe_questions": [
+    "Where were you between 14:00 and 15:00?",
+    "Did you see Dr. Thorne today? If so, where and when?",
+    "What is your relationship with the victim?",
+    "Did you notice anything unusual in the nutrient mixing room or elsewhere?",
+    "Can you account for your whereabouts during the entire afternoon?"
+  ],
+  "generated_by": "deepseek-reasoner"
+}

@@ -1,0 +1,508 @@
+{
+  "case_id": "quarantine_ark_argon_vault",
+  "title": "The Argon Vault at Quarantine Ark",
+  "culprit": "tamsin",
+  "crime_scene": "loc_vault",
+  "crime_window": {
+    "from": "21:10",
+    "to": "21:40"
+  },
+  "public_brief": "Curator Odile Marn was found dead in the Thermotrope Vault during the ark's evening shift, between 21:10 and 21:40. The vault's argon purge log shows a manual release at 21:18. Four staff were on site: Mara Quill, Ivo Sable, Tamsin Rook, and Kenji Voss. You are being questioned by a detective. Answer only from what you personally know. Never invent facts. Keep every answer to one or two short sentences, in character.",
+  "entities": {
+    "loc_vault": {
+      "type": "place",
+      "text": "The Thermotrope Vault is the sealed cold room where Odile Marn died.",
+      "aliases": [
+        "Thermotrope Vault",
+        "seed vault",
+        "the cold room",
+        "vault chamber"
+      ]
+    },
+    "loc_kitchen": {
+      "type": "place",
+      "text": "The Fermentation Kitchen is where Tamsin Rook cultivates and cooks with rare microbes.",
+      "aliases": [
+        "Fermentation Kitchen",
+        "microbe kitchen",
+        "the kitchen",
+        "ferment room"
+      ]
+    },
+    "loc_booth": {
+      "type": "place",
+      "text": "The Audio Booth is Ivo Sable's soundproof editing room.",
+      "aliases": [
+        "Audio Booth",
+        "sound booth",
+        "Ivo's booth",
+        "editing room"
+      ]
+    },
+    "loc_observatory": {
+      "type": "place",
+      "text": "The Moth Observatory is a glass dome where Mara Quill studies nocturnal pollinators.",
+      "aliases": [
+        "Moth Observatory",
+        "glass dome",
+        "moth dome",
+        "observatory"
+      ]
+    },
+    "loc_pumphouse": {
+      "type": "place",
+      "text": "The Pump House controls the ark's gas and water lines.",
+      "aliases": [
+        "Pump House",
+        "pump room",
+        "utility pump house",
+        "gas pump house"
+      ]
+    },
+    "loc_corridor": {
+      "type": "place",
+      "text": "The Spine Corridor connects the vault, kitchen, and observatory.",
+      "aliases": [
+        "Spine Corridor",
+        "main corridor",
+        "spine hall",
+        "central hallway"
+      ]
+    },
+    "loc_archive": {
+      "type": "place",
+      "text": "The Tape Archive stores Ivo's analog recordings.",
+      "aliases": [
+        "Tape Archive",
+        "reel archive",
+        "analog archive",
+        "tape room"
+      ]
+    },
+    "loc_utility": {
+      "type": "place",
+      "text": "The Utility Basement houses the alarm panel.",
+      "aliases": [
+        "Utility Basement",
+        "alarm basement",
+        "basement utility",
+        "lower plant room"
+      ]
+    },
+    "per_mara": {
+      "type": "person",
+      "text": "Mara Quill is the ark's lepidopterist.",
+      "aliases": [
+        "Mara Quill",
+        "Mara",
+        "Quill",
+        "the lepidopterist"
+      ]
+    },
+    "per_ivo": {
+      "type": "person",
+      "text": "Ivo Sable is the ark's audio archivist.",
+      "aliases": [
+        "Ivo Sable",
+        "Ivo",
+        "Sable",
+        "the archivist"
+      ]
+    },
+    "per_tamsin": {
+      "type": "person",
+      "text": "Tamsin Rook is the ark's fermentation chef.",
+      "aliases": [
+        "Tamsin Rook",
+        "Tamsin",
+        "Rook",
+        "the fermentation chef"
+      ]
+    },
+    "per_kenji": {
+      "type": "person",
+      "text": "Kenji Voss is the ark's maintenance engineer.",
+      "aliases": [
+        "Kenji Voss",
+        "Kenji",
+        "Voss",
+        "the maintenance engineer"
+      ]
+    },
+    "per_victim": {
+      "type": "person",
+      "text": "Curator Odile Marn was found dead in the Thermotrope Vault.",
+      "aliases": [
+        "Odile Marn",
+        "Curator Marn",
+        "the curator",
+        "victim"
+      ]
+    },
+    "ev_argon_log": {
+      "type": "evidence",
+      "text": "The vault's argon purge log shows a manual release at 21:18.",
+      "aliases": [
+        "argon log",
+        "purge log",
+        "valve log",
+        "argon release record"
+      ]
+    },
+    "ev_keycard_scan": {
+      "type": "evidence",
+      "text": "The vault door scanner recorded Tamsin Rook's keycard at 21:16 and 21:31.",
+      "aliases": [
+        "keycard scan",
+        "door scan",
+        "vault entry log",
+        "keycard record"
+      ]
+    },
+    "ev_voice_clip": {
+      "type": "evidence",
+      "text": "A reel in the Audio Booth captured a door slam and Tamsin's voice near the vault at 21:19.",
+      "aliases": [
+        "voice clip",
+        "reel recording",
+        "audio capture",
+        "booth tape"
+      ]
+    },
+    "ev_pollen_smudge": {
+      "type": "evidence",
+      "text": "A smudge of rare moth pollen was found in the Spine Corridor, matching Mara's protected moths.",
+      "aliases": [
+        "pollen smudge",
+        "moth dust",
+        "pollen trace",
+        "yellow dust"
+      ]
+    },
+    "ev_alarm_tamper": {
+      "type": "evidence",
+      "text": "The vault safety alarm was bypassed from the Utility Basement at 20:52.",
+      "aliases": [
+        "alarm tamper",
+        "bypass record",
+        "safety log",
+        "alarm panel log"
+      ]
+    },
+    "ev_ferment_journal": {
+      "type": "evidence",
+      "text": "Tamsin's fermentation journal lists an illegal strain she planned to sell.",
+      "aliases": [
+        "fermentation journal",
+        "Tamsin's journal",
+        "microbe log",
+        "culture notebook"
+      ]
+    },
+    "ev_thermostat_graph": {
+      "type": "evidence",
+      "text": "The vault thermostat graph shows the temperature rising after 21:18.",
+      "aliases": [
+        "thermostat graph",
+        "temperature chart",
+        "vault climate log",
+        "heat trace"
+      ]
+    },
+    "ev_moth_count": {
+      "type": "evidence",
+      "text": "Mara's moth count sheet records a missing specimen at 21:30.",
+      "aliases": [
+        "moth count",
+        "specimen sheet",
+        "pollinator tally",
+        "count sheet"
+      ]
+    },
+    "ev_ledger": {
+      "type": "evidence",
+      "text": "A hidden ledger in the Tape Archive, bearing Ivo's fresh fingerprints, shows he was blackmailing Odile.",
+      "aliases": [
+        "hidden ledger",
+        "blackmail ledger",
+        "payment book",
+        "archive ledger"
+      ]
+    },
+    "time_2100": {
+      "type": "time",
+      "text": "21:00 is when the ark's evening shift began.",
+      "aliases": [
+        "21:00",
+        "nine p.m.",
+        "2100",
+        "nine at night"
+      ]
+    },
+    "time_2110": {
+      "type": "time",
+      "text": "21:10 is the start of the estimated time of death window.",
+      "aliases": [
+        "21:10",
+        "nine ten p.m.",
+        "2110",
+        "ten past nine"
+      ]
+    },
+    "time_2118": {
+      "type": "time",
+      "text": "21:18 is when the argon purge log records a manual release.",
+      "aliases": [
+        "21:18",
+        "nine eighteen p.m.",
+        "2118",
+        "eighteen past nine"
+      ]
+    },
+    "time_2130": {
+      "type": "time",
+      "text": "21:30 is when Tamsin's keycard scanned out of the vault.",
+      "aliases": [
+        "21:30",
+        "nine thirty p.m.",
+        "2130",
+        "half past nine"
+      ]
+    },
+    "time_2140": {
+      "type": "time",
+      "text": "21:40 is the end of the estimated time of death window.",
+      "aliases": [
+        "21:40",
+        "nine forty p.m.",
+        "2140",
+        "twenty to ten"
+      ]
+    },
+    "time_2052": {
+      "type": "time",
+      "text": "20:52 is when the vault safety alarm was bypassed.",
+      "aliases": [
+        "20:52",
+        "eight fifty-two p.m.",
+        "2052",
+        "eight minutes to nine"
+      ]
+    }
+  },
+  "public_facts": [
+    "loc_vault",
+    "per_victim",
+    "time_2110",
+    "time_2140",
+    "ev_argon_log",
+    "per_mara",
+    "per_ivo",
+    "per_tamsin",
+    "per_kenji",
+    "loc_kitchen",
+    "loc_booth",
+    "loc_observatory",
+    "loc_pumphouse"
+  ],
+  "timeline": [
+    {
+      "actor": "per_victim",
+      "place": "loc_vault",
+      "from": "21:05",
+      "to": "21:18",
+      "verifiable_by": "ev_argon_log"
+    },
+    {
+      "actor": "per_mara",
+      "place": "loc_observatory",
+      "from": "21:00",
+      "to": "21:20",
+      "verifiable_by": "ev_moth_count"
+    },
+    {
+      "actor": "per_mara",
+      "place": "loc_corridor",
+      "from": "21:20",
+      "to": "21:30",
+      "verifiable_by": "ev_pollen_smudge"
+    },
+    {
+      "actor": "per_mara",
+      "place": "loc_observatory",
+      "from": "21:30",
+      "to": "21:45",
+      "verifiable_by": "ev_moth_count"
+    },
+    {
+      "actor": "per_ivo",
+      "place": "loc_booth",
+      "from": "21:00",
+      "to": "21:15",
+      "verifiable_by": "ev_voice_clip"
+    },
+    {
+      "actor": "per_ivo",
+      "place": "loc_archive",
+      "from": "21:15",
+      "to": "21:25",
+      "verifiable_by": "ev_ledger"
+    },
+    {
+      "actor": "per_ivo",
+      "place": "loc_booth",
+      "from": "21:25",
+      "to": "21:50",
+      "verifiable_by": "ev_voice_clip"
+    },
+    {
+      "actor": "per_tamsin",
+      "place": "loc_kitchen",
+      "from": "21:00",
+      "to": "21:16",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_tamsin",
+      "place": "loc_vault",
+      "from": "21:16",
+      "to": "21:31",
+      "verifiable_by": "ev_keycard_scan"
+    },
+    {
+      "actor": "per_tamsin",
+      "place": "loc_kitchen",
+      "from": "21:31",
+      "to": "22:00",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_kenji",
+      "place": "loc_pumphouse",
+      "from": "20:45",
+      "to": "20:50",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_kenji",
+      "place": "loc_utility",
+      "from": "20:50",
+      "to": "20:55",
+      "verifiable_by": "ev_alarm_tamper"
+    },
+    {
+      "actor": "per_kenji",
+      "place": "loc_pumphouse",
+      "from": "20:55",
+      "to": "21:50",
+      "verifiable_by": "ev_thermostat_graph"
+    }
+  ],
+  "suspects": [
+    {
+      "id": "mara",
+      "name": "Mara Quill",
+      "role": "lepidopterist",
+      "guilty": false,
+      "persona": "You are precise and impatient; you answer with insect metaphors and resent being interrupted.",
+      "secret": "SECRET: She illegally bred protected moths in the observatory and left her post to hide a specimen in the Spine Corridor; she will claim she never left the Moth Observatory.",
+      "knows": [
+        "ev_moth_count",
+        "loc_observatory",
+        "loc_corridor",
+        "per_victim"
+      ],
+      "lies": [
+        {
+          "claim": "I never left the Moth Observatory between 21:00 and 21:45.",
+          "truth": "She slipped into the Spine Corridor at 21:20 to hide a protected moth specimen and returned at 21:30.",
+          "exposed_by": [
+            "ev_pollen_smudge",
+            "ev_moth_count"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ivo",
+      "name": "Ivo Sable",
+      "role": "audio archivist",
+      "guilty": false,
+      "persona": "You are silky, evasive, and treat every question as a sound edit.",
+      "secret": "SECRET: He was blackmailing Odile Marn over an illegal tape, and he left the booth to destroy a reel in the Tape Archive; he will claim he never left the Audio Booth.",
+      "knows": [
+        "ev_voice_clip",
+        "loc_booth",
+        "loc_archive",
+        "per_victim"
+      ],
+      "lies": [
+        {
+          "claim": "I stayed in the Audio Booth from 21:00 to 22:00; the reel is continuous.",
+          "truth": "He left at 21:15 to hide a blackmail ledger in the Tape Archive and returned at 21:25.",
+          "exposed_by": [
+            "ev_ledger",
+            "ev_voice_clip"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tamsin",
+      "name": "Tamsin Rook",
+      "role": "fermentation chef",
+      "guilty": true,
+      "persona": "You are warm, chatty, and overly eager to explain fermentation science; you use food metaphors to deflect.",
+      "secret": "SECRET: She killed Odile Marn by opening the vault's argon valve because Odile found out she was selling illegal cultures. She will claim she was in the Fermentation Kitchen all evening except for a restroom break.",
+      "knows": [
+        "ev_argon_log",
+        "ev_ferment_journal",
+        "loc_kitchen",
+        "loc_vault",
+        "per_victim"
+      ],
+      "lies": [
+        {
+          "claim": "I stayed in the Fermentation Kitchen from 21:00 to 22:00, except a two-minute restroom break.",
+          "truth": "She entered the Thermotrope Vault at 21:16, opened the argon valve at 21:18, and left at 21:31.",
+          "exposed_by": [
+            "ev_keycard_scan",
+            "ev_argon_log",
+            "ev_voice_clip"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kenji",
+      "name": "Kenji Voss",
+      "role": "maintenance engineer",
+      "guilty": false,
+      "persona": "You are gruff, technical, and answer in clipped status reports.",
+      "secret": "SECRET: He bypassed the vault alarm to hide an illegal power draw in the pump house; he will claim the alarm was working and he never left the Pump House.",
+      "knows": [
+        "loc_pumphouse",
+        "loc_utility",
+        "per_victim"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the Pump House from 20:45 to 21:50 and the vault alarm was fully functional.",
+          "truth": "He slipped to the Utility Basement at 20:50 to bypass the alarm, then returned to the Pump House.",
+          "exposed_by": [
+            "ev_alarm_tamper",
+            "ev_thermostat_graph"
+          ]
+        }
+      ]
+    }
+  ],
+  "probe_questions": [
+    "Where were you between 21:00 and 21:40?",
+    "What was your relationship with Curator Odile Marn?",
+    "Who had access to the Thermotrope Vault?",
+    "Did you notice anything unusual about the vault's argon system or alarm?",
+    "What were you working on that evening?"
+  ],
+  "generated_by": "deepseek-reasoner"
+}

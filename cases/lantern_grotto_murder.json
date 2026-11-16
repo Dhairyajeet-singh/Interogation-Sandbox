@@ -1,0 +1,414 @@
+{
+  "case_id": "lantern_grotto_murder",
+  "title": "The Lantern Grotto Spore Murder",
+  "culprit": "maeve",
+  "crime_scene": "loc_grotto",
+  "crime_window": {
+    "from": "21:10",
+    "to": "21:30"
+  },
+  "public_brief": "Tobin Vale, owner of the Lantern Grotto mushroom cave, was found dead in the grotto between 21:10 and 21:30, struck with a steel sampling auger. The cave was locked down, and only three staff members were inside: Maeve Orr, Jules Pike, and Sera Quin. You are being questioned by a detective. Answer only from what you personally know. Never invent facts. Keep every answer to one or two short sentences, in character.",
+  "entities": {
+    "ev_auger": {
+      "type": "evidence",
+      "text": "A steel sampling auger with mushroom tissue in its threads, found near Tobin's body.",
+      "aliases": [
+        "sampling auger",
+        "steel auger",
+        "the auger"
+      ]
+    },
+    "ev_sensor_log": {
+      "type": "evidence",
+      "text": "A motion-sensor log from the grotto entrance shows Maeve entering at 21:05 and leaving at 21:40.",
+      "aliases": [
+        "sensor log",
+        "motion log",
+        "grotto entry log"
+      ]
+    },
+    "ev_glove": {
+      "type": "evidence",
+      "text": "A torn rubber glove with Maeve's initials inside, found near the auger rack.",
+      "aliases": [
+        "rubber glove",
+        "torn glove",
+        "single glove"
+      ]
+    },
+    "ev_bootprint": {
+      "type": "evidence",
+      "text": "A partial boot print in spore ink in the grotto, size 8.",
+      "aliases": [
+        "boot print",
+        "spore print",
+        "ink footprint"
+      ]
+    },
+    "ev_keycard": {
+      "type": "evidence",
+      "text": "A keycard log shows Jules entered Packing Room B at 21:00 and left at 21:45.",
+      "aliases": [
+        "keycard log",
+        "door log",
+        "packing room log"
+      ]
+    },
+    "ev_camera": {
+      "type": "evidence",
+      "text": "A hidden camera in Packing Room B captured Jules handling a jar marked with a toxic strain.",
+      "aliases": [
+        "hidden camera",
+        "packing room camera",
+        "camera footage"
+      ]
+    },
+    "ev_map": {
+      "type": "evidence",
+      "text": "Sera's cave map marks a collapsed tunnel behind the grotto.",
+      "aliases": [
+        "cave map",
+        "survey map",
+        "grotto map"
+      ]
+    },
+    "ev_chalk": {
+      "type": "evidence",
+      "text": "A piece of red survey chalk found in the collapsed tunnel, marked with Sera's initials.",
+      "aliases": [
+        "red chalk",
+        "survey chalk",
+        "chalk fragment"
+      ]
+    },
+    "ev_ledger": {
+      "type": "evidence",
+      "text": "A ledger showing Tobin planned to sell the cave and evict the tenants.",
+      "aliases": [
+        "ledger",
+        "sale ledger",
+        "account book"
+      ]
+    },
+    "ev_phone": {
+      "type": "evidence",
+      "text": "Tobin's phone with a 21:12 voice memo: 'Maeve, I know about the strain.'",
+      "aliases": [
+        "Tobin's phone",
+        "the phone",
+        "voice memo"
+      ]
+    },
+    "ev_recipe": {
+      "type": "evidence",
+      "text": "A fermentation recipe with a toxic mushroom strain circled.",
+      "aliases": [
+        "recipe",
+        "fermentation recipe",
+        "circled recipe"
+      ]
+    },
+    "ev_thermos": {
+      "type": "evidence",
+      "text": "A dented thermos in the boiler room with Jules's name.",
+      "aliases": [
+        "thermos",
+        "dented thermos",
+        "coffee flask"
+      ]
+    },
+    "ev_note": {
+      "type": "evidence",
+      "text": "A torn note in the office: 'Don't be in the grotto at 21:15.'",
+      "aliases": [
+        "torn note",
+        "the note",
+        "warning note"
+      ]
+    },
+    "loc_grotto": {
+      "type": "place",
+      "text": "Lantern Grotto, a mushroom-cultivation cave beneath the old railway hotel.",
+      "aliases": [
+        "Lantern Grotto",
+        "the mushroom cave",
+        "the underground farm"
+      ]
+    },
+    "loc_packing": {
+      "type": "place",
+      "text": "Packing Room B, where spores are dried and labeled.",
+      "aliases": [
+        "Packing Room B",
+        "the packing shed",
+        "the spore-packing room"
+      ]
+    },
+    "loc_boiler": {
+      "type": "place",
+      "text": "the old boiler room of the railway hotel.",
+      "aliases": [
+        "boiler room",
+        "old boiler room",
+        "the furnace room"
+      ]
+    },
+    "loc_office": {
+      "type": "place",
+      "text": "the cave office, with ledgers and a phone.",
+      "aliases": [
+        "cave office",
+        "the grotto office",
+        "manager's office"
+      ]
+    },
+    "loc_tunnel": {
+      "type": "place",
+      "text": "the collapsed tunnel behind the grotto.",
+      "aliases": [
+        "collapsed tunnel",
+        "sealed tunnel",
+        "the back passage"
+      ]
+    },
+    "loc_hotel": {
+      "type": "place",
+      "text": "the old railway hotel above the cave.",
+      "aliases": [
+        "railway hotel",
+        "the hotel",
+        "above-ground hotel"
+      ]
+    },
+    "per_victim": {
+      "type": "person",
+      "text": "Tobin Vale, owner of the Lantern Grotto.",
+      "aliases": [
+        "Tobin Vale",
+        "the owner",
+        "Mr. Vale"
+      ]
+    },
+    "per_maeve": {
+      "type": "person",
+      "text": "Maeve Orr, the mushroom cultivator.",
+      "aliases": [
+        "Maeve Orr",
+        "the cultivator",
+        "Maeve"
+      ]
+    },
+    "per_jules": {
+      "type": "person",
+      "text": "Jules Pike, the fermentation chef.",
+      "aliases": [
+        "Jules Pike",
+        "the fermentation chef",
+        "Jules"
+      ]
+    },
+    "per_sera": {
+      "type": "person",
+      "text": "Sera Quin, the cave cartographer.",
+      "aliases": [
+        "Sera Quin",
+        "the cave cartographer",
+        "Sera"
+      ]
+    },
+    "time_2045": {
+      "type": "time",
+      "text": "20:45",
+      "aliases": [
+        "20:45",
+        "eight forty-five",
+        "8:45 PM"
+      ]
+    },
+    "time_2100": {
+      "type": "time",
+      "text": "21:00",
+      "aliases": [
+        "21:00",
+        "nine at night",
+        "9:00 PM"
+      ]
+    },
+    "time_2105": {
+      "type": "time",
+      "text": "21:05",
+      "aliases": [
+        "21:05",
+        "nine-oh-five",
+        "9:05 PM"
+      ]
+    },
+    "time_2110": {
+      "type": "time",
+      "text": "21:10",
+      "aliases": [
+        "21:10",
+        "nine-ten",
+        "9:10 PM"
+      ]
+    },
+    "time_2115": {
+      "type": "time",
+      "text": "21:15",
+      "aliases": [
+        "21:15",
+        "nine-fifteen",
+        "9:15 PM"
+      ]
+    },
+    "time_2130": {
+      "type": "time",
+      "text": "21:30",
+      "aliases": [
+        "21:30",
+        "nine-thirty",
+        "9:30 PM"
+      ]
+    },
+    "time_2140": {
+      "type": "time",
+      "text": "21:40",
+      "aliases": [
+        "21:40",
+        "nine-forty",
+        "9:40 PM"
+      ]
+    },
+    "time_2145": {
+      "type": "time",
+      "text": "21:45",
+      "aliases": [
+        "21:45",
+        "nine forty-five",
+        "9:45 PM"
+      ]
+    },
+    "time_2200": {
+      "type": "time",
+      "text": "22:00",
+      "aliases": [
+        "22:00",
+        "ten at night",
+        "10:00 PM"
+      ]
+    }
+  },
+  "public_facts": [
+    "per_victim",
+    "loc_grotto",
+    "time_2110",
+    "time_2130",
+    "ev_auger"
+  ],
+  "timeline": [
+    {
+      "actor": "per_victim",
+      "place": "loc_grotto",
+      "from": "20:45",
+      "to": "21:15",
+      "verifiable_by": "ev_phone"
+    },
+    {
+      "actor": "per_maeve",
+      "place": "loc_grotto",
+      "from": "21:05",
+      "to": "21:40",
+      "verifiable_by": "ev_sensor_log"
+    },
+    {
+      "actor": "per_jules",
+      "place": "loc_packing",
+      "from": "21:00",
+      "to": "21:45",
+      "verifiable_by": "ev_keycard"
+    },
+    {
+      "actor": "per_sera",
+      "place": "loc_tunnel",
+      "from": "21:00",
+      "to": "21:30",
+      "verifiable_by": "ev_chalk"
+    }
+  ],
+  "suspects": [
+    {
+      "id": "maeve",
+      "name": "Maeve Orr",
+      "role": "mushroom cultivator",
+      "guilty": true,
+      "persona": "You speak softly, as if the cave walls are listening, and you never answer a question you can turn into a lecture about fungal life cycles.",
+      "secret": "SECRET: You killed Tobin with the sampling auger when he threatened to expose your illegal strain and sell the cave. You will claim you were in Packing Room B all evening.",
+      "knows": [
+        "ev_ledger",
+        "ev_phone"
+      ],
+      "lies": [
+        {
+          "claim": "I was in Packing Room B from 21:00 until 21:45, labeling crates.",
+          "truth": "I was in the Lantern Grotto and struck Tobin with the sampling auger just after 21:10.",
+          "exposed_by": [
+            "ev_sensor_log",
+            "ev_glove",
+            "ev_bootprint"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jules",
+      "name": "Jules Pike",
+      "role": "fermentation chef",
+      "guilty": false,
+      "persona": "You treat every question like a recipe you can improve, correcting the detective's wording and sniffing the air for imagined off-notes.",
+      "secret": "SECRET: You were secretly culturing a toxic mushroom strain in Packing Room B to sell to a private buyer. You will claim you were in the boiler room fixing the thermostat.",
+      "knows": [
+        "ev_recipe",
+        "ev_thermos"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the boiler room from 21:00 to 21:45, fixing the thermostat.",
+          "truth": "I was in Packing Room B, handling a jar of toxic strain.",
+          "exposed_by": [
+            "ev_keycard",
+            "ev_camera"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sera",
+      "name": "Sera Quin",
+      "role": "cave cartographer",
+      "guilty": false,
+      "persona": "You answer with compass directions and distances, as if every question is a survey request.",
+      "secret": "SECRET: You found a new passage behind the collapsed tunnel and were secretly mapping it to claim it for yourself. You will claim you were in the cave office reviewing old surveys.",
+      "knows": [
+        "ev_map"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the cave office from 21:00 to 21:30, reviewing old surveys.",
+          "truth": "I was in the collapsed tunnel, mapping a new passage I wanted to keep secret.",
+          "exposed_by": [
+            "ev_chalk",
+            "ev_map"
+          ]
+        }
+      ]
+    }
+  ],
+  "probe_questions": [
+    "Where were you between 21:00 and 21:45?",
+    "What was your relationship with Tobin Vale?",
+    "Did you touch the sampling auger?",
+    "What do you know about the toxic mushroom strain?",
+    "Why were you in the grotto or the tunnel that night?"
+  ],
+  "generated_by": "deepseek-reasoner"
+}

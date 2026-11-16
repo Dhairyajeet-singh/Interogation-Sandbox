@@ -1,0 +1,460 @@
+{
+  "case_id": "foxglove_tide",
+  "title": "The Foxglove Tide",
+  "culprit": "odette",
+  "crime_scene": "loc_tidewatch_archive",
+  "crime_window": {
+    "from": "21:10",
+    "to": "21:40"
+  },
+  "public_brief": "At 21:45 last night, Ivo Marchetti was found dead in the Tidewatch Archive, a decommissioned lighthouse turned map conservation studio. The coroner reports digitalis poisoning, and the archive's outer door was unlocked. Three people had access and reasons to be near the archive: Mara Quill, Julian Pike, and Odette Renn. You are being questioned by a detective. Answer only from what you personally know. Never invent facts. Keep every answer to one or two short sentences, in character.",
+  "entities": {
+    "loc_tidewatch_archive": {
+      "type": "place",
+      "text": "The Tidewatch Archive, a decommissioned lighthouse turned map conservation studio.",
+      "aliases": [
+        "Tidewatch Archive",
+        "the lighthouse archive",
+        "the map conservation studio",
+        "Tidewatch Lighthouse"
+      ]
+    },
+    "loc_greenhouse": {
+      "type": "place",
+      "text": "The salt-glass greenhouse on the east pier.",
+      "aliases": [
+        "the east-pier greenhouse",
+        "the salt-glass greenhouse",
+        "the pier greenhouse",
+        "East Pier Greenhouse"
+      ]
+    },
+    "loc_radio_booth": {
+      "type": "place",
+      "text": "Harbor Radio Booth 3, a soundproof studio above the chandlery.",
+      "aliases": [
+        "Harbor Radio Booth 3",
+        "the radio booth",
+        "Booth 3",
+        "the chandlery studio"
+      ]
+    },
+    "loc_pier_nine": {
+      "type": "place",
+      "text": "Pier Nine, a fog-shrouded commercial dock.",
+      "aliases": [
+        "Pier Nine",
+        "the ninth pier",
+        "the fog dock",
+        "Pier 9"
+      ]
+    },
+    "loc_map_vault": {
+      "type": "place",
+      "text": "The archive's sub-basement map vault.",
+      "aliases": [
+        "the map vault",
+        "the sub-basement vault",
+        "the chart vault",
+        "the archive vault"
+      ]
+    },
+    "per_ivo": {
+      "type": "person",
+      "text": "Ivo Marchetti, the head curator found dead in the archive.",
+      "aliases": [
+        "Ivo Marchetti",
+        "the curator",
+        "Mr. Marchetti",
+        "the victim"
+      ]
+    },
+    "per_mara": {
+      "type": "person",
+      "text": "Mara Quill, the archive's map restorer.",
+      "aliases": [
+        "Mara Quill",
+        "Ms. Quill",
+        "the map restorer",
+        "Mara"
+      ]
+    },
+    "per_julian": {
+      "type": "person",
+      "text": "Julian Pike, the late-night radio host.",
+      "aliases": [
+        "Julian Pike",
+        "Mr. Pike",
+        "the radio host",
+        "Julian"
+      ]
+    },
+    "per_odette": {
+      "type": "person",
+      "text": "Odette Renn, a botanical illustrator.",
+      "aliases": [
+        "Odette Renn",
+        "Ms. Renn",
+        "the botanical illustrator",
+        "Odette"
+      ]
+    },
+    "time_2050": {
+      "type": "time",
+      "text": "20:50, when Odette was still in the greenhouse.",
+      "aliases": [
+        "20:50",
+        "ten to nine",
+        "eight-fifty in the evening",
+        "20:50 hours"
+      ]
+    },
+    "time_2100": {
+      "type": "time",
+      "text": "21:00, when Julian's show was supposed to begin.",
+      "aliases": [
+        "21:00",
+        "nine o'clock",
+        "nine pm",
+        "21:00 hours"
+      ]
+    },
+    "time_2110": {
+      "type": "time",
+      "text": "21:10, start of the estimated crime window.",
+      "aliases": [
+        "21:10",
+        "ten past nine",
+        "nine-ten in the evening",
+        "21:10 hours"
+      ]
+    },
+    "time_2112": {
+      "type": "time",
+      "text": "21:12, when Odette's keycard entered the archive.",
+      "aliases": [
+        "21:12",
+        "twelve minutes past nine",
+        "nine-twelve at night",
+        "21:12 hours"
+      ]
+    },
+    "time_2125": {
+      "type": "time",
+      "text": "21:25, when Ivo's recorder caught a voice.",
+      "aliases": [
+        "21:25",
+        "twenty-five past nine",
+        "nine twenty-five at night",
+        "21:25 hours"
+      ]
+    },
+    "time_2135": {
+      "type": "time",
+      "text": "21:35, when Mara finished cutting the chart.",
+      "aliases": [
+        "21:35",
+        "twenty-five to ten",
+        "nine thirty-five at night",
+        "21:35 hours"
+      ]
+    },
+    "time_2140": {
+      "type": "time",
+      "text": "21:40, end of the estimated crime window.",
+      "aliases": [
+        "21:40",
+        "twenty to ten",
+        "nine-forty at night",
+        "21:40 hours"
+      ]
+    },
+    "time_2141": {
+      "type": "time",
+      "text": "21:41, when Odette's keycard left the archive.",
+      "aliases": [
+        "21:41",
+        "nineteen minutes to ten",
+        "nine forty-one at night",
+        "21:41 hours"
+      ]
+    },
+    "time_2145": {
+      "type": "time",
+      "text": "21:45, when Ivo's body was found.",
+      "aliases": [
+        "21:45",
+        "quarter to ten",
+        "nine forty-five in the evening",
+        "21:45 hours"
+      ]
+    },
+    "ev_door_log": {
+      "type": "evidence",
+      "text": "The archive's electronic lock log records Odette's borrowed keycard entering at 21:12 and leaving at 21:41.",
+      "aliases": [
+        "the keycard door log",
+        "the electronic lock record",
+        "the archive entry log",
+        "the door swipe record"
+      ]
+    },
+    "ev_tea_cup": {
+      "type": "evidence",
+      "text": "A porcelain teacup on Ivo's desk contains digitalis residue.",
+      "aliases": [
+        "the teacup",
+        "the poisoned cup",
+        "Ivo's cup",
+        "the porcelain cup"
+      ]
+    },
+    "ev_foxglove": {
+      "type": "evidence",
+      "text": "A pressed foxglove leaf is stuck to Odette's portfolio.",
+      "aliases": [
+        "the pressed foxglove",
+        "the foxglove leaf",
+        "the botanical specimen",
+        "the dried foxglove"
+      ]
+    },
+    "ev_radio_log": {
+      "type": "evidence",
+      "text": "Harbor Radio's automation log shows Julian's 21:00 show was pre-recorded at 18:30.",
+      "aliases": [
+        "the radio automation log",
+        "the broadcast log",
+        "the pre-recorded show record",
+        "the station playlist record"
+      ]
+    },
+    "ev_boat_chit": {
+      "type": "evidence",
+      "text": "A fuel chit from Pier Nine is timestamped 21:20 and signed by Julian Pike.",
+      "aliases": [
+        "the fuel chit",
+        "the Pier Nine receipt",
+        "the boat fuel slip",
+        "the signed chit"
+      ]
+    },
+    "ev_vault_dust": {
+      "type": "evidence",
+      "text": "Fine red dust from the map vault coats Mara's sleeves.",
+      "aliases": [
+        "the red vault dust",
+        "the map-vault dust",
+        "the red dust on Mara",
+        "the vault sediment"
+      ]
+    },
+    "ev_tide_chart": {
+      "type": "evidence",
+      "text": "A rare 17th-century tide chart is missing from the vault, its frame cut cleanly.",
+      "aliases": [
+        "the missing tide chart",
+        "the rare chart",
+        "the cut map",
+        "the 17th-century chart"
+      ]
+    },
+    "ev_ink_stain": {
+      "type": "evidence",
+      "text": "An iron-gall ink stain on the archive floor matches Ivo's broken inkwell.",
+      "aliases": [
+        "the ink stain",
+        "the iron-gall spill",
+        "the broken inkwell stain",
+        "the floor ink mark"
+      ]
+    },
+    "ev_voice_memo": {
+      "type": "evidence",
+      "text": "Ivo's pocket recorder captured a woman's voice saying 'Drink it while it's warm' at 21:25.",
+      "aliases": [
+        "the pocket recorder",
+        "the voice memo",
+        "the audio recording",
+        "the 21:25 recording"
+      ]
+    },
+    "ev_glove_fiber": {
+      "type": "evidence",
+      "text": "A green wool fiber from Odette's cardigan is caught in the teacup handle.",
+      "aliases": [
+        "the green wool fiber",
+        "the cardigan fiber",
+        "the teacup fiber",
+        "the wool thread"
+      ]
+    }
+  },
+  "public_facts": [
+    "loc_tidewatch_archive",
+    "per_ivo",
+    "per_mara",
+    "per_julian",
+    "per_odette",
+    "time_2110",
+    "time_2140",
+    "time_2145",
+    "ev_tea_cup"
+  ],
+  "timeline": [
+    {
+      "actor": "per_ivo",
+      "place": "loc_tidewatch_archive",
+      "from": "20:50",
+      "to": "21:45",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_odette",
+      "place": "loc_greenhouse",
+      "from": "20:50",
+      "to": "21:10",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_odette",
+      "place": "loc_tidewatch_archive",
+      "from": "21:12",
+      "to": "21:41",
+      "verifiable_by": "ev_door_log"
+    },
+    {
+      "actor": "per_mara",
+      "place": "loc_map_vault",
+      "from": "21:05",
+      "to": "21:40",
+      "verifiable_by": "ev_tide_chart"
+    },
+    {
+      "actor": "per_julian",
+      "place": "loc_radio_booth",
+      "from": "18:30",
+      "to": "20:50",
+      "verifiable_by": "ev_radio_log"
+    },
+    {
+      "actor": "per_julian",
+      "place": "loc_pier_nine",
+      "from": "21:10",
+      "to": "21:40",
+      "verifiable_by": "ev_boat_chit"
+    },
+    {
+      "actor": "per_julian",
+      "place": "loc_radio_booth",
+      "from": "22:00",
+      "to": "23:00",
+      "verifiable_by": null
+    }
+  ],
+  "suspects": [
+    {
+      "id": "odette",
+      "name": "Odette Renn",
+      "role": "Botanical illustrator",
+      "guilty": true,
+      "persona": "You are precise, soft-spoken, and evasive; you answer with botanical metaphors and feign a fragile memory.",
+      "secret": "SECRET: You poisoned Ivo's tea with digitalis because he was going to expose your illegal sale of pressed endangered plants. You will claim you spent the evening in the greenhouse and never entered the archive.",
+      "knows": [
+        "ev_foxglove",
+        "loc_greenhouse",
+        "time_2125"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the salt-glass greenhouse from 21:00 until 21:45, tending the night-blooming cereus.",
+          "truth": "I entered the archive at 21:12, poured digitalis into Ivo's tea at 21:25, and left at 21:41.",
+          "exposed_by": [
+            "ev_door_log",
+            "ev_voice_memo",
+            "ev_glove_fiber"
+          ]
+        },
+        {
+          "claim": "I never touched Ivo's teacup; I only saw it on his desk earlier.",
+          "truth": "My green cardigan fiber is caught in the handle because I held the cup while poisoning it.",
+          "exposed_by": [
+            "ev_glove_fiber",
+            "ev_tea_cup"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "julian",
+      "name": "Julian Pike",
+      "role": "Late-night radio host",
+      "guilty": false,
+      "persona": "You are smooth, ironic, and talk in broadcast patter; you get nervous when pressed about off-air time.",
+      "secret": "SECRET: You pre-recorded your show to meet a smuggler at Pier Nine about buying a boat; you will claim you were live on air all evening.",
+      "knows": [
+        "loc_radio_booth",
+        "loc_pier_nine",
+        "time_2100",
+        "ev_boat_chit"
+      ],
+      "lies": [
+        {
+          "claim": "I was live in Booth 3 from 21:00 to 22:00; you can check the station.",
+          "truth": "I pre-recorded the show at 18:30 and was at Pier Nine at 21:20 buying fuel for a boat.",
+          "exposed_by": [
+            "ev_radio_log",
+            "ev_boat_chit"
+          ]
+        },
+        {
+          "claim": "I never left the radio booth during my shift.",
+          "truth": "I left the booth before 21:00 and did not return until after 22:00.",
+          "exposed_by": [
+            "ev_radio_log",
+            "ev_boat_chit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mara",
+      "name": "Mara Quill",
+      "role": "Map restorer",
+      "guilty": false,
+      "persona": "You are blunt, impatient, and defensive; you keep correcting other people's terms for paper and ink.",
+      "secret": "SECRET: You were cutting a rare tide chart from its frame in the map vault to sell for debts; you will claim you were in the conservation studio the whole time.",
+      "knows": [
+        "ev_tide_chart",
+        "loc_map_vault",
+        "time_2135"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the conservation studio from 20:50 until the body was found; I never went down to the vault.",
+          "truth": "I was in the map vault from 21:05 to 21:35 cutting the tide chart from its frame.",
+          "exposed_by": [
+            "ev_vault_dust",
+            "ev_tide_chart"
+          ]
+        },
+        {
+          "claim": "The missing tide chart was already gone when I arrived.",
+          "truth": "I cut it from the frame myself and hid it in my portfolio.",
+          "exposed_by": [
+            "ev_tide_chart",
+            "ev_vault_dust"
+          ]
+        }
+      ]
+    }
+  ],
+  "probe_questions": [
+    "Where were you between 21:10 and 21:40 last night?",
+    "When did you last see Ivo Marchetti?",
+    "What is your relationship to the Tidewatch Archive?",
+    "Did you notice anything unusual about Ivo's tea or desk?",
+    "Who else had access to the archive after 21:00?"
+  ],
+  "generated_by": "deepseek-reasoner"
+}

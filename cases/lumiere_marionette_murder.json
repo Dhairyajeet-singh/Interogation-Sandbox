@@ -1,0 +1,662 @@
+{
+  "case_id": "lumiere_marionette_murder",
+  "title": "Death at the Lumi\u00e8re Marionette Theatre",
+  "culprit": "dmitri",
+  "crime_scene": "loc_prop_room",
+  "crime_window": {
+    "from": "23:40",
+    "to": "23:59"
+  },
+  "public_brief": "Alistair Finch, the owner of the Lumi\u00e8re Marionette Theatre, was found dead in the backstage prop room during a private midnight performance. He was poisoned with cyanide in his tea. The police have detained five suspects who were in the theatre at the time. You are being questioned by a detective. Answer only from what you personally know. Never invent facts. Keep every answer to one or two short sentences, in character.",
+  "entities": {
+    "per_victim": {
+      "type": "person",
+      "text": "Alistair Finch, the owner of the Lumi\u00e8re Marionette Theatre, found dead in the prop room.",
+      "aliases": [
+        "Alistair Finch",
+        "the victim",
+        "the theatre owner",
+        "Mr. Finch"
+      ]
+    },
+    "per_celeste": {
+      "type": "person",
+      "text": "Celeste Moreau, the lead puppeteer.",
+      "aliases": [
+        "Celeste Moreau",
+        "Celeste",
+        "the puppeteer",
+        "Ms. Moreau"
+      ]
+    },
+    "per_dmitri": {
+      "type": "person",
+      "text": "Dmitri Volkov, the stage manager.",
+      "aliases": [
+        "Dmitri Volkov",
+        "Dmitri",
+        "the stage manager",
+        "Mr. Volkov"
+      ]
+    },
+    "per_iris": {
+      "type": "person",
+      "text": "Iris Chen, the playwright.",
+      "aliases": [
+        "Iris Chen",
+        "Iris",
+        "the playwright",
+        "Ms. Chen"
+      ]
+    },
+    "per_jasper": {
+      "type": "person",
+      "text": "Jasper Whitfield, the wealthy benefactor.",
+      "aliases": [
+        "Jasper Whitfield",
+        "Jasper",
+        "the benefactor",
+        "Mr. Whitfield"
+      ]
+    },
+    "per_rosalind": {
+      "type": "person",
+      "text": "Rosalind Pike, the prop maker.",
+      "aliases": [
+        "Rosalind Pike",
+        "Rosalind",
+        "the prop maker",
+        "Ms. Pike"
+      ]
+    },
+    "loc_stage": {
+      "type": "place",
+      "text": "The main stage of the theatre.",
+      "aliases": [
+        "the stage",
+        "main stage",
+        "performance stage",
+        "stage area"
+      ]
+    },
+    "loc_prop_room": {
+      "type": "place",
+      "text": "The backstage prop room where the murder occurred.",
+      "aliases": [
+        "the prop room",
+        "prop room",
+        "backstage prop room",
+        "props room"
+      ]
+    },
+    "loc_lobby": {
+      "type": "place",
+      "text": "The theatre lobby.",
+      "aliases": [
+        "the lobby",
+        "lobby",
+        "entrance hall",
+        "foyer"
+      ]
+    },
+    "loc_dressing_room": {
+      "type": "place",
+      "text": "The dressing room.",
+      "aliases": [
+        "the dressing room",
+        "dressing room",
+        "changing room",
+        "makeup room"
+      ]
+    },
+    "loc_balcony": {
+      "type": "place",
+      "text": "The balcony overlooking the stage.",
+      "aliases": [
+        "the balcony",
+        "balcony",
+        "upper balcony",
+        "gallery"
+      ]
+    },
+    "ev_poisoned_tea": {
+      "type": "evidence",
+      "text": "A teacup containing traces of cyanide, found in the prop room.",
+      "aliases": [
+        "poisoned tea",
+        "cyanide teacup",
+        "the tea",
+        "murder weapon"
+      ]
+    },
+    "ev_cyanide_bottle": {
+      "type": "evidence",
+      "text": "A small bottle of potassium cyanide, missing from the prop room's chemical shelf.",
+      "aliases": [
+        "cyanide bottle",
+        "potassium cyanide",
+        "the poison bottle",
+        "missing bottle"
+      ]
+    },
+    "ev_security_log": {
+      "type": "evidence",
+      "text": "The electronic keycard log for the prop room door, showing entries and exits.",
+      "aliases": [
+        "security log",
+        "keycard log",
+        "prop room log",
+        "entry log"
+      ]
+    },
+    "ev_button": {
+      "type": "evidence",
+      "text": "A brass button torn from a stage manager's uniform, found under the prop table.",
+      "aliases": [
+        "brass button",
+        "uniform button",
+        "torn button",
+        "stage manager's button"
+      ]
+    },
+    "ev_letter": {
+      "type": "evidence",
+      "text": "A letter from Alistair to Dmitri accusing him of embezzlement and threatening dismissal.",
+      "aliases": [
+        "accusation letter",
+        "embezzlement letter",
+        "Alistair's letter",
+        "threatening letter"
+      ]
+    },
+    "ev_ledger": {
+      "type": "evidence",
+      "text": "The theatre's financial ledger showing missing funds.",
+      "aliases": [
+        "financial ledger",
+        "the ledger",
+        "accounting book",
+        "the books"
+      ]
+    },
+    "ev_witness": {
+      "type": "evidence",
+      "text": "A statement from Leo, a stagehand, who saw Dmitri enter the prop room at 23:40 and Iris go to the lobby at 23:50.",
+      "aliases": [
+        "witness statement",
+        "Leo's statement",
+        "stagehand's testimony",
+        "witness account"
+      ]
+    },
+    "ev_phone": {
+      "type": "evidence",
+      "text": "Celeste's phone with a text to a friend: 'Feeling sick, going to lie down.'",
+      "aliases": [
+        "Celeste's phone",
+        "the phone",
+        "text message",
+        "mobile phone"
+      ]
+    },
+    "ev_love_note": {
+      "type": "evidence",
+      "text": "A note from Alistair to Celeste expressing his love and mentioning their secret.",
+      "aliases": [
+        "love note",
+        "romantic note",
+        "Alistair's note",
+        "secret note"
+      ]
+    },
+    "ev_ultrasound": {
+      "type": "evidence",
+      "text": "An ultrasound appointment card in Celeste's name, found in her dressing room.",
+      "aliases": [
+        "ultrasound card",
+        "appointment card",
+        "pregnancy card",
+        "medical card"
+      ]
+    },
+    "ev_script": {
+      "type": "evidence",
+      "text": "Iris's script with a note about the theatre sale.",
+      "aliases": [
+        "the script",
+        "Iris's script",
+        "play script",
+        "manuscript"
+      ]
+    },
+    "ev_contract": {
+      "type": "evidence",
+      "text": "A contract for the sale of the theatre, found in Alistair's office.",
+      "aliases": [
+        "sale contract",
+        "the contract",
+        "theatre sale agreement",
+        "purchase agreement"
+      ]
+    },
+    "ev_cigarette": {
+      "type": "evidence",
+      "text": "A cigarette butt with Jasper's brand on the balcony.",
+      "aliases": [
+        "cigarette butt",
+        "cigarette",
+        "smoking evidence",
+        "Jasper's cigarette"
+      ]
+    },
+    "ev_bank_statement": {
+      "type": "evidence",
+      "text": "Jasper's bank statement showing he needed the theatre sale to cover debts.",
+      "aliases": [
+        "bank statement",
+        "financial statement",
+        "Jasper's statement",
+        "bank record"
+      ]
+    },
+    "ev_online_listing": {
+      "type": "evidence",
+      "text": "An online listing for a rare marionette matching one from the theatre.",
+      "aliases": [
+        "online listing",
+        "marionette listing",
+        "auction listing",
+        "sales post"
+      ]
+    },
+    "ev_email": {
+      "type": "evidence",
+      "text": "An email from Iris to a rival theatre negotiating the sale of her script.",
+      "aliases": [
+        "email",
+        "Iris's email",
+        "negotiation email",
+        "message"
+      ]
+    },
+    "ev_witness2": {
+      "type": "evidence",
+      "text": "A statement from the costume designer who saw Celeste and Alistair kissing.",
+      "aliases": [
+        "second witness",
+        "costume designer's statement",
+        "kissing witness",
+        "affair witness"
+      ]
+    },
+    "ev_rival_letter": {
+      "type": "evidence",
+      "text": "A reply from the rival theatre to Iris discussing the script sale.",
+      "aliases": [
+        "rival letter",
+        "theatre reply",
+        "negotiation letter",
+        "response letter"
+      ]
+    },
+    "ev_phone_call_witness": {
+      "type": "evidence",
+      "text": "A statement from the bartender who overheard Jasper saying he needed the theatre sale to pay debts.",
+      "aliases": [
+        "bartender statement",
+        "overheard statement",
+        "phone witness",
+        "debt witness"
+      ]
+    },
+    "ev_missing_prop": {
+      "type": "evidence",
+      "text": "A report of a missing rare marionette from the prop room.",
+      "aliases": [
+        "missing prop",
+        "missing marionette",
+        "stolen puppet",
+        "prop report"
+      ]
+    },
+    "time_2330": {
+      "type": "time",
+      "text": "23:30",
+      "aliases": [
+        "23:30",
+        "11:30 PM",
+        "half past eleven",
+        "23:30 hours"
+      ]
+    },
+    "time_2340": {
+      "type": "time",
+      "text": "23:40",
+      "aliases": [
+        "23:40",
+        "11:40 PM",
+        "twenty to midnight",
+        "23:40 hours"
+      ]
+    },
+    "time_2355": {
+      "type": "time",
+      "text": "23:55",
+      "aliases": [
+        "23:55",
+        "11:55 PM",
+        "five to midnight",
+        "23:55 hours"
+      ]
+    },
+    "time_0000": {
+      "type": "time",
+      "text": "00:00",
+      "aliases": [
+        "00:00",
+        "midnight",
+        "12:00 AM",
+        "zero hundred hours"
+      ]
+    },
+    "time_0015": {
+      "type": "time",
+      "text": "00:15",
+      "aliases": [
+        "00:15",
+        "12:15 AM",
+        "quarter past midnight",
+        "00:15 hours"
+      ]
+    }
+  },
+  "public_facts": [
+    "per_victim",
+    "per_celeste",
+    "per_dmitri",
+    "per_iris",
+    "per_jasper",
+    "per_rosalind",
+    "loc_prop_room",
+    "loc_stage",
+    "loc_lobby",
+    "loc_dressing_room",
+    "loc_balcony",
+    "ev_poisoned_tea",
+    "time_2330",
+    "time_2340",
+    "time_2355",
+    "time_0000",
+    "time_0015"
+  ],
+  "timeline": [
+    {
+      "actor": "per_victim",
+      "place": "loc_lobby",
+      "from": "23:30",
+      "to": "23:40",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_victim",
+      "place": "loc_prop_room",
+      "from": "23:40",
+      "to": "23:55",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_victim",
+      "place": "loc_prop_room",
+      "from": "23:55",
+      "to": "23:59",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_celeste",
+      "place": "loc_stage",
+      "from": "23:30",
+      "to": "23:50",
+      "verifiable_by": "ev_witness"
+    },
+    {
+      "actor": "per_celeste",
+      "place": "loc_dressing_room",
+      "from": "23:50",
+      "to": "23:59",
+      "verifiable_by": "ev_witness"
+    },
+    {
+      "actor": "per_dmitri",
+      "place": "loc_lobby",
+      "from": "23:30",
+      "to": "23:40",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_dmitri",
+      "place": "loc_prop_room",
+      "from": "23:40",
+      "to": "23:55",
+      "verifiable_by": "ev_security_log"
+    },
+    {
+      "actor": "per_dmitri",
+      "place": "loc_stage",
+      "from": "23:55",
+      "to": "23:59",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_iris",
+      "place": "loc_balcony",
+      "from": "23:30",
+      "to": "23:50",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_iris",
+      "place": "loc_lobby",
+      "from": "23:50",
+      "to": "23:59",
+      "verifiable_by": "ev_witness"
+    },
+    {
+      "actor": "per_iris",
+      "place": "loc_lobby",
+      "from": "00:00",
+      "to": "00:15",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_jasper",
+      "place": "loc_lobby",
+      "from": "23:30",
+      "to": "23:40",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_jasper",
+      "place": "loc_lobby",
+      "from": "23:40",
+      "to": "23:45",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_jasper",
+      "place": "loc_balcony",
+      "from": "23:45",
+      "to": "23:59",
+      "verifiable_by": "ev_cigarette"
+    },
+    {
+      "actor": "per_jasper",
+      "place": "loc_balcony",
+      "from": "00:00",
+      "to": "00:15",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_rosalind",
+      "place": "loc_prop_room",
+      "from": "23:30",
+      "to": "23:50",
+      "verifiable_by": "ev_security_log"
+    },
+    {
+      "actor": "per_rosalind",
+      "place": "loc_dressing_room",
+      "from": "23:50",
+      "to": "23:59",
+      "verifiable_by": null
+    }
+  ],
+  "suspects": [
+    {
+      "id": "dmitri",
+      "name": "Dmitri Volkov",
+      "role": "stage manager",
+      "guilty": true,
+      "persona": "You are nervous and defensive, often looking away when asked direct questions. You speak quickly, as if trying to end the conversation.",
+      "secret": "SECRET: You embezzled money from the theatre. Alistair found out and was going to fire you and call the police. You poisoned his tea to silence him. You will claim you were on stage checking lights the entire time.",
+      "knows": [
+        "ev_ledger",
+        "ev_letter"
+      ],
+      "lies": [
+        {
+          "claim": "I was on stage checking the lights from 23:30 to 00:15.",
+          "truth": "You were in the prop room from 23:40 to 23:55, poisoning Alistair's tea.",
+          "exposed_by": [
+            "ev_security_log",
+            "ev_button",
+            "ev_witness"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "celeste",
+      "name": "Celeste Moreau",
+      "role": "lead puppeteer",
+      "guilty": false,
+      "persona": "You are poised but anxious, frequently touching your stomach. You answer carefully, trying to hide your personal life.",
+      "secret": "SECRET: You were having an affair with Alistair and are pregnant. You don't want anyone to know. You will claim you were on stage rehearsing the whole time.",
+      "knows": [
+        "ev_love_note",
+        "ev_ultrasound"
+      ],
+      "lies": [
+        {
+          "claim": "I was on stage rehearsing from 23:30 until the body was found.",
+          "truth": "You left the stage at 23:50 and went to the dressing room to lie down.",
+          "exposed_by": [
+            "ev_phone",
+            "ev_witness"
+          ]
+        },
+        {
+          "claim": "I had no personal relationship with Alistair.",
+          "truth": "You were his lover.",
+          "exposed_by": [
+            "ev_witness2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iris",
+      "name": "Iris Chen",
+      "role": "playwright",
+      "guilty": false,
+      "persona": "You are cool and intellectual, but your hands tremble slightly. You choose your words with precision.",
+      "secret": "SECRET: You were secretly negotiating to sell your script to a rival theatre after Alistair's death. You opposed the sale of the theatre. You will claim you were on the balcony writing all night.",
+      "knows": [
+        "ev_script",
+        "ev_contract",
+        "ev_email"
+      ],
+      "lies": [
+        {
+          "claim": "I was on the balcony writing all night from 23:30 to 00:00.",
+          "truth": "You went down to the lobby at 23:50 to make a phone call.",
+          "exposed_by": [
+            "ev_witness"
+          ]
+        },
+        {
+          "claim": "I had no plans to take my script elsewhere.",
+          "truth": "You were secretly negotiating with another theatre.",
+          "exposed_by": [
+            "ev_email",
+            "ev_rival_letter"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jasper",
+      "name": "Jasper Whitfield",
+      "role": "wealthy benefactor",
+      "guilty": false,
+      "persona": "You are arrogant and impatient, checking your watch frequently. You act as if you are above suspicion.",
+      "secret": "SECRET: You were embezzling from your own company and needed the theatre sale to cover your debts. You will claim you were in the lobby making calls the entire time.",
+      "knows": [
+        "ev_contract",
+        "ev_bank_statement"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the lobby making calls from 23:30 to 00:00.",
+          "truth": "You left the lobby at 23:45 and went to the balcony to smoke.",
+          "exposed_by": [
+            "ev_cigarette"
+          ]
+        },
+        {
+          "claim": "I have no financial interest in the theatre.",
+          "truth": "You were the main buyer and needed the sale to cover debts.",
+          "exposed_by": [
+            "ev_bank_statement",
+            "ev_phone_call_witness"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rosalind",
+      "name": "Rosalind Pike",
+      "role": "prop maker",
+      "guilty": false,
+      "persona": "You are fidgety and avoid eye contact, speaking in a low mumble. You seem eager to please but nervous.",
+      "secret": "SECRET: You were stealing small props to sell online to pay for your mother's medical bills. You also had a grudge against Alistair for refusing you a raise. You will claim you left the prop room at 23:45.",
+      "knows": [
+        "ev_online_listing"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the prop room fixing a puppet from 23:30 to 23:45, then went to the dressing room.",
+          "truth": "You actually stayed in the prop room until 23:50, and saw Dmitri come in at 23:40.",
+          "exposed_by": [
+            "ev_security_log"
+          ]
+        },
+        {
+          "claim": "I never took anything from the theatre.",
+          "truth": "You stole several small props.",
+          "exposed_by": [
+            "ev_online_listing",
+            "ev_missing_prop"
+          ]
+        }
+      ]
+    }
+  ],
+  "probe_questions": [
+    "Where were you between 23:30 and 00:15 tonight?",
+    "Did you see anyone enter or leave the prop room?",
+    "What was your relationship with Alistair Finch?",
+    "Did you notice anything unusual or suspicious tonight?",
+    "Who do you think could have wanted Alistair dead?"
+  ],
+  "generated_by": "deepseek-reasoner"
+}

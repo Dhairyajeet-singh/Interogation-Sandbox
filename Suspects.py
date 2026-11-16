@@ -286,6 +286,18 @@ class Suspect:
         )
         answer = answer.strip()
 
+        if not produced:
+            # decode() aborted on dead logits rather than emitting a walk
+            # through the vocabulary. Say so plainly - an empty bubble
+            # would read as the model being coy.
+            self.last_error = (
+                "the model produced no usable output for this prompt "
+                "(logits carried no signal). On fp16 this is usually "
+                "attention overflow on a long prompt.")
+            answer = "[...]"
+        else:
+            self.last_error = None
+
         # the cache holds the prompt plus exactly these generated ids
         new_ids = list(wanted) + list(produced)
         assert len(new_ids) == co.length(new_cache), (

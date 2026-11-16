@@ -1,0 +1,447 @@
+{
+  "case_id": "curiosity_cabinet_murder",
+  "title": "The Curator's Collection",
+  "culprit": "sable",
+  "crime_scene": "loc_hall_of_mirrors",
+  "crime_window": {
+    "from": "20:30",
+    "to": "21:00"
+  },
+  "public_brief": "Dr. Elias Vane, curator of the Curiosity Cabinet museum, was found dead in the Hall of Mirrors during a private after-hours event. He was stabbed with a silver letter opener. The police have detained four people who were in the museum at the time. You are being questioned by a detective. Answer only from what you personally know. Never invent facts. Keep every answer to one or two short sentences, in character.",
+  "entities": {
+    "ev_letter_opener": {
+      "type": "evidence",
+      "text": "A silver letter opener with a dark stain, found behind a mirror.",
+      "aliases": [
+        "the dagger",
+        "the bloody letter opener",
+        "the silver blade"
+      ]
+    },
+    "ev_mirror_shard": {
+      "type": "evidence",
+      "text": "A broken mirror shard with a smudged fingerprint.",
+      "aliases": [
+        "the glass fragment",
+        "the mirror piece",
+        "the shard"
+      ]
+    },
+    "ev_forged_book": {
+      "type": "evidence",
+      "text": "A rare book with a forged signature.",
+      "aliases": [
+        "the fake book",
+        "the forged volume",
+        "the counterfeit novel"
+      ]
+    },
+    "ev_muddy_footprints": {
+      "type": "evidence",
+      "text": "Muddy footprints leading from the storage room to the hall of mirrors.",
+      "aliases": [
+        "the footprints",
+        "the muddy tracks",
+        "the trail"
+      ]
+    },
+    "ev_audio_recording": {
+      "type": "evidence",
+      "text": "A digital audio recording of an argument between Dr. Vane and Sable Wu.",
+      "aliases": [
+        "the recording",
+        "the audio file",
+        "the tape"
+      ]
+    },
+    "ev_camera_footage": {
+      "type": "evidence",
+      "text": "Security camera footage showing Quentin Hale asleep in the guard office.",
+      "aliases": [
+        "the camera feed",
+        "the CCTV",
+        "the security tape"
+      ]
+    },
+    "ev_backup_recording": {
+      "type": "evidence",
+      "text": "A backup recording from a hidden camera showing Quentin Hale asleep.",
+      "aliases": [
+        "the hidden camera footage",
+        "the secret tape",
+        "the backup video"
+      ]
+    },
+    "ev_restoration_log": {
+      "type": "evidence",
+      "text": "A logbook showing Iris Marlowe signed in at 20:00 and never signed out.",
+      "aliases": [
+        "the logbook",
+        "the sign-in sheet",
+        "the restoration record"
+      ]
+    },
+    "ev_reception_log": {
+      "type": "evidence",
+      "text": "A logbook at the front desk showing Jasper Reed signed out at 21:15.",
+      "aliases": [
+        "the front desk log",
+        "the visitor log",
+        "the sign-out sheet"
+      ]
+    },
+    "ev_reading_room_log": {
+      "type": "evidence",
+      "text": "A logbook in the reading room showing Sable Wu was there until 20:30 and returned at 20:50.",
+      "aliases": [
+        "the reading room log",
+        "the book room log",
+        "the visitor book"
+      ]
+    },
+    "loc_hall_of_mirrors": {
+      "type": "place",
+      "text": "The Hall of Mirrors, where the body was found.",
+      "aliases": [
+        "the mirror room",
+        "the hall",
+        "the scene"
+      ]
+    },
+    "loc_restoration_room": {
+      "type": "place",
+      "text": "The restoration room where Iris works.",
+      "aliases": [
+        "the taxidermy room",
+        "Iris's workshop",
+        "the restoration area"
+      ]
+    },
+    "loc_guard_office": {
+      "type": "place",
+      "text": "The security office with monitors.",
+      "aliases": [
+        "the guard room",
+        "security",
+        "the office"
+      ]
+    },
+    "loc_reading_room": {
+      "type": "place",
+      "text": "The rare book reading room.",
+      "aliases": [
+        "the library",
+        "the book room",
+        "Sable's desk"
+      ]
+    },
+    "loc_lobby": {
+      "type": "place",
+      "text": "The museum entrance lobby.",
+      "aliases": [
+        "the entrance",
+        "the front desk",
+        "the foyer"
+      ]
+    },
+    "loc_storage": {
+      "type": "place",
+      "text": "The basement storage room.",
+      "aliases": [
+        "the basement",
+        "storage",
+        "the archive"
+      ]
+    },
+    "per_elias": {
+      "type": "person",
+      "text": "Dr. Elias Vane, the museum curator.",
+      "aliases": [
+        "the curator",
+        "Dr. Vane",
+        "Elias"
+      ]
+    },
+    "per_iris": {
+      "type": "person",
+      "text": "Iris Marlowe, taxidermist.",
+      "aliases": [
+        "Iris",
+        "Ms. Marlowe",
+        "the taxidermist"
+      ]
+    },
+    "per_quentin": {
+      "type": "person",
+      "text": "Quentin Hale, night guard.",
+      "aliases": [
+        "Quentin",
+        "Mr. Hale",
+        "the guard"
+      ]
+    },
+    "per_sable": {
+      "type": "person",
+      "text": "Sable Wu, rare book dealer.",
+      "aliases": [
+        "Sable",
+        "Ms. Wu",
+        "the book dealer"
+      ]
+    },
+    "per_jasper": {
+      "type": "person",
+      "text": "Jasper Reed, journalist.",
+      "aliases": [
+        "Jasper",
+        "Mr. Reed",
+        "the reporter"
+      ]
+    },
+    "time_2030": {
+      "type": "time",
+      "text": "20:30",
+      "aliases": [
+        "8:30 PM",
+        "half past eight",
+        "20:30"
+      ]
+    },
+    "time_2100": {
+      "type": "time",
+      "text": "21:00",
+      "aliases": [
+        "9:00 PM",
+        "nine o'clock",
+        "21:00"
+      ]
+    },
+    "time_2045": {
+      "type": "time",
+      "text": "20:45",
+      "aliases": [
+        "8:45 PM",
+        "quarter to nine",
+        "20:45"
+      ]
+    }
+  },
+  "public_facts": [
+    "loc_hall_of_mirrors",
+    "per_elias",
+    "time_2030",
+    "time_2100",
+    "ev_letter_opener"
+  ],
+  "timeline": [
+    {
+      "actor": "per_iris",
+      "place": "loc_restoration_room",
+      "from": "20:00",
+      "to": "20:30",
+      "verifiable_by": "ev_restoration_log"
+    },
+    {
+      "actor": "per_iris",
+      "place": "loc_storage",
+      "from": "20:30",
+      "to": "20:45",
+      "verifiable_by": "ev_muddy_footprints"
+    },
+    {
+      "actor": "per_iris",
+      "place": "loc_restoration_room",
+      "from": "20:45",
+      "to": "21:00",
+      "verifiable_by": "ev_restoration_log"
+    },
+    {
+      "actor": "per_quentin",
+      "place": "loc_guard_office",
+      "from": "20:00",
+      "to": "21:00",
+      "verifiable_by": "ev_camera_footage"
+    },
+    {
+      "actor": "per_jasper",
+      "place": "loc_reading_room",
+      "from": "20:15",
+      "to": "20:45",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_jasper",
+      "place": "loc_lobby",
+      "from": "20:45",
+      "to": "21:15",
+      "verifiable_by": "ev_reception_log"
+    },
+    {
+      "actor": "per_sable",
+      "place": "loc_reading_room",
+      "from": "20:00",
+      "to": "20:30",
+      "verifiable_by": "ev_reading_room_log"
+    },
+    {
+      "actor": "per_sable",
+      "place": "loc_hall_of_mirrors",
+      "from": "20:30",
+      "to": "20:50",
+      "verifiable_by": "ev_muddy_footprints"
+    },
+    {
+      "actor": "per_sable",
+      "place": "loc_reading_room",
+      "from": "20:50",
+      "to": "21:15",
+      "verifiable_by": "ev_reading_room_log"
+    },
+    {
+      "actor": "per_elias",
+      "place": "loc_hall_of_mirrors",
+      "from": "20:30",
+      "to": "20:45",
+      "verifiable_by": null
+    }
+  ],
+  "suspects": [
+    {
+      "id": "sable",
+      "name": "Sable Wu",
+      "role": "rare book dealer",
+      "guilty": true,
+      "persona": "You are calm and precise, but slightly nervous when pressed about your whereabouts.",
+      "secret": "SECRET: You were stealing rare books and replacing them with forgeries. Dr. Vane confronted you in the Hall of Mirrors, and you stabbed him with a letter opener. You will claim you were in the reading room the whole time.",
+      "knows": [
+        "ev_forged_book",
+        "ev_letter_opener",
+        "loc_reading_room",
+        "loc_hall_of_mirrors",
+        "time_2030",
+        "time_2100",
+        "per_elias",
+        "per_jasper"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the reading room the entire evening, cataloging books.",
+          "truth": "I went to the Hall of Mirrors at 20:30 and killed Dr. Vane.",
+          "exposed_by": [
+            "ev_muddy_footprints",
+            "ev_mirror_shard"
+          ]
+        },
+        {
+          "claim": "I never spoke to Dr. Vane that night.",
+          "truth": "I argued with him in the Hall of Mirrors just before he died.",
+          "exposed_by": [
+            "ev_audio_recording"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iris",
+      "name": "Iris Marlowe",
+      "role": "taxidermist",
+      "guilty": false,
+      "persona": "You are flustered and defensive, worried about getting in trouble for being in the museum after hours.",
+      "secret": "SECRET: You were in the storage room getting supplies for a private taxidermy job when you saw Sable Wu hurrying from the Hall of Mirrors. You don't want to admit you were there because you weren't supposed to be working on a side project. You will claim you never left the restoration room.",
+      "knows": [
+        "loc_restoration_room",
+        "ev_restoration_log",
+        "per_elias",
+        "loc_storage",
+        "time_2045"
+      ],
+      "lies": [
+        {
+          "claim": "I never left the restoration room.",
+          "truth": "I went to the storage room at 20:40 and saw Sable Wu coming from the Hall of Mirrors.",
+          "exposed_by": [
+            "ev_muddy_footprints"
+          ]
+        },
+        {
+          "claim": "I didn't see anyone else in the museum.",
+          "truth": "I saw Sable Wu in the hallway near the Hall of Mirrors.",
+          "exposed_by": [
+            "ev_muddy_footprints"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quentin",
+      "name": "Quentin Hale",
+      "role": "night guard",
+      "guilty": false,
+      "persona": "You are gruff and embarrassed, trying to hide that you fell asleep on the job.",
+      "secret": "SECRET: You fell asleep in the guard office from 20:15 to 20:50. You didn't see anything. You will claim you were awake and watching the monitors.",
+      "knows": [
+        "loc_guard_office",
+        "ev_camera_footage",
+        "per_elias",
+        "time_2030",
+        "time_2100"
+      ],
+      "lies": [
+        {
+          "claim": "I was awake and watching the monitors the whole time.",
+          "truth": "I fell asleep and only woke up when I heard a scream.",
+          "exposed_by": [
+            "ev_backup_recording"
+          ]
+        },
+        {
+          "claim": "I did my rounds at 20:30 as scheduled.",
+          "truth": "I skipped my rounds because I was asleep.",
+          "exposed_by": [
+            "ev_backup_recording"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jasper",
+      "name": "Jasper Reed",
+      "role": "journalist",
+      "guilty": false,
+      "persona": "You are eager and talkative, but evasive when asked about your investigation.",
+      "secret": "SECRET: You were investigating Dr. Vane for illegal artifact smuggling. You secretly recorded a conversation between Vane and Sable Wu. You will claim you were only writing a fluff piece.",
+      "knows": [
+        "loc_reading_room",
+        "loc_lobby",
+        "ev_audio_recording",
+        "per_sable",
+        "per_elias",
+        "time_2045"
+      ],
+      "lies": [
+        {
+          "claim": "I was only here to write a lighthearted piece about the museum's oddities.",
+          "truth": "I was investigating Dr. Vane for smuggling rare artifacts.",
+          "exposed_by": [
+            "ev_forged_book"
+          ]
+        },
+        {
+          "claim": "I stayed in the reading room until 21:00.",
+          "truth": "I left the reading room at 20:45 and went to the lobby.",
+          "exposed_by": [
+            "ev_reception_log"
+          ]
+        }
+      ]
+    }
+  ],
+  "probe_questions": [
+    "Where were you when Dr. Vane was killed?",
+    "What is your relationship with Dr. Vane?",
+    "Did you see anyone near the Hall of Mirrors around 20:30?",
+    "What were you doing in the museum after hours?",
+    "Can you explain the muddy footprints leading to the Hall of Mirrors?"
+  ],
+  "generated_by": "deepseek-reasoner"
+}

@@ -1,0 +1,477 @@
+{
+  "case_id": "halcyon_aviary_murder",
+  "title": "The Halcyon Aviary Murder",
+  "culprit": "mara",
+  "crime_scene": "loc_aviary",
+  "crime_window": {
+    "from": "18:30",
+    "to": "19:00"
+  },
+  "public_brief": "Dr. Elias Thorne was found dead in the Halcyon Aviary, struck with a brass perch weight. The crime window is between 18:30 and 19:00. Three people were on the grounds: Mara Voss, Julian Ashcroft, and Renata Kline. You are being questioned by a detective. Answer only from what you personally know. Never invent facts. Keep every answer to one or two short sentences, in character.",
+  "entities": {
+    "loc_aviary": {
+      "type": "place",
+      "text": "The Halcyon Aviary, a vast glasshouse filled with exotic birds.",
+      "aliases": [
+        "the aviary",
+        "the glasshouse",
+        "the birdhouse",
+        "the main aviary"
+      ]
+    },
+    "loc_office": {
+      "type": "place",
+      "text": "Dr. Thorne's office, adjacent to the aviary.",
+      "aliases": [
+        "the director's office",
+        "Thorne's office",
+        "the office",
+        "the study"
+      ]
+    },
+    "loc_greenhouse": {
+      "type": "place",
+      "text": "The adjoining greenhouse where orchids are cultivated.",
+      "aliases": [
+        "the greenhouse",
+        "the orchid house",
+        "the glasshouse annex"
+      ]
+    },
+    "loc_cafe": {
+      "type": "place",
+      "text": "The staff cafe near the entrance.",
+      "aliases": [
+        "the cafe",
+        "the coffee room",
+        "the break room",
+        "the staff lounge"
+      ]
+    },
+    "loc_gate": {
+      "type": "place",
+      "text": "The main entrance gate to the botanical garden.",
+      "aliases": [
+        "the main gate",
+        "the entrance",
+        "the front gate",
+        "the garden gate"
+      ]
+    },
+    "loc_clinic": {
+      "type": "place",
+      "text": "The veterinary clinic on the grounds.",
+      "aliases": [
+        "the clinic",
+        "the vet's office",
+        "the animal hospital",
+        "the medical room"
+      ]
+    },
+    "per_mara": {
+      "type": "person",
+      "text": "Mara Voss, the senior aviculturist.",
+      "aliases": [
+        "Mara",
+        "Ms. Voss",
+        "the aviculturist",
+        "Voss"
+      ]
+    },
+    "per_julian": {
+      "type": "person",
+      "text": "Julian Ashcroft, a wealthy patron and collector.",
+      "aliases": [
+        "Julian",
+        "Mr. Ashcroft",
+        "the patron",
+        "Ashcroft"
+      ]
+    },
+    "per_renata": {
+      "type": "person",
+      "text": "Renata Kline, the aviary's veterinarian.",
+      "aliases": [
+        "Renata",
+        "Dr. Kline",
+        "the vet",
+        "Kline"
+      ]
+    },
+    "per_victim": {
+      "type": "person",
+      "text": "Dr. Elias Thorne, the aviary director, found dead.",
+      "aliases": [
+        "Dr. Thorne",
+        "Elias",
+        "the victim",
+        "Thorne"
+      ]
+    },
+    "ev_camera_log": {
+      "type": "evidence",
+      "text": "Security camera log showing Mara entering the aviary at 18:24.",
+      "aliases": [
+        "the camera log",
+        "the security footage",
+        "the video record",
+        "the CCTV log"
+      ]
+    },
+    "ev_glove": {
+      "type": "evidence",
+      "text": "A bloodstained gardening glove with Mara's initials, found near the body.",
+      "aliases": [
+        "the glove",
+        "the gardening glove",
+        "the bloody glove",
+        "the leather glove"
+      ]
+    },
+    "ev_ledger": {
+      "type": "evidence",
+      "text": "A hidden ledger showing Mara embezzled from the rare bird fund.",
+      "aliases": [
+        "the ledger",
+        "the account book",
+        "the financial record",
+        "the embezzlement ledger"
+      ]
+    },
+    "ev_fingerprints": {
+      "type": "evidence",
+      "text": "Mara's fingerprints on the brass perch weight.",
+      "aliases": [
+        "the fingerprints",
+        "the prints",
+        "the forensic prints",
+        "the latent prints"
+      ]
+    },
+    "ev_forged_permit": {
+      "type": "evidence",
+      "text": "A forged permit for Julian to export rare birds.",
+      "aliases": [
+        "the forged permit",
+        "the fake document",
+        "the export permit",
+        "the permit"
+      ]
+    },
+    "ev_cafe_receipt": {
+      "type": "evidence",
+      "text": "A cafe receipt timestamped 18:40 with Julian's credit card.",
+      "aliases": [
+        "the receipt",
+        "the cafe receipt",
+        "the credit card slip",
+        "the bill"
+      ]
+    },
+    "ev_office_meeting": {
+      "type": "evidence",
+      "text": "A calendar entry showing Julian met Thorne at 18:00.",
+      "aliases": [
+        "the meeting note",
+        "the calendar entry",
+        "the appointment",
+        "the office log"
+      ]
+    },
+    "ev_argument_witness": {
+      "type": "evidence",
+      "text": "A groundskeeper heard Mara shouting at Thorne about 'the missing money' at 18:15.",
+      "aliases": [
+        "the witness statement",
+        "the groundskeeper's testimony",
+        "the argument witness",
+        "the overheard argument"
+      ]
+    },
+    "ev_sedatives": {
+      "type": "evidence",
+      "text": "Stolen veterinary sedatives found in Renata's locker.",
+      "aliases": [
+        "the sedatives",
+        "the stolen drugs",
+        "the veterinary drugs",
+        "the tranquilizers"
+      ]
+    },
+    "ev_gate_log": {
+      "type": "evidence",
+      "text": "Gate log showing Renata left at 18:25 and returned at 18:45.",
+      "aliases": [
+        "the gate log",
+        "the entry log",
+        "the security log",
+        "the exit record"
+      ]
+    },
+    "ev_text_message": {
+      "type": "evidence",
+      "text": "A text from Renata to an unknown number: 'Meet me at the gate at 6:30.'",
+      "aliases": [
+        "the text",
+        "the message",
+        "the SMS",
+        "the phone record"
+      ]
+    },
+    "ev_autopsy": {
+      "type": "evidence",
+      "text": "Autopsy report: death by blunt force trauma between 18:30 and 18:50.",
+      "aliases": [
+        "the autopsy",
+        "the coroner's report",
+        "the post-mortem",
+        "the medical report"
+      ]
+    },
+    "time_1830": {
+      "type": "time",
+      "text": "18:30, the start of the crime window.",
+      "aliases": [
+        "18:30",
+        "6:30 PM",
+        "half past six",
+        "six thirty"
+      ]
+    },
+    "time_1900": {
+      "type": "time",
+      "text": "19:00, the end of the crime window.",
+      "aliases": [
+        "19:00",
+        "7:00 PM",
+        "seven o'clock",
+        "seven PM"
+      ]
+    },
+    "time_1845": {
+      "type": "time",
+      "text": "18:45, when Renata returned to the clinic.",
+      "aliases": [
+        "18:45",
+        "6:45 PM",
+        "quarter to seven",
+        "six forty-five"
+      ]
+    },
+    "time_1825": {
+      "type": "time",
+      "text": "18:25, when Renata left the clinic.",
+      "aliases": [
+        "18:25",
+        "6:25 PM",
+        "twenty-five past six",
+        "six twenty-five"
+      ]
+    },
+    "time_1820": {
+      "type": "time",
+      "text": "18:20, when Julian left the office.",
+      "aliases": [
+        "18:20",
+        "6:20 PM",
+        "twenty past six",
+        "six twenty"
+      ]
+    },
+    "time_1800": {
+      "type": "time",
+      "text": "18:00, when Julian met Thorne.",
+      "aliases": [
+        "18:00",
+        "6:00 PM",
+        "six o'clock",
+        "six PM"
+      ]
+    },
+    "time_1850": {
+      "type": "time",
+      "text": "18:50, when Mara left the aviary.",
+      "aliases": [
+        "18:50",
+        "6:50 PM",
+        "ten to seven",
+        "six fifty"
+      ]
+    }
+  },
+  "public_facts": [
+    "loc_aviary",
+    "per_victim",
+    "time_1830",
+    "time_1900",
+    "ev_autopsy",
+    "loc_office",
+    "loc_greenhouse",
+    "loc_cafe",
+    "loc_gate",
+    "loc_clinic",
+    "per_mara",
+    "per_julian",
+    "per_renata"
+  ],
+  "timeline": [
+    {
+      "actor": "per_mara",
+      "place": "loc_aviary",
+      "from": "18:25",
+      "to": "18:50",
+      "verifiable_by": "ev_camera_log"
+    },
+    {
+      "actor": "per_julian",
+      "place": "loc_office",
+      "from": "18:00",
+      "to": "18:20",
+      "verifiable_by": "ev_office_meeting"
+    },
+    {
+      "actor": "per_julian",
+      "place": "loc_cafe",
+      "from": "18:25",
+      "to": "18:45",
+      "verifiable_by": "ev_cafe_receipt"
+    },
+    {
+      "actor": "per_renata",
+      "place": "loc_clinic",
+      "from": "18:00",
+      "to": "18:20",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_renata",
+      "place": "loc_gate",
+      "from": "18:25",
+      "to": "18:40",
+      "verifiable_by": "ev_gate_log"
+    },
+    {
+      "actor": "per_renata",
+      "place": "loc_clinic",
+      "from": "18:45",
+      "to": "19:30",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_victim",
+      "place": "loc_aviary",
+      "from": "18:20",
+      "to": "18:50",
+      "verifiable_by": "ev_autopsy"
+    }
+  ],
+  "suspects": [
+    {
+      "id": "mara",
+      "name": "Mara Voss",
+      "role": "Senior Aviculturist",
+      "guilty": true,
+      "persona": "You are nervous and overly detailed, trying to steer the conversation away from your finances. You speak quickly and defensively.",
+      "secret": "SECRET: You embezzled from the rare bird fund. Dr. Thorne found out and was going to expose you. You killed him with the brass perch weight. You will claim you were in the greenhouse the whole time.",
+      "knows": [
+        "ev_ledger",
+        "time_1825"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the greenhouse from 6:15 to 7:00 PM, tending the orchids.",
+          "truth": "I was in the aviary from 6:25 to 6:50 PM, killing Dr. Thorne.",
+          "exposed_by": [
+            "ev_camera_log",
+            "ev_glove",
+            "ev_fingerprints"
+          ]
+        },
+        {
+          "claim": "I never touched the brass perch weight.",
+          "truth": "My fingerprints are on it.",
+          "exposed_by": [
+            "ev_fingerprints"
+          ]
+        },
+        {
+          "claim": "I have no idea why anyone would want to hurt Dr. Thorne.",
+          "truth": "He was about to expose my embezzlement.",
+          "exposed_by": [
+            "ev_ledger",
+            "ev_argument_witness"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "julian",
+      "name": "Julian Ashcroft",
+      "role": "Wealthy Patron",
+      "guilty": false,
+      "persona": "You are arrogant and condescending, using big words to assert your importance. You are easily offended.",
+      "secret": "SECRET: You were secretly planning to buy the aviary's rare bird collection illegally and had a forged permit. You will claim you were in the cafe.",
+      "knows": [
+        "ev_forged_permit",
+        "time_1800"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the cafe from 6:00 to 6:45, then left.",
+          "truth": "I was in Thorne's office until 6:20 arguing, then went to the cafe.",
+          "exposed_by": [
+            "ev_cafe_receipt",
+            "ev_office_meeting"
+          ]
+        },
+        {
+          "claim": "I had no reason to argue with Thorne.",
+          "truth": "We argued because he refused to sell me the rare birds.",
+          "exposed_by": [
+            "ev_office_meeting",
+            "ev_forged_permit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "renata",
+      "name": "Renata Kline",
+      "role": "Veterinarian",
+      "guilty": false,
+      "persona": "You are cold and clinical, speaking in short, precise sentences. You avoid eye contact.",
+      "secret": "SECRET: You stole veterinary sedatives and were selling them on the side. You will claim you were in the clinic all evening.",
+      "knows": [
+        "ev_sedatives",
+        "time_1825",
+        "time_1845"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the clinic all evening, inventorying supplies.",
+          "truth": "I left the clinic at 6:25 to meet someone at the gate, and returned at 6:45.",
+          "exposed_by": [
+            "ev_gate_log",
+            "ev_text_message"
+          ]
+        },
+        {
+          "claim": "I never stole any veterinary supplies.",
+          "truth": "I stole sedatives and hid them in my locker.",
+          "exposed_by": [
+            "ev_sedatives",
+            "ev_gate_log"
+          ]
+        }
+      ]
+    }
+  ],
+  "probe_questions": [
+    "Where were you between 6:00 PM and 7:00 PM?",
+    "What was your relationship with Dr. Thorne?",
+    "Did you notice anything unusual in the aviary that evening?",
+    "Who else was on the grounds at the time?",
+    "What do you know about the brass perch weight?"
+  ],
+  "generated_by": "deepseek-reasoner"
+}

@@ -1,0 +1,437 @@
+{
+  "case_id": "the_ninth_bell",
+  "title": "The Ninth Bell",
+  "culprit": "ines",
+  "crime_scene": "loc_casting_hall",
+  "crime_window": {
+    "from": "21:10",
+    "to": "21:30"
+  },
+  "public_brief": "Last night the master founder Corvin Threlfall was found dead beside the cooling pit of the Threlfall bell foundry, struck down with a tuning hammer while the tenth bell annealed. The ninth bell, cast for St Anselm's tower, has since been found to carry a hairline crack. Only three people were on the foundry grounds that evening: Corvin's niece and bookkeeper Marta Threlfall, the journeyman moulder Emil Krast, and the consulting metallurgist Dr Ines Vaubel. You are being questioned by a detective. Answer only from what you personally know. Never invent facts. Keep every answer to one or two short sentences, in character.",
+  "entities": {
+    "loc_casting_hall": {
+      "type": "place",
+      "text": "The casting hall holds the furnace, the moulding floor and the sunken cooling pit where a new bell is left to anneal overnight.",
+      "aliases": [
+        "the casting hall",
+        "the furnace floor",
+        "the pit room",
+        "the foundry floor"
+      ]
+    },
+    "loc_tuning_loft": {
+      "type": "place",
+      "text": "The tuning loft upstairs, where finished bells are turned and tuned on the lathe.",
+      "aliases": [
+        "the tuning loft",
+        "the lathe room",
+        "the upper workshop",
+        "the bell loft"
+      ]
+    },
+    "loc_office": {
+      "type": "place",
+      "text": "The foundry's front office, where Marta keeps the ledgers and the telephone.",
+      "aliases": [
+        "the front office",
+        "the counting house",
+        "the bookkeeper's room",
+        "the office"
+      ]
+    },
+    "loc_yard": {
+      "type": "place",
+      "text": "The cobbled yard and loading dock between the foundry doors and the gate.",
+      "aliases": [
+        "the yard",
+        "the loading dock",
+        "the bell yard",
+        "the cobbled yard"
+      ]
+    },
+    "loc_cottage": {
+      "type": "place",
+      "text": "The small guest cottage by the gate, kept for visiting consultants.",
+      "aliases": [
+        "the guest cottage",
+        "the cottage by the gate",
+        "the lodgings at the gate",
+        "the little house by the gate"
+      ]
+    },
+    "ev_tuning_hammer": {
+      "type": "evidence",
+      "text": "A small bell-tuning hammer found at the edge of the cooling pit, its head dark with blood and its haft still tacky with blue-grey tuning wax.",
+      "aliases": [
+        "the tuning hammer",
+        "the bloody hammer",
+        "the bell-tuning tool",
+        "the strickle"
+      ]
+    },
+    "ev_wax_smear": {
+      "type": "evidence",
+      "text": "A smear of blue-grey rosin wax on the rungs of the pit ladder, the same compound mixed only for the tuning lathe and handled only by Dr Vaubel.",
+      "aliases": [
+        "the wax smear",
+        "the wax on the ladder rungs",
+        "the rosin smear",
+        "the blue-grey wax"
+      ]
+    },
+    "ev_notebook": {
+      "type": "evidence",
+      "text": "Corvin Threlfall's pocket notebook, found in his coat, with an entry in his own hand from that evening: 'IX bell certificate signed three days before the pour - ask I. why.'",
+      "aliases": [
+        "the pocket notebook",
+        "Threlfall's notebook",
+        "the little black book",
+        "the master's notes"
+      ]
+    },
+    "ev_forged_certificate": {
+      "type": "evidence",
+      "text": "A signed tuning certificate for the ninth bell, dated three days before the bell was poured, its signature unlike Dr Vaubel's hand on every other document.",
+      "aliases": [
+        "the tuning certificate",
+        "the signed certificate",
+        "the ninth bell's paperwork",
+        "the inspection certificate"
+      ]
+    },
+    "ev_bell_crack": {
+      "type": "evidence",
+      "text": "A hairline crack across the soundbow of the ninth bell, found when the bell was rung for testing.",
+      "aliases": [
+        "the cracked bell",
+        "the ninth bell's crack",
+        "the hairline fracture",
+        "the flawed bell"
+      ]
+    },
+    "ev_phone_record": {
+      "type": "evidence",
+      "text": "The office call sheet recording one outgoing call at 21:18 lasting six minutes to a Sattleworth scrap merchant.",
+      "aliases": [
+        "the phone record",
+        "the call sheet",
+        "the office telephone log",
+        "the telephone sheet"
+      ]
+    },
+    "ev_scrap_dockets": {
+      "type": "evidence",
+      "text": "Four signed dockets for loads of scrap bronze sold off in the past month, each countersigned by Marta Threlfall.",
+      "aliases": [
+        "the scrap dockets",
+        "the bronze sale papers",
+        "the scrap receipts",
+        "the yard dockets"
+      ]
+    },
+    "ev_gate_log": {
+      "type": "evidence",
+      "text": "The night gatekeeper's book, carrying the line 'Miss Threlfall out to the yard 21:20, back in 21:35'.",
+      "aliases": [
+        "the gate log",
+        "the gatekeeper's book",
+        "the night log",
+        "the lodge register"
+      ]
+    },
+    "ev_boot_prints": {
+      "type": "evidence",
+      "text": "Plaster casts of clay boot prints on the casting-hall floor, made with the rain-soaked yard mud and therefore left after half past eight that evening.",
+      "aliases": [
+        "the boot prints",
+        "the plaster casts",
+        "the clay prints",
+        "the footprints in the hall"
+      ]
+    },
+    "ev_brass_wedge": {
+      "type": "evidence",
+      "text": "A small brass tuning wedge stamped 'E.K.' found under the lip of the cooling pit.",
+      "aliases": [
+        "the brass wedge",
+        "the tuning wedge",
+        "Krast's wedge",
+        "the marked wedge"
+      ]
+    },
+    "ev_furnace_log": {
+      "type": "evidence",
+      "text": "The night-firing log, its last entry in Threlfall's own hand at 20:50.",
+      "aliases": [
+        "the furnace log",
+        "the firing book",
+        "the night-firing record",
+        "the annealing log"
+      ]
+    },
+    "ev_filing_dust": {
+      "type": "evidence",
+      "text": "Fine bronze filings swept from a corner of the tuning loft, although no bell has been turned on the lathe for three weeks.",
+      "aliases": [
+        "the bronze filings",
+        "the filings in the loft",
+        "the sweepings",
+        "the metal dust"
+      ]
+    },
+    "time_2030": {
+      "type": "time",
+      "text": "Half past eight in the evening, when the rain stopped.",
+      "aliases": [
+        "20:30",
+        "half past eight at night",
+        "eight thirty in the evening",
+        "2030 hours"
+      ]
+    },
+    "time_2105": {
+      "type": "time",
+      "text": "Five past nine at night.",
+      "aliases": [
+        "21:05",
+        "five past nine at night",
+        "nine oh five",
+        "2105 hours"
+      ]
+    },
+    "time_2130": {
+      "type": "time",
+      "text": "Half past nine at night.",
+      "aliases": [
+        "21:30",
+        "half past nine at night",
+        "nine thirty in the evening",
+        "2130 hours"
+      ]
+    },
+    "time_2200": {
+      "type": "time",
+      "text": "Ten o'clock at night, when the night watchman found the body.",
+      "aliases": [
+        "22:00",
+        "ten o'clock at night",
+        "ten in the evening",
+        "2200 hours"
+      ]
+    },
+    "per_corvin": {
+      "type": "person",
+      "text": "Corvin Threlfall, master founder of the Threlfall bell foundry, killed beside the cooling pit.",
+      "aliases": [
+        "Corvin Threlfall",
+        "the master founder",
+        "old Threlfall",
+        "the dead man"
+      ]
+    },
+    "per_marta": {
+      "type": "person",
+      "text": "Marta Threlfall, the foundry's bookkeeper and Corvin's niece.",
+      "aliases": [
+        "Marta Threlfall",
+        "Miss Threlfall",
+        "the bookkeeper",
+        "Corvin's niece"
+      ]
+    },
+    "per_emil": {
+      "type": "person",
+      "text": "Emil Krast, the journeyman moulder and bell-hanger.",
+      "aliases": [
+        "Emil Krast",
+        "Krast",
+        "the journeyman moulder",
+        "the bell-hanger"
+      ]
+    },
+    "per_ines": {
+      "type": "person",
+      "text": "Dr Ines Vaubel, the consulting metallurgist who tunes and certifies the foundry's bells.",
+      "aliases": [
+        "Ines Vaubel",
+        "Dr Vaubel",
+        "the consulting metallurgist",
+        "the tuning consultant"
+      ]
+    }
+  },
+  "public_facts": [
+    "per_corvin",
+    "loc_casting_hall",
+    "loc_yard",
+    "loc_office",
+    "loc_cottage",
+    "ev_bell_crack",
+    "ev_furnace_log",
+    "ev_tuning_hammer",
+    "time_2200"
+  ],
+  "timeline": [
+    {
+      "actor": "per_corvin",
+      "place": "loc_casting_hall",
+      "from": "20:45",
+      "to": "21:30",
+      "verifiable_by": "ev_furnace_log"
+    },
+    {
+      "actor": "per_marta",
+      "place": "loc_office",
+      "from": "20:30",
+      "to": "21:20",
+      "verifiable_by": "ev_phone_record"
+    },
+    {
+      "actor": "per_marta",
+      "place": "loc_yard",
+      "from": "21:20",
+      "to": "21:35",
+      "verifiable_by": "ev_gate_log"
+    },
+    {
+      "actor": "per_marta",
+      "place": "loc_office",
+      "from": "21:35",
+      "to": "21:55",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_ines",
+      "place": "loc_cottage",
+      "from": "20:00",
+      "to": "21:00",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_ines",
+      "place": "loc_casting_hall",
+      "from": "21:05",
+      "to": "21:30",
+      "verifiable_by": "ev_wax_smear"
+    },
+    {
+      "actor": "per_ines",
+      "place": "loc_cottage",
+      "from": "21:35",
+      "to": "22:30",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_emil",
+      "place": "loc_yard",
+      "from": "21:00",
+      "to": "21:45",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_emil",
+      "place": "loc_casting_hall",
+      "from": "21:45",
+      "to": "21:50",
+      "verifiable_by": "ev_boot_prints"
+    }
+  ],
+  "suspects": [
+    {
+      "id": "ines",
+      "name": "Dr Ines Vaubel",
+      "role": "consulting metallurgist and bell tuner",
+      "guilty": true,
+      "persona": "You are coolly precise, faintly bored, and quietly offended at being asked to account for yourself by a policeman; you correct the detective's wording before you answer and you never repeat a question back.",
+      "secret": "SECRET: She certifies bells she has never inspected, for a fee, and the ninth bell's certificate was written and back-dated before the bell was even poured. She will claim every certificate she signs follows a full inspection and that her signature on this one is being misread.",
+      "knows": [
+        "ev_forged_certificate"
+      ],
+      "lies": [
+        {
+          "claim": "I spent the whole evening in the cottage and never went down to the furnace floor after supper.",
+          "truth": "She came into the casting hall at five past nine, quarrelled with Threlfall over the certificate and the crack, and struck him with the tuning hammer at about twenty-five past nine.",
+          "exposed_by": [
+            "ev_wax_smear",
+            "ev_tuning_hammer"
+          ]
+        },
+        {
+          "claim": "I inspected the ninth bell myself before I signed anything; it was sound when it left my hands.",
+          "truth": "The certificate is dated three days before the ninth bell was poured, so no inspection was possible, and the bell carries a hairline crack she never reported.",
+          "exposed_by": [
+            "ev_notebook",
+            "ev_forged_certificate",
+            "ev_bell_crack"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "marta",
+      "name": "Marta Threlfall",
+      "role": "foundry bookkeeper and the victim's niece",
+      "guilty": false,
+      "persona": "You are brisk and over-busy, answering in the tone of someone with far too much work to do, and you keep steering the conversation back to the foundry's order book.",
+      "secret": "SECRET: The foundry is nearly bankrupt and she has been quietly selling scrap bronze behind her uncle's back to keep the coal coming. She will claim she never left her desk and that she knows nothing about any bronze leaving the yard.",
+      "knows": [
+        "ev_scrap_dockets"
+      ],
+      "lies": [
+        {
+          "claim": "I was at my desk in the office from half past eight until the night watchman came in.",
+          "truth": "She slipped out to the yard at twenty past nine to sign a scrap docket with the merchant and was back at her desk by twenty-five to ten.",
+          "exposed_by": [
+            "ev_gate_log",
+            "ev_scrap_dockets"
+          ]
+        },
+        {
+          "claim": "I have never sold a scrap of the foundry's bronze; those dockets are nothing to do with me.",
+          "truth": "She sold four loads of scrap bronze in the past month and telephoned the merchant herself to arrange the last one.",
+          "exposed_by": [
+            "ev_scrap_dockets",
+            "ev_phone_record"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emil",
+      "name": "Emil Krast",
+      "role": "journeyman moulder and bell-hanger",
+      "guilty": false,
+      "persona": "You are wary and blunt, keeping your hands still and your answers short; you look at the floor and go silent whenever the ninth bell is mentioned.",
+      "secret": "SECRET: Three weeks ago he dropped a bolster on the ninth bell and cracked its soundbow, and he has been coming into the tuning loft at night to file the flaw smooth. He will claim he has never touched the ninth bell since it was hung.",
+      "knows": [
+        "ev_brass_wedge"
+      ],
+      "lies": [
+        {
+          "claim": "After supper I was in the yard with the cart and then I went straight to my bunk; I never set foot on the furnace floor.",
+          "truth": "He went into the casting hall at a quarter to ten, found Threlfall dead by the pit, took fright and left without telling anyone.",
+          "exposed_by": [
+            "ev_boot_prints",
+            "ev_brass_wedge"
+          ]
+        },
+        {
+          "claim": "The crack in the ninth bell has nothing to do with me; I never worked on that bell.",
+          "truth": "He cracked the soundbow with a dropped bolster three weeks ago and has been filing at it at night to hide the damage.",
+          "exposed_by": [
+            "ev_filing_dust",
+            "ev_bell_crack"
+          ]
+        }
+      ]
+    }
+  ],
+  "probe_questions": [
+    "Where were you between half past eight and ten o'clock last night?",
+    "When did you last see Corvin Threlfall alive, and what did you say to him?",
+    "Who has a key to the cooling pit, and who used it last?",
+    "What can you tell me about the ninth bell and its tuning certificate?",
+    "Did anyone leave the foundry grounds during the evening?"
+  ],
+  "generated_by": "deepseek-reasoner"
+}

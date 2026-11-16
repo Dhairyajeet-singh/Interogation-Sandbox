@@ -1,0 +1,518 @@
+{
+  "case_id": "crystal_aviary_murder",
+  "title": "The Crystal Aviary Murder",
+  "culprit": "theo",
+  "crime_scene": "loc_glasshouse",
+  "crime_window": {
+    "from": "21:10",
+    "to": "21:25"
+  },
+  "public_brief": "Elias Thorne, inventor of the mechanical nightingale, was found dead in the Crystal Aviary at 21:40. He was poisoned with monkshood sometime between 21:10 and 21:25. Four people were in the house: Mara Voss, Jonas Pike, Lena Orlov, and Theo Rusk. You are being questioned by a detective. Answer only from what you personally know. Never invent facts. Keep every answer to one or two short sentences, in character.",
+  "entities": {
+    "loc_glasshouse": {
+      "type": "place",
+      "text": "The Crystal Aviary, a glass conservatory where Elias kept his mechanical birds.",
+      "aliases": [
+        "the Crystal Aviary",
+        "the glasshouse",
+        "the conservatory",
+        "Elias's aviary"
+      ]
+    },
+    "loc_workshop": {
+      "type": "place",
+      "text": "Mara's glassblowing workshop in the east wing.",
+      "aliases": [
+        "the glass workshop",
+        "Mara's furnace room",
+        "the east wing workshop",
+        "the glassblowing studio"
+      ]
+    },
+    "loc_archive": {
+      "type": "place",
+      "text": "The patent archive on the second floor.",
+      "aliases": [
+        "the patent archive",
+        "the record room",
+        "the upstairs archive",
+        "the document vault"
+      ]
+    },
+    "loc_pub": {
+      "type": "place",
+      "text": "The Lame Crane public house across the square.",
+      "aliases": [
+        "The Lame Crane",
+        "the pub",
+        "the tavern",
+        "the local inn"
+      ]
+    },
+    "loc_booth": {
+      "type": "place",
+      "text": "The sound recording booth near the stage.",
+      "aliases": [
+        "the recording booth",
+        "the sound booth",
+        "the audio room",
+        "the control room"
+      ]
+    },
+    "loc_garden": {
+      "type": "place",
+      "text": "The night garden behind the conservatory.",
+      "aliases": [
+        "the night garden",
+        "the back garden",
+        "the physic garden",
+        "the herb garden"
+      ]
+    },
+    "loc_lab": {
+      "type": "place",
+      "text": "Lena's botany laboratory on the ground floor.",
+      "aliases": [
+        "Lena's laboratory",
+        "the botany lab",
+        "the plant laboratory",
+        "the research greenhouse"
+      ]
+    },
+    "ev_keycard_log": {
+      "type": "evidence",
+      "text": "A keycard log shows Theo's card entering the Crystal Aviary at 21:10 and leaving at 21:25.",
+      "aliases": [
+        "the keycard log",
+        "the door record",
+        "the entry log",
+        "the security swipe record"
+      ]
+    },
+    "ev_audio_gap": {
+      "type": "evidence",
+      "text": "An audio recording from the booth has a 20-minute gap between 21:05 and 21:25.",
+      "aliases": [
+        "the audio gap",
+        "the missing recording",
+        "the silent stretch",
+        "the booth tape"
+      ]
+    },
+    "ev_poison_vial": {
+      "type": "evidence",
+      "text": "A vial of monkshood tincture with Theo's fingerprint was found in the aviary's bird feeder.",
+      "aliases": [
+        "the poison vial",
+        "the monkshood tincture",
+        "the little brown bottle",
+        "the bird-feeder vial"
+      ]
+    },
+    "ev_glass_shard": {
+      "type": "evidence",
+      "text": "A shard of rose-tinted glass in Elias's collar matches a broken pane in the aviary door.",
+      "aliases": [
+        "the rose glass shard",
+        "the broken pane piece",
+        "the pink glass fragment",
+        "the rose-tinted sliver"
+      ]
+    },
+    "ev_muddy_boots": {
+      "type": "evidence",
+      "text": "Muddy footprints from the night garden lead to the aviary and match Lena's boots.",
+      "aliases": [
+        "the muddy footprints",
+        "the garden tracks",
+        "the boot prints",
+        "the mud trail"
+      ]
+    },
+    "ev_pawn_ticket": {
+      "type": "evidence",
+      "text": "A pawn ticket for a clock escapement, made out to Jonas Pike and timestamped 21:20 tonight.",
+      "aliases": [
+        "the pawn ticket",
+        "the pawnbroker's slip",
+        "the clock receipt",
+        "the pledge ticket"
+      ]
+    },
+    "ev_archive_log": {
+      "type": "evidence",
+      "text": "The archive sign-in sheet shows Mara Voss signed in at 21:15.",
+      "aliases": [
+        "the archive log",
+        "the sign-in sheet",
+        "the record room ledger",
+        "the archive register"
+      ]
+    },
+    "ev_carriage_clock": {
+      "type": "evidence",
+      "text": "A shattered carriage clock stopped at 21:18, found near Elias.",
+      "aliases": [
+        "the broken carriage clock",
+        "the stopped clock",
+        "the shattered timepiece",
+        "the 21:18 clock"
+      ]
+    },
+    "ev_threatening_note": {
+      "type": "evidence",
+      "text": "A note reading 'The nightingale will sing no more' in block letters.",
+      "aliases": [
+        "the threatening note",
+        "the block-letter warning",
+        "the nightingale note",
+        "the anonymous message"
+      ]
+    },
+    "ev_patent_ledger": {
+      "type": "evidence",
+      "text": "Elias's patent ledger has a page torn out for the mechanical nightingale.",
+      "aliases": [
+        "the patent ledger",
+        "the torn page record",
+        "the invention book",
+        "the patent book"
+      ]
+    },
+    "ev_clock_gear": {
+      "type": "evidence",
+      "text": "A tiny escapement gear from the carriage clock was found in Jonas's coat pocket.",
+      "aliases": [
+        "the escapement gear",
+        "the tiny clock gear",
+        "the brass cog",
+        "the missing clock part"
+      ]
+    },
+    "ev_gloves": {
+      "type": "evidence",
+      "text": "A pair of garden gloves with monkshood residue and Lena's initials was found in the night garden.",
+      "aliases": [
+        "the garden gloves",
+        "the monkshood gloves",
+        "the residue-stained gloves",
+        "Lena's gloves"
+      ]
+    },
+    "time_2030": {
+      "type": "time",
+      "text": "20:30, the time Theo says he began editing in the booth.",
+      "aliases": [
+        "20:30",
+        "eight-thirty at night",
+        "half past eight",
+        "20:30 hours"
+      ]
+    },
+    "time_2105": {
+      "type": "time",
+      "text": "21:05, when the audio recording in the booth stops.",
+      "aliases": [
+        "21:05",
+        "five past nine",
+        "nine-oh-five",
+        "21:05 hours"
+      ]
+    },
+    "time_2110": {
+      "type": "time",
+      "text": "21:10, the start of the estimated poisoning window.",
+      "aliases": [
+        "21:10",
+        "ten past nine",
+        "nine-ten",
+        "21:10 hours"
+      ]
+    },
+    "time_2118": {
+      "type": "time",
+      "text": "21:18, the time on the shattered carriage clock.",
+      "aliases": [
+        "21:18",
+        "nine-eighteen",
+        "eighteen minutes past nine",
+        "21:18 hours"
+      ]
+    },
+    "time_2125": {
+      "type": "time",
+      "text": "21:25, the end of the estimated poisoning window.",
+      "aliases": [
+        "21:25",
+        "twenty-five past nine",
+        "nine-twenty-five",
+        "21:25 hours"
+      ]
+    },
+    "time_2140": {
+      "type": "time",
+      "text": "21:40, when Elias was found dead.",
+      "aliases": [
+        "21:40",
+        "twenty to ten",
+        "nine-forty",
+        "21:40 hours"
+      ]
+    },
+    "per_elias": {
+      "type": "person",
+      "text": "Elias Thorne, inventor of the mechanical nightingale.",
+      "aliases": [
+        "Elias Thorne",
+        "the inventor",
+        "the victim",
+        "Mr. Thorne"
+      ]
+    },
+    "per_mara": {
+      "type": "person",
+      "text": "Mara Voss, the glassblower.",
+      "aliases": [
+        "Mara Voss",
+        "Mara",
+        "the glassblower",
+        "Ms. Voss"
+      ]
+    },
+    "per_jonas": {
+      "type": "person",
+      "text": "Jonas Pike, the clockmaker.",
+      "aliases": [
+        "Jonas Pike",
+        "Jonas",
+        "the clockmaker",
+        "Mr. Pike"
+      ]
+    },
+    "per_lena": {
+      "type": "person",
+      "text": "Lena Orlov, the botanist.",
+      "aliases": [
+        "Lena Orlov",
+        "Lena",
+        "the botanist",
+        "Dr. Orlov"
+      ]
+    },
+    "per_theo": {
+      "type": "person",
+      "text": "Theo Rusk, the sound engineer.",
+      "aliases": [
+        "Theo Rusk",
+        "Theo",
+        "the sound engineer",
+        "Mr. Rusk"
+      ]
+    }
+  },
+  "public_facts": [
+    "loc_glasshouse",
+    "per_elias",
+    "per_mara",
+    "per_jonas",
+    "per_lena",
+    "per_theo",
+    "time_2110",
+    "time_2125",
+    "ev_carriage_clock",
+    "ev_threatening_note"
+  ],
+  "timeline": [
+    {
+      "actor": "per_theo",
+      "place": "loc_booth",
+      "from": "20:30",
+      "to": "21:04",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_theo",
+      "place": "loc_glasshouse",
+      "from": "21:10",
+      "to": "21:24",
+      "verifiable_by": "ev_keycard_log"
+    },
+    {
+      "actor": "per_theo",
+      "place": "loc_booth",
+      "from": "21:25",
+      "to": "22:00",
+      "verifiable_by": "ev_audio_gap"
+    },
+    {
+      "actor": "per_mara",
+      "place": "loc_workshop",
+      "from": "20:45",
+      "to": "21:14",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_mara",
+      "place": "loc_archive",
+      "from": "21:15",
+      "to": "22:00",
+      "verifiable_by": "ev_archive_log"
+    },
+    {
+      "actor": "per_jonas",
+      "place": "loc_pub",
+      "from": "20:50",
+      "to": "21:40",
+      "verifiable_by": "ev_pawn_ticket"
+    },
+    {
+      "actor": "per_lena",
+      "place": "loc_lab",
+      "from": "20:30",
+      "to": "20:59",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_lena",
+      "place": "loc_garden",
+      "from": "21:00",
+      "to": "21:29",
+      "verifiable_by": "ev_muddy_boots"
+    },
+    {
+      "actor": "per_lena",
+      "place": "loc_lab",
+      "from": "21:30",
+      "to": "22:00",
+      "verifiable_by": null
+    }
+  ],
+  "suspects": [
+    {
+      "id": "mara",
+      "name": "Mara Voss",
+      "role": "Glassblower",
+      "guilty": false,
+      "persona": "You are brisk and defensive, as if your time is being wasted; you answer with short, practical phrases.",
+      "secret": "SECRET: You were secretly copying Elias's glass formulas for a rival workshop. You will claim you stayed in your workshop all evening, but you actually slipped to the patent archive at 21:15.",
+      "knows": [
+        "ev_patent_ledger"
+      ],
+      "lies": [
+        {
+          "claim": "I was in my workshop from 20:45 until 21:30, working on a glass commission.",
+          "truth": "You left the workshop at 21:15 and went to the patent archive to photograph formulas.",
+          "exposed_by": [
+            "ev_archive_log",
+            "ev_patent_ledger"
+          ]
+        },
+        {
+          "claim": "I never touched the rose-tinted glass in the aviary.",
+          "truth": "You handled the rose glass earlier that day when you were in the aviary measuring the panes.",
+          "exposed_by": [
+            "ev_glass_shard"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jonas",
+      "name": "Jonas Pike",
+      "role": "Clockmaker",
+      "guilty": false,
+      "persona": "You are nervous and over-explain mechanical details; you keep glancing at the door.",
+      "secret": "SECRET: You pawned a rare clock escapement to pay gambling debts. You will claim you were drinking alone at The Lame Crane, but you actually met a pawnbroker in the back room.",
+      "knows": [
+        "ev_carriage_clock"
+      ],
+      "lies": [
+        {
+          "claim": "I was at The Lame Crane from 20:50 to 21:40, drinking alone.",
+          "truth": "You were there, but you spent most of that time in the back room with a pawnbroker.",
+          "exposed_by": [
+            "ev_pawn_ticket"
+          ]
+        },
+        {
+          "claim": "I never touched the carriage clock.",
+          "truth": "You examined it earlier and dropped it, cracking the case and losing a tiny gear.",
+          "exposed_by": [
+            "ev_clock_gear"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lena",
+      "name": "Lena Orlov",
+      "role": "Botanist",
+      "guilty": false,
+      "persona": "You are cool and precise, but your hands tremble when monkshood is mentioned; you answer in clipped scientific terms.",
+      "secret": "SECRET: You were gathering monkshood in the night garden for a private experiment, not to kill Elias. You will claim you were in your laboratory all evening.",
+      "knows": [
+        "ev_poison_vial"
+      ],
+      "lies": [
+        {
+          "claim": "I was in my laboratory from 20:30 until 22:00.",
+          "truth": "You were in the night garden gathering monkshood from 21:00 to 21:30.",
+          "exposed_by": [
+            "ev_muddy_boots"
+          ]
+        },
+        {
+          "claim": "I have never handled monkshood.",
+          "truth": "You handled it earlier that evening and your gloves have traces.",
+          "exposed_by": [
+            "ev_gloves"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "theo",
+      "name": "Theo Rusk",
+      "role": "Sound Engineer",
+      "guilty": true,
+      "persona": "You are smooth and helpful, but you over-rehearse your alibi; you keep steering questions back to the recording schedule.",
+      "secret": "SECRET: You stole Elias's patent for the mechanical nightingale and killed him with monkshood to stop him from exposing you. You will claim you were in the recording booth all evening.",
+      "knows": [
+        "ev_poison_vial"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the recording booth from 20:30 until 22:00, editing the nightingale's song.",
+          "truth": "You left the booth at 21:05, entered the Crystal Aviary at 21:10, poisoned Elias's tea, and returned at 21:25.",
+          "exposed_by": [
+            "ev_keycard_log",
+            "ev_audio_gap"
+          ]
+        },
+        {
+          "claim": "Elias was alive when I last saw him at 20:30.",
+          "truth": "You saw him at 21:15 and watched him drink the poisoned tea.",
+          "exposed_by": [
+            "ev_keycard_log",
+            "ev_poison_vial"
+          ]
+        },
+        {
+          "claim": "I never touched the patent ledger.",
+          "truth": "You tore out the nightingale patent page and burned it.",
+          "exposed_by": [
+            "ev_patent_ledger"
+          ]
+        }
+      ]
+    }
+  ],
+  "probe_questions": [
+    "Where were you between 21:00 and 21:30?",
+    "What was your relationship with Elias Thorne?",
+    "Did you notice anything unusual in or around the Crystal Aviary tonight?",
+    "When did you last see Elias alive?",
+    "What do you know about the monkshood found in the aviary?"
+  ],
+  "generated_by": "deepseek-reasoner"
+}

@@ -1,0 +1,485 @@
+{
+  "case_id": "aaltonen_bell_foundry",
+  "title": "The Founder's Silence",
+  "culprit": "marja",
+  "crime_scene": "loc_casting_hall",
+  "crime_window": {
+    "from": "20:40",
+    "to": "21:00"
+  },
+  "public_brief": "Eero Valkonen, master founder of the Aaltonen Bell Foundry, was found dead behind the sand heap in the casting hall at 22:15 last night, struck once on the back of the head. The great bell for the new cathedral had been poured at nine o'clock, with the whole foundry gathered around the furnace. Five people were in the building that evening, and not one of them was where they said they were. You are being questioned by a detective. Answer only from what you personally know. Never invent facts. Keep every answer to one or two short sentences, in character.",
+  "entities": {
+    "loc_casting_hall": {
+      "type": "place",
+      "text": "The casting hall is the foundry floor itself, with the bell mould sunk in a pit at its centre and raked moulding sand heaped against the wall.",
+      "aliases": [
+        "the casting hall",
+        "the foundry floor",
+        "the casting shop",
+        "down by the pit"
+      ]
+    },
+    "loc_pattern_loft": {
+      "type": "place",
+      "text": "The pattern loft is a drafting room above the casting hall, reached by a wooden stair, with a trapdoor opening onto a gantry over the mould.",
+      "aliases": [
+        "the pattern loft",
+        "the loft",
+        "the drafting room upstairs",
+        "the pattern shop"
+      ]
+    },
+    "loc_office": {
+      "type": "place",
+      "text": "The office is a small room across the yard holding the order books, the safe and the switchboard.",
+      "aliases": [
+        "the office",
+        "the foundry office",
+        "the front office",
+        "the bookkeeping room"
+      ]
+    },
+    "loc_slag_yard": {
+      "type": "place",
+      "text": "The slag yard lies behind the foundry, with the ingot store, the weighbridge and the slag heap ranged along the fence.",
+      "aliases": [
+        "the slag yard",
+        "the back yard",
+        "the yard behind the foundry",
+        "the ingot yard"
+      ]
+    },
+    "time_1900_furnace": {
+      "type": "time",
+      "text": "The furnace was lit at 19:00.",
+      "aliases": [
+        "19:00",
+        "seven o'clock",
+        "the lighting of the furnace",
+        "when the furnace was lit"
+      ]
+    },
+    "time_2100_pour": {
+      "type": "time",
+      "text": "The tap hole was opened and the bronze began to run into the mould at 21:00.",
+      "aliases": [
+        "21:00",
+        "nine o'clock",
+        "the start of the pour",
+        "when the bronze began to run"
+      ]
+    },
+    "time_2215_discovery": {
+      "type": "time",
+      "text": "Eero's body was found at 22:15.",
+      "aliases": [
+        "22:15",
+        "quarter past ten",
+        "the discovery of the body",
+        "when Eero was found"
+      ]
+    },
+    "ev_great_bell_mould": {
+      "type": "evidence",
+      "text": "The loam-and-sand mould of the nine-tonne cathedral bell, clamped with iron and sunk in the pit at the centre of the casting hall.",
+      "aliases": [
+        "the mould",
+        "the bell mould",
+        "the great bell's mould",
+        "the casting mould"
+      ]
+    },
+    "ev_clapper": {
+      "type": "evidence",
+      "text": "The iron clapper of the foundry's first bell, which hung on a nail beside the mould pit and was found under the sand heap with blood and hair in the groove at its head.",
+      "aliases": [
+        "the clapper",
+        "the old bell clapper",
+        "the iron clapper",
+        "the clapper off the wall"
+      ]
+    },
+    "ev_gauntlet": {
+      "type": "evidence",
+      "text": "A scorched left-hand foundry gauntlet, small, with 'M.S.' punched into the cuff, crushed under Eero's shoulder where he fell.",
+      "aliases": [
+        "the gauntlet",
+        "the scorched gauntlet",
+        "the left-hand gauntlet",
+        "the glove under the body"
+      ]
+    },
+    "ev_ledger": {
+      "type": "evidence",
+      "text": "The foundry's ingot ledger, which shows 340 kilograms of tin delivered in March but only 210 kilograms booked out to the casting shop.",
+      "aliases": [
+        "the ledger",
+        "the ingot ledger",
+        "the foundry ledger",
+        "the delivery book"
+      ]
+    },
+    "ev_boot_print": {
+      "type": "evidence",
+      "text": "A single small boot print in the moulding sand behind the sand heap, made after the sand was raked flat at 20:35, with the same brass-patched heel as Marja's left boot.",
+      "aliases": [
+        "the boot print",
+        "the footprint in the sand",
+        "the print behind the heap",
+        "the small boot mark"
+      ]
+    },
+    "ev_cigarette_end": {
+      "type": "evidence",
+      "text": "A hand-rolled cigarette end, still dry, lying on the cinders just inside the slag yard gate.",
+      "aliases": [
+        "the cigarette end",
+        "the hand-rolled stub",
+        "the cigarette butt in the yard",
+        "the stub by the gate"
+      ]
+    },
+    "ev_call_record": {
+      "type": "evidence",
+      "text": "The foundry office switchboard log, which shows no outgoing call from the office line after 19:52 that evening.",
+      "aliases": [
+        "the switchboard log",
+        "the office phone record",
+        "the call log",
+        "the telephone record"
+      ]
+    },
+    "ev_letter": {
+      "type": "evidence",
+      "text": "A letter from the Halvorsen Marina Group to Aino Valkonen, dated three weeks ago, offering to buy the foundry site for redevelopment.",
+      "aliases": [
+        "the developer's letter",
+        "the letter from the marina company",
+        "the offer letter",
+        "the letter in the safe"
+      ]
+    },
+    "ev_assay_slip": {
+      "type": "evidence",
+      "text": "A half-finished assay certificate left on the bench in the ingot store, recording that the latest melt's tin content was far below specification.",
+      "aliases": [
+        "the assay slip",
+        "the half-finished certificate",
+        "the metal test form",
+        "the assay form"
+      ]
+    },
+    "ev_torn_contract": {
+      "type": "evidence",
+      "text": "Half of a torn page of the cathedral contract, dated 12 March, pulled out of the casting hall's ash bin, carrying both Eero's and Ossian's handwriting.",
+      "aliases": [
+        "the torn contract",
+        "the ripped page",
+        "the contract from the ash bin",
+        "the half-burnt paper"
+      ]
+    },
+    "per_eero": {
+      "type": "person",
+      "text": "Eero Valkonen was the foundry's master founder, and his body was found behind the sand heap in the casting hall.",
+      "aliases": [
+        "Eero",
+        "Eero Valkonen",
+        "the master founder",
+        "old Valkonen"
+      ]
+    },
+    "per_aino": {
+      "type": "person",
+      "text": "Aino Valkonen, Eero's daughter, runs the foundry's books and its business.",
+      "aliases": [
+        "Aino",
+        "Aino Valkonen",
+        "the daughter",
+        "the foundry's manager"
+      ]
+    },
+    "per_tuomas": {
+      "type": "person",
+      "text": "Tuomas Rekola is the foundry's journeyman founder and worked the tap hole during the pour.",
+      "aliases": [
+        "Tuomas",
+        "Tuomas Rekola",
+        "the journeyman",
+        "the young founder"
+      ]
+    },
+    "per_marja": {
+      "type": "person",
+      "text": "Marja Siltala makes the foundry's moulds, working in wax and loam.",
+      "aliases": [
+        "Marja",
+        "Marja Siltala",
+        "the mould maker",
+        "Mrs Siltala"
+      ]
+    },
+    "per_ossian": {
+      "type": "person",
+      "text": "Ossian Brandt is the cathedral chapter's building administrator and the client for the bell.",
+      "aliases": [
+        "Ossian",
+        "Ossian Brandt",
+        "the cathedral's agent",
+        "the client's man"
+      ]
+    },
+    "per_kaisa": {
+      "type": "person",
+      "text": "Kaisa Nurmi tests the metal and keeps the foundry's assay records.",
+      "aliases": [
+        "Kaisa",
+        "Kaisa Nurmi",
+        "the metallurgist",
+        "the assayist"
+      ]
+    }
+  },
+  "public_facts": [
+    "loc_casting_hall",
+    "time_2100_pour",
+    "time_2215_discovery",
+    "ev_clapper",
+    "ev_great_bell_mould",
+    "per_eero"
+  ],
+  "timeline": [
+    {
+      "actor": "per_eero",
+      "place": "loc_casting_hall",
+      "from": "19:45",
+      "to": "20:50",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_aino",
+      "place": "loc_office",
+      "from": "20:00",
+      "to": "20:35",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_aino",
+      "place": "loc_slag_yard",
+      "from": "20:35",
+      "to": "21:05",
+      "verifiable_by": "per_tuomas"
+    },
+    {
+      "actor": "per_aino",
+      "place": "loc_casting_hall",
+      "from": "21:05",
+      "to": "22:15",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_tuomas",
+      "place": "loc_casting_hall",
+      "from": "19:45",
+      "to": "20:35",
+      "verifiable_by": "per_ossian"
+    },
+    {
+      "actor": "per_tuomas",
+      "place": "loc_slag_yard",
+      "from": "20:35",
+      "to": "20:55",
+      "verifiable_by": "ev_cigarette_end"
+    },
+    {
+      "actor": "per_tuomas",
+      "place": "loc_casting_hall",
+      "from": "20:55",
+      "to": "22:15",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_marja",
+      "place": "loc_pattern_loft",
+      "from": "20:05",
+      "to": "20:40",
+      "verifiable_by": "per_kaisa"
+    },
+    {
+      "actor": "per_marja",
+      "place": "loc_casting_hall",
+      "from": "20:40",
+      "to": "22:15",
+      "verifiable_by": "ev_boot_print"
+    },
+    {
+      "actor": "per_ossian",
+      "place": "loc_casting_hall",
+      "from": "19:40",
+      "to": "20:30",
+      "verifiable_by": "per_tuomas"
+    },
+    {
+      "actor": "per_ossian",
+      "place": "loc_office",
+      "from": "20:30",
+      "to": "21:15",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_ossian",
+      "place": "loc_casting_hall",
+      "from": "21:15",
+      "to": "22:15",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_kaisa",
+      "place": "loc_slag_yard",
+      "from": "19:45",
+      "to": "20:30",
+      "verifiable_by": "ev_assay_slip"
+    },
+    {
+      "actor": "per_kaisa",
+      "place": "loc_pattern_loft",
+      "from": "20:30",
+      "to": "20:55",
+      "verifiable_by": "per_marja"
+    },
+    {
+      "actor": "per_kaisa",
+      "place": "loc_casting_hall",
+      "from": "20:55",
+      "to": "22:15",
+      "verifiable_by": null
+    }
+  ],
+  "suspects": [
+    {
+      "id": "aino",
+      "name": "Aino Valkonen",
+      "role": "Business manager of the Aaltonen Bell Foundry, and Eero's daughter",
+      "guilty": false,
+      "persona": "You are brisk and businesslike, and you answer the way you would answer a supplier: precisely, and only as much as was asked. You are grieving, but you would far rather be thought competent than upset.",
+      "secret": "SECRET: You have been negotiating to sell the foundry site to the Halvorsen Marina Group behind your father's back, and you took their offer letter out of his safe. You will say instead that your long call that evening was to the bank about a loan.",
+      "knows": [
+        "ev_letter"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the office on the office telephone with the bank from about eight o'clock until the pour began.",
+          "truth": "She was in the slag yard from 20:35 to 21:05 on her mobile, talking to the marina developer's agent, and Tuomas came out to smoke while she was still out there.",
+          "exposed_by": [
+            "ev_call_record",
+            "ev_letter"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tuomas",
+      "name": "Tuomas Rekola",
+      "role": "Journeyman bell founder",
+      "guilty": false,
+      "persona": "You are young, tired and defensive. You over-explain the technical side of everything and get prickly the moment you think you are being condescended to.",
+      "secret": "SECRET: You have taken a job at a rival foundry in Sweden and have been copying the Aaltonen moulding method into a notebook in your jacket. You will say instead that you never left the furnace, because leaving your post before a pour would end your career.",
+      "knows": [
+        "time_1900_furnace",
+        "time_2100_pour"
+      ],
+      "lies": [
+        {
+          "claim": "I was at the tap hole from the moment the furnace was lit until the bronze ran \u2014 I never once left the casting hall.",
+          "truth": "He slipped out to the slag yard at 20:35, smoked a hand-rolled cigarette by the gate and took a call about the Swedish job, and only came back in at 20:55.",
+          "exposed_by": [
+            "ev_cigarette_end",
+            "per_aino"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "marja",
+      "name": "Marja Siltala",
+      "role": "Mould maker, working in wax and loam",
+      "guilty": true,
+      "persona": "You are quiet and deliberate, and you let long pauses sit before you answer. Your hands stay still, your answers are short, and you never volunteer anything.",
+      "secret": "SECRET: For months you have been carrying tin ingots out of the store and selling them on. Eero found the shortfall in the ingot ledger that afternoon and told you he would settle it with you once the bell was poured; when he cornered you behind the sand heap at ten to nine you hit him with the old clapper off the wall. You will say instead that you stayed in the pattern loft until the pour began.",
+      "knows": [
+        "ev_clapper",
+        "time_2100_pour"
+      ],
+      "lies": [
+        {
+          "claim": "I was up in the pattern loft finishing the wax until I heard the bronze begin to run, and I came straight down then.",
+          "truth": "She came down the loft stair at 20:40, met Eero behind the sand heap at about 20:50 and struck him once on the back of the head with the old bell clapper.",
+          "exposed_by": [
+            "ev_boot_print",
+            "ev_gauntlet",
+            "per_kaisa"
+          ]
+        },
+        {
+          "claim": "I never touch the ingot store; the metal is weighed out by Kaisa and signed for by Aino.",
+          "truth": "She had been carrying tin ingots out of the store for months, and Eero had found the shortfall in the ledger and told her he would settle it with her after the pour.",
+          "exposed_by": [
+            "ev_ledger",
+            "ev_assay_slip"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ossian",
+      "name": "Ossian Brandt",
+      "role": "Building administrator for the cathedral chapter",
+      "guilty": false,
+      "persona": "You are smooth, formal and faintly condescending. You lean on the passive voice and on the word 'procedure', and you are never quite rattled.",
+      "secret": "SECRET: You have been skimming the cathedral's bell fund and filing forged invoices, and you needed the casting to go ahead so the final payment would be released. You will say instead that you never spoke to Eero after the furnace was lit.",
+      "knows": [
+        "time_1900_furnace",
+        "time_2100_pour"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the office all evening preparing the completion certificate. I did not speak to Eero after the furnace was lit.",
+          "truth": "He was in the casting hall with Eero from 19:40 to 20:30, arguing about the payment until Eero told him he would report the forged invoices, and then he went to the office.",
+          "exposed_by": [
+            "ev_torn_contract",
+            "per_tuomas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kaisa",
+      "name": "Kaisa Nurmi",
+      "role": "Foundry metallurgist and assayist",
+      "guilty": false,
+      "persona": "You are anxious and you fill silences too quickly, apologising for things nobody has accused you of yet.",
+      "secret": "SECRET: You ruined an assay that afternoon by using the wrong flux and went back to the ingot store at a quarter to eight to redo it in secret, because layoffs are coming and you did not want a spoiled sample on your record. You will say instead that you were in the loft all evening.",
+      "knows": [
+        "time_1900_furnace",
+        "time_2100_pour"
+      ],
+      "lies": [
+        {
+          "claim": "I was up in the pattern loft from the moment the furnace was lit, checking the wax against the drawing.",
+          "truth": "She was in the ingot store in the slag yard until 20:30, redoing the assay in secret, and only went up to the loft at half past eight \u2014 where Marja was still working and left ten minutes later.",
+          "exposed_by": [
+            "ev_assay_slip"
+          ]
+        }
+      ]
+    }
+  ],
+  "probe_questions": [
+    "Where were you standing when the bronze started to run at nine o'clock?",
+    "When did you last see Eero Valkonen alive, and what was he doing?",
+    "Who in this foundry had a reason to want Eero out of the way?",
+    "Who was responsible for the great bell's mould, and how did it look when you last saw it?",
+    "What were you doing between half past seven and nine o'clock?"
+  ],
+  "generated_by": "deepseek-reasoner"
+}

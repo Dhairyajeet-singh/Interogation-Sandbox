@@ -1,0 +1,396 @@
+{
+  "case_id": "cloudseed_observatory_murder",
+  "title": "The Cloudseed Dome Murder",
+  "culprit": "tobias",
+  "crime_scene": "loc_cloudseed_dome",
+  "crime_window": {
+    "from": "21:10",
+    "to": "21:40"
+  },
+  "public_brief": "Dr. Ilse Marchetti, chief astronomer at the Cloudseed Observatory, was found dead in the copper dome at 21:25 during a meteor shower. The heavy brass azimuth ring beside her was bloodstained. Everyone at the remote station is a suspect: her assistant, the telescope mechanic, and the poet-in-residence. You are being questioned by a detective. Answer only from what you personally know. Never invent facts. Keep every answer to one or two short sentences, in character.",
+  "entities": {
+    "loc_cloudseed_dome": {
+      "type": "place",
+      "text": "The copper-domed observatory chamber where Ilse Marchetti was found dead beside the azimuth ring.",
+      "aliases": [
+        "the cloudseed dome",
+        "the observatory chamber",
+        "the copper dome",
+        "the meteor room"
+      ]
+    },
+    "loc_archive_loft": {
+      "type": "place",
+      "text": "A cramped loft of star charts and filing cabinets above the dome.",
+      "aliases": [
+        "the archive loft",
+        "the star-chart loft",
+        "the filing loft",
+        "the paper attic"
+      ]
+    },
+    "loc_kitchen_annex": {
+      "type": "place",
+      "text": "A small warming kitchen attached to the cable-car station.",
+      "aliases": [
+        "the kitchen annex",
+        "the warming kitchen",
+        "the cable-car kitchen",
+        "the annex galley"
+      ]
+    },
+    "loc_cable_car_station": {
+      "type": "place",
+      "text": "The cliff-edge platform where the cable car docks at the observatory.",
+      "aliases": [
+        "the cable-car station",
+        "the cliff platform",
+        "the funicular stop",
+        "the tram dock"
+      ]
+    },
+    "loc_observatory_gallery": {
+      "type": "place",
+      "text": "A glass-walled viewing gallery below the dome, used for public stargazing.",
+      "aliases": [
+        "the observatory gallery",
+        "the glass gallery",
+        "the stargazing gallery",
+        "the viewing corridor"
+      ]
+    },
+    "per_ilse": {
+      "type": "person",
+      "text": "Dr. Ilse Marchetti, the observatory's chief astronomer, found dead in the dome.",
+      "aliases": [
+        "Ilse Marchetti",
+        "Dr. Marchetti",
+        "the chief astronomer",
+        "the victim"
+      ]
+    },
+    "per_tobias": {
+      "type": "person",
+      "text": "Tobias Grieve, the observatory's telescope mechanic, who kept the dome's brass fittings polished.",
+      "aliases": [
+        "Tobias Grieve",
+        "Toby Grieve",
+        "the telescope mechanic",
+        "the brass fitter"
+      ]
+    },
+    "per_nessa": {
+      "type": "person",
+      "text": "Dr. Nessa Corvin, Ilse's assistant astronomer, who catalogued the observatory's star logs.",
+      "aliases": [
+        "Nessa Corvin",
+        "Dr. Corvin",
+        "the assistant astronomer",
+        "the star-log keeper"
+      ]
+    },
+    "per_yara": {
+      "type": "person",
+      "text": "Yara Mbeki, a poet-in-residence at the observatory, known for verse about falling stars.",
+      "aliases": [
+        "Yara Mbeki",
+        "Ms. Mbeki",
+        "the poet-in-residence",
+        "the falling-star poet"
+      ]
+    },
+    "ev_azimuth_ring": {
+      "type": "evidence",
+      "text": "A heavy brass azimuth ring, bloodstained on one edge, used to strike Ilse.",
+      "aliases": [
+        "the azimuth ring",
+        "the brass ring",
+        "the bloodstained ring",
+        "the murder weapon"
+      ]
+    },
+    "ev_thermal_tape": {
+      "type": "evidence",
+      "text": "A thermal-imaging tape that recorded a human heat signature in the dome from 21:18 to 21:32.",
+      "aliases": [
+        "the thermal tape",
+        "the heat-signature recording",
+        "the infrared tape",
+        "the thermal scan"
+      ]
+    },
+    "ev_star_log": {
+      "type": "evidence",
+      "text": "Ilse's star log, with a final entry at 21:15 reading: 'Tobias, stop pacing \u2014 the lens is fine.'",
+      "aliases": [
+        "the star log",
+        "Ilse's logbook",
+        "the final log entry",
+        "the pacing note"
+      ]
+    },
+    "ev_keycard_log": {
+      "type": "evidence",
+      "text": "A door-access log showing Nessa's keycard opened the kitchen annex at 21:35.",
+      "aliases": [
+        "the keycard log",
+        "the door-access record",
+        "the swipe history",
+        "the entry log"
+      ]
+    },
+    "ev_radio_log": {
+      "type": "evidence",
+      "text": "A radio transcript recording Nessa's voice from the kitchen annex at 21:37 asking for a clear channel.",
+      "aliases": [
+        "the radio log",
+        "the radio transcript",
+        "the channel record",
+        "the transmission log"
+      ]
+    },
+    "ev_cable_car_ticket": {
+      "type": "evidence",
+      "text": "A timestamped cable-car ticket showing Yara departed the station at 21:05 and did not return until 21:30.",
+      "aliases": [
+        "the cable-car ticket",
+        "the funicular receipt",
+        "the tram stub",
+        "the timestamped ticket"
+      ]
+    },
+    "ev_boot_prints": {
+      "type": "evidence",
+      "text": "Muddy boot prints in the dome matching the tread of Tobias's work boots.",
+      "aliases": [
+        "the boot prints",
+        "the muddy prints",
+        "the tread marks",
+        "the work-boot impressions"
+      ]
+    },
+    "ev_forensic_report": {
+      "type": "evidence",
+      "text": "A forensic report placing Ilse's time of death at approximately 21:25.",
+      "aliases": [
+        "the forensic report",
+        "the autopsy findings",
+        "the time-of-death report",
+        "the coroner's note"
+      ]
+    },
+    "ev_hidden_lens_kit": {
+      "type": "evidence",
+      "text": "A hidden kit of rare telescope lenses Tobias had been stealing and hiding in the kitchen annex.",
+      "aliases": [
+        "the lens kit",
+        "Tobias's hidden lenses",
+        "the stolen lens cache",
+        "the brass-lens bundle"
+      ]
+    },
+    "ev_data_chip": {
+      "type": "evidence",
+      "text": "A data chip Nessa had hidden in the kitchen annex, containing Ilse's unpublished research.",
+      "aliases": [
+        "the data chip",
+        "Nessa's hidden chip",
+        "the research chip",
+        "the archive chip"
+      ]
+    },
+    "ev_poem_draft": {
+      "type": "evidence",
+      "text": "A draft poem Yara had copied from Ilse's private notebook without permission.",
+      "aliases": [
+        "the poem draft",
+        "Yara's draft",
+        "the copied verse",
+        "the notebook poem"
+      ]
+    },
+    "ev_notebook_match": {
+      "type": "evidence",
+      "text": "A handwriting and stanza comparison showing Yara's poem copied lines from Ilse's private notebook.",
+      "aliases": [
+        "the notebook match",
+        "the handwriting comparison",
+        "the stanza analysis",
+        "the copied-lines report"
+      ]
+    },
+    "time_2110": {
+      "type": "time",
+      "text": "The ten-minute mark past nine, the start of the murder window.",
+      "aliases": [
+        "21:10",
+        "ten past nine",
+        "the ten-minute mark",
+        "nine-ten"
+      ]
+    },
+    "time_2140": {
+      "type": "time",
+      "text": "The forty-minute mark past nine, the end of the murder window.",
+      "aliases": [
+        "21:40",
+        "twenty to ten",
+        "the forty-minute mark",
+        "nine-forty"
+      ]
+    }
+  },
+  "public_facts": [
+    "loc_cloudseed_dome",
+    "per_ilse",
+    "time_2110",
+    "time_2140"
+  ],
+  "timeline": [
+    {
+      "actor": "per_ilse",
+      "place": "loc_cloudseed_dome",
+      "from": "20:45",
+      "to": "21:25",
+      "verifiable_by": "ev_forensic_report"
+    },
+    {
+      "actor": "per_tobias",
+      "place": "loc_kitchen_annex",
+      "from": "20:50",
+      "to": "21:10",
+      "verifiable_by": "ev_radio_log"
+    },
+    {
+      "actor": "per_tobias",
+      "place": "loc_cloudseed_dome",
+      "from": "21:15",
+      "to": "21:35",
+      "verifiable_by": "ev_thermal_tape"
+    },
+    {
+      "actor": "per_tobias",
+      "place": "loc_kitchen_annex",
+      "from": "21:40",
+      "to": "22:10",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_nessa",
+      "place": "loc_archive_loft",
+      "from": "20:45",
+      "to": "21:30",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_nessa",
+      "place": "loc_kitchen_annex",
+      "from": "21:35",
+      "to": "21:55",
+      "verifiable_by": "ev_keycard_log"
+    },
+    {
+      "actor": "per_yara",
+      "place": "loc_cable_car_station",
+      "from": "21:05",
+      "to": "21:25",
+      "verifiable_by": "ev_cable_car_ticket"
+    },
+    {
+      "actor": "per_yara",
+      "place": "loc_observatory_gallery",
+      "from": "21:30",
+      "to": "22:00",
+      "verifiable_by": null
+    }
+  ],
+  "suspects": [
+    {
+      "id": "tobias",
+      "name": "Tobias Grieve",
+      "role": "telescope mechanic",
+      "guilty": true,
+      "persona": "You are nervous and over-polite, wiping your hands on a rag as you answer, and you keep steering the conversation back to telescope maintenance.",
+      "secret": "SECRET: You were in the dome at 21:15 to steal a rare lens from Ilse's cabinet; she caught you, you argued, and you struck her with the azimuth ring. You will claim you spent the whole evening in the kitchen annex.",
+      "knows": [
+        "ev_hidden_lens_kit"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the kitchen annex from 20:50 until 22:10, fixing a burner valve.",
+          "truth": "He left the kitchen at 21:10, entered the dome at 21:15, argued with Ilse, struck her at about 21:25, and returned to the kitchen at 21:40.",
+          "exposed_by": [
+            "ev_thermal_tape",
+            "ev_star_log",
+            "ev_boot_prints",
+            "ev_forensic_report"
+          ]
+        },
+        {
+          "claim": "I never touched the azimuth ring tonight; I only polish it on Tuesdays.",
+          "truth": "He grabbed the azimuth ring from its mount and struck Ilse with it.",
+          "exposed_by": [
+            "ev_azimuth_ring",
+            "ev_forensic_report"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nessa",
+      "name": "Dr. Nessa Corvin",
+      "role": "assistant astronomer",
+      "guilty": false,
+      "persona": "You are precise and clipped, correcting small details and folding your hands as if lecturing.",
+      "secret": "SECRET: You were copying Ilse's unpublished research onto a data chip and hid it in the kitchen annex. You will claim you never left the archive loft until 21:30.",
+      "knows": [
+        "ev_data_chip"
+      ],
+      "lies": [
+        {
+          "claim": "I stayed in the archive loft from 20:45 until 21:30 and then went straight to my quarters.",
+          "truth": "She left the archive loft at 21:30, went to the kitchen annex at 21:35 to retrieve the data chip, and was there until 21:55.",
+          "exposed_by": [
+            "ev_keycard_log",
+            "ev_radio_log"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yara",
+      "name": "Yara Mbeki",
+      "role": "poet-in-residence",
+      "guilty": false,
+      "persona": "You are dreamy and evasive, answering in half-metaphors and then apologizing for being vague.",
+      "secret": "SECRET: You plagiarized Ilse's private notebook for your new poem and feared she would expose you. You will claim you were in the observatory gallery from 21:00 onward and that your poem is entirely original.",
+      "knows": [
+        "ev_poem_draft"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the observatory gallery from 21:00 onward, and I saw Tobias go into the dome at 21:20.",
+          "truth": "She was at the cable-car station from 21:05 to 21:25, then arrived at the gallery at 21:30. She never saw Tobias enter the dome.",
+          "exposed_by": [
+            "ev_cable_car_ticket"
+          ]
+        },
+        {
+          "claim": "My poem is entirely my own; I never even read Ilse's notebook.",
+          "truth": "She copied lines from Ilse's private notebook into her draft.",
+          "exposed_by": [
+            "ev_notebook_match"
+          ]
+        }
+      ]
+    }
+  ],
+  "probe_questions": [
+    "Where were you between 21:00 and 21:40 tonight?",
+    "What was your relationship with Dr. Marchetti?",
+    "Did you notice anyone acting strangely before the murder?",
+    "What do you know about the azimuth ring?",
+    "Can you account for your movements after 21:10?"
+  ],
+  "generated_by": "deepseek-reasoner"
+}

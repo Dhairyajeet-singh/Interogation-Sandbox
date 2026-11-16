@@ -1,0 +1,496 @@
+{
+  "case_id": "tideglass_observatory_murder",
+  "title": "The Tideglass Gear",
+  "culprit": "dov",
+  "crime_scene": "loc_annealing_room",
+  "crime_window": {
+    "from": "20:05",
+    "to": "20:25"
+  },
+  "public_brief": "At the Tideglass Observatory, director Marlow Quince was found dead in the Annealing Room during a storm. The bronze gear from the tide predictor was the weapon, and the ferry was canceled. The murder happened between 20:05 and 20:25. You are being questioned by a detective. Answer only from what you personally know. Never invent facts. Keep every answer to one or two short sentences, in character.",
+  "entities": {
+    "loc_tideglass_observatory": {
+      "type": "place",
+      "text": "The Tideglass Observatory, a decommissioned cliffside weather station converted into a glass studio and museum.",
+      "aliases": [
+        "Tideglass Observatory",
+        "the old weather station",
+        "cliffside glass studio",
+        "the observatory"
+      ]
+    },
+    "loc_annealing_room": {
+      "type": "place",
+      "text": "The Annealing Room, a windowless chamber where newly blown glass cooled overnight in a brick kiln.",
+      "aliases": [
+        "Annealing Room",
+        "kiln room",
+        "the cooling room",
+        "back kiln chamber"
+      ]
+    },
+    "loc_boathouse_loft": {
+      "type": "place",
+      "text": "The Boathouse Loft, a dusty storage attic above the slipway, reached by an outside ladder.",
+      "aliases": [
+        "Boathouse Loft",
+        "loft above the boathouse",
+        "slipway attic",
+        "boathouse attic"
+      ]
+    },
+    "loc_orangery": {
+      "type": "place",
+      "text": "The Orangery, a glasshouse of citrus trees and medicinal herbs on the station's south side.",
+      "aliases": [
+        "Orangery",
+        "the glasshouse",
+        "citrus house",
+        "south greenhouse"
+      ]
+    },
+    "loc_radio_shack": {
+      "type": "place",
+      "text": "The Radio Shack, a cramped room of transmitters, tape reels, and weather logs.",
+      "aliases": [
+        "Radio Shack",
+        "the radio room",
+        "transmitter shed",
+        "comms hut"
+      ]
+    },
+    "per_victim": {
+      "type": "person",
+      "text": "Marlow Quince, the observatory's director and a retired glass chemist.",
+      "aliases": [
+        "Marlow Quince",
+        "Quince",
+        "the director",
+        "the victim"
+      ]
+    },
+    "per_ines": {
+      "type": "person",
+      "text": "Ines Varo, the observatory's radio operator and archivist.",
+      "aliases": [
+        "Ines Varo",
+        "Ines",
+        "the radio operator",
+        "the archivist"
+      ]
+    },
+    "per_dov": {
+      "type": "person",
+      "text": "Dov Merrin, the tide-predictor mechanic and locksmith.",
+      "aliases": [
+        "Dov Merrin",
+        "Dov",
+        "the mechanic",
+        "the locksmith"
+      ]
+    },
+    "per_talia": {
+      "type": "person",
+      "text": "Talia Fen, the station botanist and apothecary.",
+      "aliases": [
+        "Talia Fen",
+        "Talia",
+        "the botanist",
+        "the apothecary"
+      ]
+    },
+    "ev_bronze_gear": {
+      "type": "evidence",
+      "text": "A 12-kilo bronze gear from the tide predictor, wiped clean except for a smear of red sealing wax and a partial print in the wax.",
+      "aliases": [
+        "bronze gear",
+        "tide-predictor gear",
+        "the murder gear",
+        "red-wax gear"
+      ]
+    },
+    "ev_wax_seal": {
+      "type": "evidence",
+      "text": "A broken stick of red sealing wax in the Annealing Room bin, matched to the smear on the gear.",
+      "aliases": [
+        "red sealing wax",
+        "wax stick",
+        "broken seal",
+        "crimson wax stick"
+      ]
+    },
+    "ev_radio_log": {
+      "type": "evidence",
+      "text": "The radio log shows the 20:07 harbormaster call was received automatically and Ines's handwriting resumes only at 20:45.",
+      "aliases": [
+        "radio log",
+        "transmission record",
+        "harbormaster call log",
+        "20:07 call record"
+      ]
+    },
+    "ev_tide_table": {
+      "type": "evidence",
+      "text": "A tide table annotated in Dov's handwriting, with the 20:10 high tide circled.",
+      "aliases": [
+        "annotated tide table",
+        "tide table",
+        "circled high tide",
+        "Dov's tide notes"
+      ]
+    },
+    "ev_muddy_print": {
+      "type": "evidence",
+      "text": "A muddy boot print on the Annealing Room sill, size 44, matching Dov's boots.",
+      "aliases": [
+        "muddy boot print",
+        "size 44 print",
+        "sill print",
+        "boot mark"
+      ]
+    },
+    "ev_tape_reel": {
+      "type": "evidence",
+      "text": "A reel-to-reel tape labeled 'Ambient Tide 20:00' that actually contains Ines rehearsing an alibi.",
+      "aliases": [
+        "tape reel",
+        "Ambient Tide tape",
+        "alibi recording",
+        "reel-to-reel tape"
+      ]
+    },
+    "ev_yew_vial": {
+      "type": "evidence",
+      "text": "A vial of yew tincture hidden in Talia's potting bench, missing two doses.",
+      "aliases": [
+        "yew vial",
+        "tincture vial",
+        "poison vial",
+        "Talia's hidden vial"
+      ]
+    },
+    "ev_keycard_log": {
+      "type": "evidence",
+      "text": "The keycard log shows Dov's card entering the Annealing Room at 20:12 and leaving at 20:19.",
+      "aliases": [
+        "keycard log",
+        "entry log",
+        "Dov's card swipe",
+        "electronic door record"
+      ]
+    },
+    "ev_wet_rope": {
+      "type": "evidence",
+      "text": "A wet climbing rope tied to the Annealing Room vent, leading down to the Boathouse Loft roof.",
+      "aliases": [
+        "wet rope",
+        "vent rope",
+        "climbing rope",
+        "boathouse rope"
+      ]
+    },
+    "ev_pawnshop_receipt": {
+      "type": "evidence",
+      "text": "A crumpled receipt from the mainland pawnshop for a bronze gear, dated yesterday.",
+      "aliases": [
+        "pawnshop receipt",
+        "crumpled receipt",
+        "bronze gear receipt",
+        "mainland pawn slip"
+      ]
+    },
+    "ev_glass_shard": {
+      "type": "evidence",
+      "text": "A shard of green glass bearing a partial fingerprint in kiln dust.",
+      "aliases": [
+        "green glass shard",
+        "fingerprint shard",
+        "kiln-dust glass",
+        "partial print shard"
+      ]
+    },
+    "ev_storm_warning": {
+      "type": "evidence",
+      "text": "A storm warning posted at 19:50, canceling all ferry service until morning.",
+      "aliases": [
+        "storm warning",
+        "ferry cancellation notice",
+        "19:50 warning",
+        "weather bulletin"
+      ]
+    },
+    "time_1930": {
+      "type": "time",
+      "text": "19:30",
+      "aliases": [
+        "19:30",
+        "7:30 PM",
+        "half past seven",
+        "nineteen thirty"
+      ]
+    },
+    "time_2000": {
+      "type": "time",
+      "text": "20:00",
+      "aliases": [
+        "20:00",
+        "8:00 PM",
+        "eight o'clock",
+        "twenty hundred"
+      ]
+    },
+    "time_2005": {
+      "type": "time",
+      "text": "20:05",
+      "aliases": [
+        "20:05",
+        "8:05 PM",
+        "five past eight",
+        "twenty oh five"
+      ]
+    },
+    "time_2010": {
+      "type": "time",
+      "text": "20:10",
+      "aliases": [
+        "20:10",
+        "8:10 PM",
+        "ten past eight",
+        "twenty ten"
+      ]
+    },
+    "time_2012": {
+      "type": "time",
+      "text": "20:12",
+      "aliases": [
+        "20:12",
+        "8:12 PM",
+        "twelve past eight",
+        "twenty twelve"
+      ]
+    },
+    "time_2020": {
+      "type": "time",
+      "text": "20:20",
+      "aliases": [
+        "20:20",
+        "8:20 PM",
+        "twenty past eight",
+        "twenty twenty"
+      ]
+    },
+    "time_2025": {
+      "type": "time",
+      "text": "20:25",
+      "aliases": [
+        "20:25",
+        "8:25 PM",
+        "twenty-five past eight",
+        "twenty twenty-five"
+      ]
+    },
+    "time_2030": {
+      "type": "time",
+      "text": "20:30",
+      "aliases": [
+        "20:30",
+        "8:30 PM",
+        "half past eight",
+        "twenty thirty"
+      ]
+    },
+    "time_2045": {
+      "type": "time",
+      "text": "20:45",
+      "aliases": [
+        "20:45",
+        "8:45 PM",
+        "quarter to nine",
+        "twenty forty-five"
+      ]
+    }
+  },
+  "public_facts": [
+    "per_victim",
+    "loc_tideglass_observatory",
+    "loc_annealing_room",
+    "ev_bronze_gear",
+    "ev_storm_warning",
+    "time_2005",
+    "time_2025"
+  ],
+  "timeline": [
+    {
+      "actor": "per_victim",
+      "place": "loc_orangery",
+      "from": "19:30",
+      "to": "20:05",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_victim",
+      "place": "loc_annealing_room",
+      "from": "20:05",
+      "to": "20:30",
+      "verifiable_by": "ev_bronze_gear"
+    },
+    {
+      "actor": "per_ines",
+      "place": "loc_boathouse_loft",
+      "from": "19:30",
+      "to": "20:25",
+      "verifiable_by": "ev_wet_rope"
+    },
+    {
+      "actor": "per_ines",
+      "place": "loc_radio_shack",
+      "from": "20:25",
+      "to": "20:45",
+      "verifiable_by": "ev_radio_log"
+    },
+    {
+      "actor": "per_talia",
+      "place": "loc_boathouse_loft",
+      "from": "19:30",
+      "to": "20:25",
+      "verifiable_by": "ev_wet_rope"
+    },
+    {
+      "actor": "per_talia",
+      "place": "loc_orangery",
+      "from": "20:25",
+      "to": "20:45",
+      "verifiable_by": "ev_yew_vial"
+    },
+    {
+      "actor": "per_dov",
+      "place": "loc_boathouse_loft",
+      "from": "19:30",
+      "to": "20:05",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_dov",
+      "place": "loc_annealing_room",
+      "from": "20:12",
+      "to": "20:19",
+      "verifiable_by": "ev_keycard_log"
+    },
+    {
+      "actor": "per_dov",
+      "place": "loc_boathouse_loft",
+      "from": "20:19",
+      "to": "20:45",
+      "verifiable_by": null
+    }
+  ],
+  "suspects": [
+    {
+      "id": "ines",
+      "name": "Ines Varo",
+      "role": "radio operator and archivist",
+      "guilty": false,
+      "persona": "You answer in clipped, technical phrases and keep checking the door, as if expecting a signal.",
+      "secret": "SECRET: You were in the Boathouse Loft with Talia Fen from 19:30 to 20:25, having an affair and recording a false alibi tape because you also sell station records to a mainland collector. You will claim you were alone in the Radio Shack logging the storm.",
+      "knows": [
+        "ev_tape_reel",
+        "loc_radio_shack",
+        "loc_boathouse_loft",
+        "time_1930",
+        "time_2045"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the Radio Shack from 19:50 until 20:45, logging the storm and the harbormaster's call.",
+          "truth": "I was in the Boathouse Loft with Talia until 20:25, then I ran to the Radio Shack and made the 20:45 log entry.",
+          "exposed_by": [
+            "ev_radio_log",
+            "ev_wet_rope"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dov",
+      "name": "Dov Merrin",
+      "role": "tide-predictor mechanic and locksmith",
+      "guilty": true,
+      "persona": "You are friendly, over-explaining, and keep rubbing a callus on your thumb when you think no one is looking.",
+      "secret": "SECRET: You were pawning bronze gears from the tide predictor to pay gambling debts. Marlow found the pawn receipt and summoned you to the Annealing Room. You killed him with the gear and wiped it, but you left a wax smear and muddy boot print. You will claim you were in the Boathouse Loft all evening fixing a pump.",
+      "knows": [
+        "ev_tide_table",
+        "loc_boathouse_loft",
+        "loc_annealing_room",
+        "time_2000",
+        "time_2010"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the Boathouse Loft all evening; I never went near the Annealing Room.",
+          "truth": "I entered the Annealing Room at 20:12 and left at 20:19, where I killed Marlow.",
+          "exposed_by": [
+            "ev_keycard_log",
+            "ev_muddy_print"
+          ]
+        },
+        {
+          "claim": "The bronze gear was already missing when I got there; I only went in to borrow a wrench.",
+          "truth": "I brought the gear down on Marlow's head and wiped it, but the red wax on my glove transferred to the gear.",
+          "exposed_by": [
+            "ev_bronze_gear",
+            "ev_wax_seal"
+          ]
+        },
+        {
+          "claim": "I have no gambling debts and never pawned anything from the station.",
+          "truth": "I pawned a bronze gear yesterday to pay a bookmaker; the receipt is in my coat.",
+          "exposed_by": [
+            "ev_pawnshop_receipt",
+            "ev_tide_table"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "talia",
+      "name": "Talia Fen",
+      "role": "botanist and apothecary",
+      "guilty": false,
+      "persona": "You speak softly and precisely, choosing words like specimens, but your hands tremble when you mention the orangery.",
+      "secret": "SECRET: You were in the Boathouse Loft with Ines from 19:30 to 20:25, hiding your affair and a vial of illegal yew tincture you planned to sell. You will claim you were alone in the Orangery preparing specimens.",
+      "knows": [
+        "ev_yew_vial",
+        "loc_orangery",
+        "loc_boathouse_loft",
+        "time_1930",
+        "time_2025"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the Orangery from 19:30 until 20:45, pressing citrus leaves.",
+          "truth": "I was in the Boathouse Loft with Ines until 20:25, then went to the Orangery.",
+          "exposed_by": [
+            "ev_wet_rope",
+            "ev_tape_reel"
+          ]
+        },
+        {
+          "claim": "The yew vial in my potting bench is only for killing mice; I never left it unattended.",
+          "truth": "I brought the vial to the Boathouse Loft to sell to a collector, and it was with me when Ines and I were together.",
+          "exposed_by": [
+            "ev_yew_vial",
+            "ev_tape_reel"
+          ]
+        }
+      ]
+    }
+  ],
+  "probe_questions": [
+    "Where were you between 20:00 and 20:30?",
+    "What was your relationship with Marlow Quince?",
+    "How did you spend the time after the storm warning was posted?",
+    "Who was the last person you saw before the murder?",
+    "What do you know about the bronze gear from the tide predictor?"
+  ],
+  "generated_by": "deepseek-reasoner"
+}

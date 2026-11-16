@@ -1,0 +1,463 @@
+{
+  "case_id": "tidal_bore_electrocution",
+  "title": "The Bypassed Breaker at Tidal Bore Oyster Farm",
+  "culprit": "nadia",
+  "crime_scene": "loc_tankroom",
+  "crime_window": {
+    "from": "05:25",
+    "to": "05:40"
+  },
+  "public_brief": "At 05:30 this morning, marine biologist Kaito Mercer was found dead in the purification tank room of the Tidal Bore Oyster Farm, electrocuted by a rigged breaker. The pump house log and a bypassed fuse show the tank room grating was deliberately energized. Four people were on site: the pump mechanic, the hatchery manager, a visiting scientist, and the festival coordinator. You are being questioned by a detective. Answer only from what you personally know. Never invent facts. Keep every answer to one or two short sentences, in character.",
+  "entities": {
+    "per_victim": {
+      "type": "person",
+      "text": "Kaito Mercer, the hatchery's lead marine biologist, was found dead in the tank room.",
+      "aliases": [
+        "Kaito",
+        "Kaito Mercer",
+        "Dr. Mercer",
+        "the victim"
+      ]
+    },
+    "per_nadia": {
+      "type": "person",
+      "text": "Nadia Skalova, the pump mechanic.",
+      "aliases": [
+        "Nadia",
+        "Nadia Skalova",
+        "Ms. Skalova",
+        "the mechanic"
+      ]
+    },
+    "per_omar": {
+      "type": "person",
+      "text": "Omar Reyes, the hatchery manager.",
+      "aliases": [
+        "Omar",
+        "Omar Reyes",
+        "Mr. Reyes",
+        "the manager"
+      ]
+    },
+    "per_lin": {
+      "type": "person",
+      "text": "Lin Zhao, a visiting marine biologist.",
+      "aliases": [
+        "Lin",
+        "Lin Zhao",
+        "Dr. Zhao",
+        "the visiting scientist"
+      ]
+    },
+    "per_priya": {
+      "type": "person",
+      "text": "Priya Anand, the festival coordinator.",
+      "aliases": [
+        "Priya",
+        "Priya Anand",
+        "Ms. Anand",
+        "the coordinator"
+      ]
+    },
+    "loc_tankroom": {
+      "type": "place",
+      "text": "The purification tank room, where oyster tanks line the walls and a metal grating covers the floor.",
+      "aliases": [
+        "tank room",
+        "purification room",
+        "tank floor",
+        "crime scene"
+      ]
+    },
+    "loc_pumphouse": {
+      "type": "place",
+      "text": "The pump house, a shed housing the main seawater pumps and electrical breakers.",
+      "aliases": [
+        "pump house",
+        "pump shed",
+        "breaker room",
+        "pump station"
+      ]
+    },
+    "loc_dock": {
+      "type": "place",
+      "text": "The floating dock outside the hatchery, where boats tie up and seed bags are loaded.",
+      "aliases": [
+        "dock",
+        "floating dock",
+        "harbor dock",
+        "pier"
+      ]
+    },
+    "loc_office": {
+      "type": "place",
+      "text": "The hatchery office, with a desk, computer, and filing cabinets.",
+      "aliases": [
+        "office",
+        "main office",
+        "admin office",
+        "front office"
+      ]
+    },
+    "loc_lab": {
+      "type": "place",
+      "text": "The wet lab, with microscopes and specimen jars.",
+      "aliases": [
+        "wet lab",
+        "laboratory",
+        "lab",
+        "research room"
+      ]
+    },
+    "loc_canteen": {
+      "type": "place",
+      "text": "The staff canteen, with a coffee urn and long tables.",
+      "aliases": [
+        "canteen",
+        "break room",
+        "staff kitchen",
+        "mess hall"
+      ]
+    },
+    "ev_keycard_log": {
+      "type": "evidence",
+      "text": "Electronic keycard log showing Nadia's card entered the pump house at 05:12 and the tank room at 05:28.",
+      "aliases": [
+        "keycard log",
+        "door log",
+        "entry records",
+        "card reader log"
+      ]
+    },
+    "ev_bootprint": {
+      "type": "evidence",
+      "text": "A partial boot print in brine near the tank room door, matching Nadia's size 40 boots.",
+      "aliases": [
+        "boot print",
+        "brine footprint",
+        "partial print",
+        "shoe print"
+      ]
+    },
+    "ev_fuse": {
+      "type": "evidence",
+      "text": "A blown fuse in the pump house bypassed with a copper wire, deliberately rigged to energize the tank room grating.",
+      "aliases": [
+        "bypassed fuse",
+        "copper wire fuse",
+        "rigged breaker",
+        "blown fuse"
+      ]
+    },
+    "ev_logbook": {
+      "type": "evidence",
+      "text": "Pump house maintenance log with an entry in Nadia's handwriting: '05:35 - reset breaker, tank room feed'.",
+      "aliases": [
+        "maintenance log",
+        "pump logbook",
+        "logbook entry",
+        "breaker log"
+      ]
+    },
+    "ev_voice_note": {
+      "type": "evidence",
+      "text": "A voice memo on Kaito's phone recorded at 05:22: 'Priya, I won't sign off on the festival menu unless you stop threatening the water tests.'",
+      "aliases": [
+        "voice memo",
+        "voice note",
+        "audio recording",
+        "Kaito's recording"
+      ]
+    },
+    "ev_email_draft": {
+      "type": "evidence",
+      "text": "An unsent email draft on the office computer from Lin to her department: 'I have Kaito's sequencing data; he suspects plagiarism.'",
+      "aliases": [
+        "email draft",
+        "unsent email",
+        "draft message",
+        "computer draft"
+      ]
+    },
+    "ev_dock_scale": {
+      "type": "evidence",
+      "text": "A dock scale log showing Omar weighed and dumped 12 crates of expired oyster seed at 05:20.",
+      "aliases": [
+        "scale log",
+        "dock scale record",
+        "weighing log",
+        "crate record"
+      ]
+    },
+    "ev_radio_log": {
+      "type": "evidence",
+      "text": "Radio check-in log: Priya called in from the canteen at 05:25, but the background noise matches the tank room pump hum.",
+      "aliases": [
+        "radio log",
+        "check-in log",
+        "radio record",
+        "dispatch log"
+      ]
+    },
+    "ev_camera": {
+      "type": "evidence",
+      "text": "A security camera covering the pump house door was offline from 05:00 to 06:00.",
+      "aliases": [
+        "security camera",
+        "camera footage",
+        "pump house camera",
+        "CCTV"
+      ]
+    },
+    "time_0520": {
+      "type": "time",
+      "text": "05:20",
+      "aliases": [
+        "05:20",
+        "5:20 AM",
+        "twenty past five",
+        "0520 hours"
+      ]
+    },
+    "time_0525": {
+      "type": "time",
+      "text": "05:25",
+      "aliases": [
+        "05:25",
+        "5:25 AM",
+        "twenty-five past five",
+        "0525 hours"
+      ]
+    },
+    "time_0530": {
+      "type": "time",
+      "text": "05:30",
+      "aliases": [
+        "05:30",
+        "5:30 AM",
+        "half past five",
+        "0530 hours"
+      ]
+    },
+    "time_0535": {
+      "type": "time",
+      "text": "05:35",
+      "aliases": [
+        "05:35",
+        "5:35 AM",
+        "thirty-five past five",
+        "0535 hours"
+      ]
+    },
+    "time_0540": {
+      "type": "time",
+      "text": "05:40",
+      "aliases": [
+        "05:40",
+        "5:40 AM",
+        "twenty to six",
+        "0540 hours"
+      ]
+    }
+  },
+  "public_facts": [
+    "per_victim",
+    "loc_tankroom",
+    "loc_pumphouse",
+    "loc_dock",
+    "loc_office",
+    "loc_lab",
+    "loc_canteen",
+    "ev_fuse",
+    "ev_camera",
+    "time_0525",
+    "time_0530",
+    "time_0540"
+  ],
+  "timeline": [
+    {
+      "actor": "per_nadia",
+      "place": "loc_pumphouse",
+      "from": "05:12",
+      "to": "05:27",
+      "verifiable_by": "ev_keycard_log"
+    },
+    {
+      "actor": "per_nadia",
+      "place": "loc_tankroom",
+      "from": "05:28",
+      "to": "05:36",
+      "verifiable_by": "ev_bootprint"
+    },
+    {
+      "actor": "per_nadia",
+      "place": "loc_dock",
+      "from": "05:40",
+      "to": "06:00",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_omar",
+      "place": "loc_office",
+      "from": "04:50",
+      "to": "05:14",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_omar",
+      "place": "loc_dock",
+      "from": "05:15",
+      "to": "05:44",
+      "verifiable_by": "ev_dock_scale"
+    },
+    {
+      "actor": "per_omar",
+      "place": "loc_office",
+      "from": "05:45",
+      "to": "06:30",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_lin",
+      "place": "loc_lab",
+      "from": "05:00",
+      "to": "05:29",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_lin",
+      "place": "loc_office",
+      "from": "05:30",
+      "to": "05:49",
+      "verifiable_by": "ev_email_draft"
+    },
+    {
+      "actor": "per_lin",
+      "place": "loc_lab",
+      "from": "05:50",
+      "to": "06:20",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_priya",
+      "place": "loc_canteen",
+      "from": "05:00",
+      "to": "05:19",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_priya",
+      "place": "loc_tankroom",
+      "from": "05:20",
+      "to": "05:26",
+      "verifiable_by": "ev_voice_note"
+    },
+    {
+      "actor": "per_priya",
+      "place": "loc_canteen",
+      "from": "05:27",
+      "to": "06:00",
+      "verifiable_by": null
+    }
+  ],
+  "suspects": [
+    {
+      "id": "nadia",
+      "name": "Nadia Skalova",
+      "role": "pump mechanic",
+      "guilty": true,
+      "persona": "Terse and defensive; you answer in clipped technical terms and avoid eye contact, but you slip into jargon when nervous.",
+      "secret": "SECRET: You rigged the pump breaker to kill Kaito because he found out you were falsifying water-quality tests. You will claim you spent the whole time at the dock repairing a crane winch.",
+      "knows": [
+        "loc_pumphouse",
+        "loc_tankroom",
+        "loc_dock",
+        "ev_fuse"
+      ],
+      "lies": [
+        {
+          "claim": "I was at the dock from 05:15 to 05:45 fixing the crane winch. I never went into the pump house or tank room.",
+          "truth": "I entered the pump house at 05:12, bypassed the breaker, and entered the tank room at 05:28, where Kaito was electrocuted.",
+          "exposed_by": [
+            "ev_keycard_log",
+            "ev_bootprint",
+            "ev_logbook"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "omar",
+      "name": "Omar Reyes",
+      "role": "hatchery manager",
+      "guilty": false,
+      "persona": "Hearty and evasive; you laugh too loudly and try to steer the conversation to paperwork.",
+      "secret": "SECRET: You were illegally dumping expired oyster seed at the dock instead of disposing of it properly. You will claim you were in the office all morning.",
+      "knows": [
+        "loc_office",
+        "loc_dock"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the office from 05:00 until 06:00, doing inventory paperwork.",
+          "truth": "I was at the floating dock from 05:15 to 05:45, dumping 12 crates of expired oyster seed.",
+          "exposed_by": [
+            "ev_dock_scale"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lin",
+      "name": "Lin Zhao",
+      "role": "visiting marine biologist",
+      "guilty": false,
+      "persona": "Precise and condescending; you correct the detective's terminology and insist on academic rigor.",
+      "secret": "SECRET: You were in the office stealing Kaito's sequencing data and deleting evidence of plagiarism. You will claim you were in the wet lab all morning.",
+      "knows": [
+        "loc_lab",
+        "loc_office"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the wet lab from 05:00 to 06:00, examining oyster tissue samples.",
+          "truth": "I was in the office from 05:30 to 05:50, downloading Kaito's sequencing data and deleting my messages.",
+          "exposed_by": [
+            "ev_email_draft",
+            "ev_keycard_log"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "priya",
+      "name": "Priya Anand",
+      "role": "festival coordinator",
+      "guilty": false,
+      "persona": "Anxious and over-friendly; you answer questions with questions and fiddle with your festival badge.",
+      "secret": "SECRET: You argued with Kaito in the tank room about the festival menu and threatened his water tests. You will claim you never left the canteen.",
+      "knows": [
+        "loc_canteen",
+        "loc_tankroom"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the canteen the whole morning, preparing the festival menu. I never went near the tank room.",
+          "truth": "I was in the tank room from 05:20 to 05:26, arguing with Kaito about the festival menu and his water tests.",
+          "exposed_by": [
+            "ev_voice_note",
+            "ev_radio_log"
+          ]
+        }
+      ]
+    }
+  ],
+  "probe_questions": [
+    "Where were you between 05:00 and 06:00 this morning?",
+    "Did you enter the pump house or tank room at any point?",
+    "What was your relationship with Kaito Mercer?",
+    "Did you notice anyone acting strangely near the tank room?",
+    "What do you know about the bypassed fuse in the pump house?"
+  ],
+  "generated_by": "deepseek-reasoner"
+}

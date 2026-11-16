@@ -1,0 +1,453 @@
+{
+  "case_id": "the_leaded_bell",
+  "title": "The Leaded Bell",
+  "culprit": "ferris",
+  "crime_scene": "loc_casting_floor",
+  "crime_window": {
+    "from": "21:50",
+    "to": "22:10"
+  },
+  "public_brief": "Master founder Ambrose Thrale was found dead at the bottom of the casting pit at 22:20, struck once with the great bell's clapper, which had been wiped and left under the moulding bench. The pour had been abandoned at 21:47 when the mould split, and only three people were inside the foundry walls: the journeyman Corvin Ashgrove, the hired bell tuner Dr Ilse Baumgartner, and the scrap dealer Ferris Lode, who had delivered bronze that evening. Everyone knows the gatehouse keeps a ledger, that the tuning room holds a wax-cylinder recorder, and that a delivery docket exists for every load of ingots. You are being questioned by a detective. Answer only from what you personally know. Never invent facts. Keep every answer to one or two short sentences, in character.",
+  "entities": {
+    "loc_casting_floor": {
+      "type": "place",
+      "text": "The foundry's main floor, where the great bell's mould sits over the sunken casting pit.",
+      "aliases": [
+        "the casting floor",
+        "the casting pit",
+        "the pour floor",
+        "the mould floor"
+      ]
+    },
+    "loc_tuning_room": {
+      "type": "place",
+      "text": "A soundproofed room off the floor where finished bells are struck and their pitch adjusted.",
+      "aliases": [
+        "the tuning room",
+        "the pitch room",
+        "the sound room",
+        "the bell-tuning room"
+      ]
+    },
+    "loc_ingot_yard": {
+      "type": "place",
+      "text": "The walled yard behind the foundry where crates of bronze ingots are stacked and weighed.",
+      "aliases": [
+        "the ingot yard",
+        "the scrap yard",
+        "the metal yard",
+        "the yard behind the foundry"
+      ]
+    },
+    "loc_gatehouse": {
+      "type": "place",
+      "text": "The small lodge at the foundry gates where the night watchman logs everyone in and out.",
+      "aliases": [
+        "the gatehouse",
+        "the front lodge",
+        "the gate desk",
+        "the entry lodge"
+      ]
+    },
+    "loc_office": {
+      "type": "place",
+      "text": "The cluttered first-floor office where Thrale kept the ledgers, the contracts and the telephone.",
+      "aliases": [
+        "the foundry office",
+        "Thrale's office",
+        "the ledger room",
+        "the office upstairs"
+      ]
+    },
+    "per_ambrose": {
+      "type": "person",
+      "text": "Ambrose Thrale, master founder and owner of the Wrenfield foundry, killed on the night of the great casting.",
+      "aliases": [
+        "Ambrose Thrale",
+        "Ambrose",
+        "the master founder",
+        "old Thrale"
+      ]
+    },
+    "per_corvin": {
+      "type": "person",
+      "text": "Corvin Ashgrove, the foundry's twenty-eight-year-old journeyman bell founder.",
+      "aliases": [
+        "Corvin Ashgrove",
+        "Corvin",
+        "the journeyman",
+        "the apprentice founder"
+      ]
+    },
+    "per_ilse": {
+      "type": "person",
+      "text": "Dr Ilse Baumgartner, the campanologist hired to tune the great bell.",
+      "aliases": [
+        "Ilse Baumgartner",
+        "Ilse",
+        "Dr Baumgartner",
+        "the bell tuner"
+      ]
+    },
+    "per_ferris": {
+      "type": "person",
+      "text": "Ferris Lode, the scrap-metal dealer who supplied the bronze for the great bell.",
+      "aliases": [
+        "Ferris Lode",
+        "Ferris",
+        "the scrap dealer",
+        "the metal merchant"
+      ]
+    },
+    "ev_pour_log": {
+      "type": "evidence",
+      "text": "The furnace log recording the tap at 21:25 and who stood at the mould during the pour.",
+      "aliases": [
+        "the pour log",
+        "the furnace log",
+        "the tap book",
+        "the pour record"
+      ]
+    },
+    "ev_slag_sample": {
+      "type": "evidence",
+      "text": "A pinch of slag from the failed pour, assayed at six per cent lead, far too much for bell bronze.",
+      "aliases": [
+        "the slag sample",
+        "the assay sample",
+        "the leaded bronze sample",
+        "the slag from the mould"
+      ]
+    },
+    "ev_clapper": {
+      "type": "evidence",
+      "text": "The great bell's iron clapper, wiped clean but for one dark smear, found under the moulding bench.",
+      "aliases": [
+        "the clapper",
+        "the bell clapper",
+        "the murder weapon",
+        "the great bell's clapper"
+      ]
+    },
+    "ev_gate_ledger": {
+      "type": "evidence",
+      "text": "The gatehouse ledger showing Ferris Lode signing out at 22:12, well after the pour was abandoned.",
+      "aliases": [
+        "the gate ledger",
+        "the gatehouse log",
+        "the entry book",
+        "the lodge register"
+      ]
+    },
+    "ev_cracked_mould": {
+      "type": "evidence",
+      "text": "The great bell's mould, split along the cope at 21:47 and abandoned mid-pour.",
+      "aliases": [
+        "the cracked mould",
+        "the split mould",
+        "the failed casting",
+        "the mould fracture"
+      ]
+    },
+    "ev_phone_message": {
+      "type": "evidence",
+      "text": "A message Thrale left for the Guild registrar at 21:32 saying he had proof of leaded bronze, naming his supplier and saying he had already told Corvin.",
+      "aliases": [
+        "the phone message",
+        "Thrale's voicemail",
+        "the message to the Guild",
+        "the recorded call"
+      ]
+    },
+    "ev_test_ring": {
+      "type": "evidence",
+      "text": "A wax cylinder from the tuning room whose test ring begins at 21:15 and stops dead at 22:00.",
+      "aliases": [
+        "the test ring recording",
+        "the wax cylinder",
+        "the pitch recording",
+        "the tuning cylinder"
+      ]
+    },
+    "ev_mud_prints": {
+      "type": "evidence",
+      "text": "Muddy boot prints in the slag dust running from the moulding bench to the ingot yard door, matching the dealer's steel-toed boots.",
+      "aliases": [
+        "the muddy boot prints",
+        "the prints in the slag dust",
+        "the footprints by the pit",
+        "the boot marks"
+      ]
+    },
+    "ev_ingot_manifest": {
+      "type": "evidence",
+      "text": "The scrapyard docket for the load Ferris Lode delivered, with three ingots recorded as weighed light.",
+      "aliases": [
+        "the ingot manifest",
+        "the delivery docket",
+        "the load sheet",
+        "the scrapyard manifest"
+      ]
+    },
+    "ev_flask": {
+      "type": "evidence",
+      "text": "A dented hip flask scratched C.A., found hidden behind the ingot stack in the yard.",
+      "aliases": [
+        "the dented flask",
+        "Corvin's hip flask",
+        "the whisky flask",
+        "the flask behind the ingot stack"
+      ]
+    },
+    "ev_shredded_letter": {
+      "type": "evidence",
+      "text": "Half-burned scraps recovered from the office grate, offering Ilse Baumgartner money for Wrenfield's tuning profiles.",
+      "aliases": [
+        "the burned letter",
+        "the letter scraps",
+        "the charred scraps in the grate",
+        "the half-burned letter"
+      ]
+    },
+    "time_2115": {
+      "type": "time",
+      "text": "A quarter past nine, when the tuning room recording begins and Thrale is already on the floor.",
+      "aliases": [
+        "21:15",
+        "a quarter past nine",
+        "9:15 pm",
+        "quarter past nine at night"
+      ]
+    },
+    "time_2132": {
+      "type": "time",
+      "text": "The moment Thrale's message to the Guild registrar was recorded.",
+      "aliases": [
+        "21:32",
+        "twenty-eight minutes to ten",
+        "9:32 pm",
+        "just after half nine"
+      ]
+    },
+    "time_2148": {
+      "type": "time",
+      "text": "One minute after the mould split, the hour the pour was abandoned and the floor emptied.",
+      "aliases": [
+        "21:48",
+        "twelve minutes to ten",
+        "9:48 pm",
+        "twelve to ten at night"
+      ]
+    },
+    "time_2200": {
+      "type": "time",
+      "text": "Ten at night, when the wax cylinder in the tuning room goes silent.",
+      "aliases": [
+        "22:00",
+        "ten at night",
+        "10 pm",
+        "ten o'clock"
+      ]
+    },
+    "time_2220": {
+      "type": "time",
+      "text": "Twenty past ten, when the night watchman found the body in the casting pit.",
+      "aliases": [
+        "22:20",
+        "twenty past ten",
+        "10:20 pm",
+        "twenty minutes past ten"
+      ]
+    }
+  },
+  "public_facts": [
+    "per_ambrose",
+    "per_corvin",
+    "per_ilse",
+    "per_ferris",
+    "loc_casting_floor",
+    "loc_tuning_room",
+    "loc_ingot_yard",
+    "loc_gatehouse",
+    "loc_office",
+    "ev_clapper",
+    "time_2148",
+    "time_2220"
+  ],
+  "timeline": [
+    {
+      "actor": "per_ambrose",
+      "place": "loc_casting_floor",
+      "from": "21:15",
+      "to": "22:10",
+      "verifiable_by": "ev_pour_log"
+    },
+    {
+      "actor": "per_corvin",
+      "place": "loc_casting_floor",
+      "from": "21:15",
+      "to": "21:48",
+      "verifiable_by": "ev_pour_log"
+    },
+    {
+      "actor": "per_corvin",
+      "place": "loc_ingot_yard",
+      "from": "21:50",
+      "to": "22:05",
+      "verifiable_by": "ev_flask"
+    },
+    {
+      "actor": "per_ilse",
+      "place": "loc_tuning_room",
+      "from": "21:15",
+      "to": "22:00",
+      "verifiable_by": "ev_test_ring"
+    },
+    {
+      "actor": "per_ilse",
+      "place": "loc_office",
+      "from": "22:00",
+      "to": "22:15",
+      "verifiable_by": "ev_shredded_letter"
+    },
+    {
+      "actor": "per_ferris",
+      "place": "loc_ingot_yard",
+      "from": "20:50",
+      "to": "21:47",
+      "verifiable_by": "ev_gate_ledger"
+    },
+    {
+      "actor": "per_ferris",
+      "place": "loc_casting_floor",
+      "from": "21:48",
+      "to": "22:12",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_ferris",
+      "place": "loc_gatehouse",
+      "from": "22:12",
+      "to": "22:20",
+      "verifiable_by": "ev_gate_ledger"
+    }
+  ],
+  "suspects": [
+    {
+      "id": "corvin",
+      "name": "Corvin Ashgrove",
+      "role": "journeyman bell founder",
+      "guilty": false,
+      "persona": "You are twenty-eight and working hard to sound like a man with nothing to hide. You answer fast and a little too loud, you laugh at the wrong moments, and you keep tugging at your collar.",
+      "secret": "SECRET: He had a whisky flask on him during the pour, knocked the mould clamp with his elbow at 21:47 while ducking behind the cope to drink, felt the split run under his hand, then hid the flask behind the ingot stack at 21:50 and stayed in the yard until 22:05. He will claim the cope was cast green and that he never left the casting floor.",
+      "knows": [
+        "ev_cracked_mould"
+      ],
+      "lies": [
+        {
+          "claim": "I never left the casting floor once the pour started. I was at the mould until your people arrived.",
+          "truth": "At 21:50, two minutes after the pour was abandoned, he slipped out to the ingot yard, hid his flask behind the ingot stack, and did not come back for fifteen minutes.",
+          "exposed_by": [
+            "ev_flask"
+          ]
+        },
+        {
+          "claim": "The cope must have been cast green. That mould split on its own, nothing to do with me.",
+          "truth": "He knocked the mould clamp with his elbow at 21:47 while ducking behind the cope to drink from the flask, and felt the fracture run under his fingers.",
+          "exposed_by": [
+            "ev_flask",
+            "ev_cracked_mould"
+          ]
+        },
+        {
+          "claim": "I knew nothing about any lead in the bronze until you told me just now.",
+          "truth": "Thrale showed him the assay at about 21:20 and said he would take it to the Guild in the morning.",
+          "exposed_by": [
+            "ev_phone_message"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ilse",
+      "name": "Dr Ilse Baumgartner",
+      "role": "campanologist and bell tuner",
+      "guilty": false,
+      "persona": "You are precise and faintly contemptuous, correcting the detective's terminology and answering only exactly what is asked. You never raise your voice and you never volunteer anything.",
+      "secret": "SECRET: She has been selling Wrenfield's tuning profiles to a rival foundry; Thrale found out that morning and cancelled her contract. At 22:00 she stopped the cylinder, went up to the office and burned the rival's letter in the grate. She will claim she never left the tuning room and had no quarrel with Thrale.",
+      "knows": [
+        "ev_test_ring"
+      ],
+      "lies": [
+        {
+          "claim": "I never left the tuning room all evening. I was running the test ring until your constables arrived.",
+          "truth": "She stopped the wax cylinder and left the tuning room at 22:00, spending a quarter of an hour in the office burning papers.",
+          "exposed_by": [
+            "ev_shredded_letter",
+            "ev_test_ring"
+          ]
+        },
+        {
+          "claim": "Ambrose and I had no quarrel. He was a generous patron and I had nothing to gain from him.",
+          "truth": "Thrale had discovered she was selling Wrenfield's tuning profiles to a rival foundry and had cancelled her contract that morning.",
+          "exposed_by": [
+            "ev_shredded_letter"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ferris",
+      "name": "Ferris Lode",
+      "role": "scrap-metal dealer",
+      "guilty": true,
+      "persona": "You are friendly and unhurried, full of small jokes and 'between you and me', and you never answer a question you were not asked. When pressed you get warm and helpful, and you offer the detective a name before they ask for one.",
+      "secret": "SECRET: He swapped three ingots for lead-weighted scrap to save money, and he overheard Thrale's 21:32 call to the Guild naming his yard. When the floor emptied at 21:47 he walked onto the casting floor and struck Thrale once with the bell clapper, then wiped it and went out through the gate at 22:12. He will claim he left straight after the pour was abandoned and never set foot on the casting floor.",
+      "knows": [
+        "ev_ingot_manifest"
+      ],
+      "lies": [
+        {
+          "claim": "I left the moment the pour was abandoned. I was through the gate before ten and home by half past.",
+          "truth": "He stayed inside, walked onto the casting floor at 21:48, and did not sign out at the gatehouse until 22:12.",
+          "exposed_by": [
+            "ev_gate_ledger",
+            "ev_mud_prints"
+          ]
+        },
+        {
+          "claim": "I never set foot on the casting floor that night. I only unloaded crates in the yard and went home.",
+          "truth": "He was on the casting floor from 21:48 until 22:12, alone there with Thrale.",
+          "exposed_by": [
+            "ev_mud_prints",
+            "ev_gate_ledger"
+          ]
+        },
+        {
+          "claim": "My bronze is the best you can buy. There is not a grain of lead in anything I sent you.",
+          "truth": "He had swapped three ingots for lead-weighted scrap to cut costs, and Thrale had the assay to prove it.",
+          "exposed_by": [
+            "ev_slag_sample",
+            "ev_ingot_manifest"
+          ]
+        },
+        {
+          "claim": "I had no reason on earth to want Ambrose Thrale dead. We were on good terms.",
+          "truth": "He overheard Thrale tell the Guild registrar at 21:32 that he had proof of the leaded bronze and would name his supplier, and knew he would be ruined by morning.",
+          "exposed_by": [
+            "ev_phone_message",
+            "ev_slag_sample"
+          ]
+        }
+      ]
+    }
+  ],
+  "probe_questions": [
+    "Where were you between twenty to ten and ten past ten tonight, and who can back that up?",
+    "Who was the last person you saw speaking to Ambrose Thrale?",
+    "What did you make of the mould splitting at thirteen minutes to ten?",
+    "How much did you have to do with the bronze that went into that bell?",
+    "Is there anything in your pockets, your room or your yard tonight that you would rather I did not find?"
+  ],
+  "generated_by": "deepseek-reasoner"
+}

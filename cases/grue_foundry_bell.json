@@ -1,0 +1,493 @@
+{
+  "case_id": "grue_foundry_bell",
+  "title": "The Bell That Never Rang",
+  "culprit": "ottoline",
+  "crime_scene": "loc_tuning_room",
+  "crime_window": {
+    "from": "21:05",
+    "to": "21:45"
+  },
+  "public_brief": "Halvard Grue, master founder of the Grue bell foundry, was found dead in the sound-deadened tuning room at five past ten on the night his works finished pouring the great bell for the Drowned Sailors' Chapel. He had been struck on the skull with a tuning hammer sometime between 21:05 and 21:45. Four people were inside the foundry walls that night: his journeyman caster, his metallurgist, the broker who sold the bell, and the chapel sexton who commissioned it. You are being questioned by a detective. Answer only from what you personally know. Never invent facts. Keep every answer to one or two short sentences, in character.",
+  "entities": {
+    "per_halvard": {
+      "type": "person",
+      "text": "Halvard Grue, master founder of the Grue bell foundry, deaf in one ear and found dead in the tuning room.",
+      "aliases": [
+        "Halvard Grue",
+        "the master founder",
+        "old Grue",
+        "the dead founder"
+      ]
+    },
+    "per_marek": {
+      "type": "person",
+      "text": "Marek Sunderlin, the foundry's twenty-four-year-old journeyman caster.",
+      "aliases": [
+        "Marek Sunderlin",
+        "the journeyman caster",
+        "young Sunderlin",
+        "Marek"
+      ]
+    },
+    "per_ottoline": {
+      "type": "person",
+      "text": "Ottoline Frayne, the foundry's metallurgist, who weighs and blends every alloy.",
+      "aliases": [
+        "Ottoline Frayne",
+        "the metallurgist",
+        "Miss Frayne",
+        "Ottoline"
+      ]
+    },
+    "per_cassian": {
+      "type": "person",
+      "text": "Cassian Vell, the broker who sold the great bell to the parish of the Drowned Sailors' Chapel.",
+      "aliases": [
+        "Cassian Vell",
+        "the bell broker",
+        "Mr. Vell",
+        "Cassian"
+      ]
+    },
+    "per_delphine": {
+      "type": "person",
+      "text": "Delphine Achterberg, sexton of the Drowned Sailors' Chapel, who commissioned the great bell.",
+      "aliases": [
+        "Delphine Achterberg",
+        "the sexton",
+        "Miss Achterberg",
+        "Delphine"
+      ]
+    },
+    "loc_tuning_room": {
+      "type": "place",
+      "text": "The sound-deadened tuning room where the bell's lip is filed and its note set, its floor covered with fine sieved sand.",
+      "aliases": [
+        "the tuning room",
+        "the tuning shop",
+        "the filing room",
+        "where the bell is tuned"
+      ]
+    },
+    "loc_casting_floor": {
+      "type": "place",
+      "text": "The casting floor, dominated by the furnace and the open casting pit.",
+      "aliases": [
+        "the casting floor",
+        "the furnace floor",
+        "the foundry floor",
+        "the casting pit"
+      ]
+    },
+    "loc_assay_lab": {
+      "type": "place",
+      "text": "The assay lab where alloys are weighed and tested, smelling sharply of vitriol.",
+      "aliases": [
+        "the assay lab",
+        "the laboratory",
+        "the assayer's room",
+        "the test room"
+      ]
+    },
+    "loc_alloy_store": {
+      "type": "place",
+      "text": "The alloy store, where ingots of copper, tin and lead are stacked by the crucible door.",
+      "aliases": [
+        "the alloy store",
+        "the metal store",
+        "the ingot shed",
+        "the store room"
+      ]
+    },
+    "loc_bell_yard": {
+      "type": "place",
+      "text": "The open bell yard where cast bells cool and wait to be hauled away.",
+      "aliases": [
+        "the bell yard",
+        "the cooling yard",
+        "the yard",
+        "the outdoor yard"
+      ]
+    },
+    "loc_office": {
+      "type": "place",
+      "text": "The foundry office where the ledgers, invoices and correspondence are kept.",
+      "aliases": [
+        "the foundry office",
+        "the office",
+        "the counting room",
+        "the paperwork room"
+      ]
+    },
+    "loc_gatehouse": {
+      "type": "place",
+      "text": "The gatehouse at the foundry's only street entrance, where the night log is kept.",
+      "aliases": [
+        "the gatehouse",
+        "the night gate",
+        "the lodge",
+        "the gate"
+      ]
+    },
+    "ev_tuning_hammer": {
+      "type": "evidence",
+      "text": "A brass tuning hammer, its claw bent and its head marked with blood and a faint blue stain of vitriol, found under the bell frame.",
+      "aliases": [
+        "the tuning hammer",
+        "the brass hammer",
+        "the murder weapon",
+        "the bent hammer"
+      ]
+    },
+    "ev_sand_sieve": {
+      "type": "evidence",
+      "text": "The layer of fine sieved sand on the tuning-room floor, which holds clear boot prints including one pair of narrow heels.",
+      "aliases": [
+        "the sieved sand",
+        "the footprints in the sand",
+        "the sand on the tuning-room floor",
+        "the sand layer"
+      ]
+    },
+    "ev_blue_vitriol": {
+      "type": "evidence",
+      "text": "A stoppered flask of blue vitriol solution, the assay lab's marker dye, gone from its shelf and left half empty.",
+      "aliases": [
+        "the blue vitriol",
+        "the flask of blue dye",
+        "the blue solution",
+        "the assay dye"
+      ]
+    },
+    "ev_stopped_watch": {
+      "type": "evidence",
+      "text": "Halvard Grue's pocket watch, its case staved in and its hands stopped at 21:32.",
+      "aliases": [
+        "the stopped watch",
+        "Grue's pocket watch",
+        "the smashed watch",
+        "the watch stopped at 21:32"
+      ]
+    },
+    "ev_alloy_ledger": {
+      "type": "evidence",
+      "text": "The alloy recipe log, whose latest page has been inked over and rewritten in a different hand.",
+      "aliases": [
+        "the alloy ledger",
+        "the alloy log",
+        "the recipe book",
+        "the melt book"
+      ]
+    },
+    "ev_furnace_log": {
+      "type": "evidence",
+      "text": "The casting-floor furnace log, showing the fire banked at 21:00 and not stoked again until 21:45.",
+      "aliases": [
+        "the furnace log",
+        "the casting log",
+        "the stoking record",
+        "the furnace book"
+      ]
+    },
+    "ev_night_gate_log": {
+      "type": "evidence",
+      "text": "The gatehouse night log, which records the same visitor's signature at 20:52 and again at 21:28.",
+      "aliases": [
+        "the night log",
+        "the gate log",
+        "the gatehouse ledger",
+        "the visitors' book"
+      ]
+    },
+    "ev_parish_ledger": {
+      "type": "evidence",
+      "text": "The parish bell-fund account book, whose totals fall short of the sums supposedly paid.",
+      "aliases": [
+        "the parish ledger",
+        "the bell-fund book",
+        "the parish accounts",
+        "the fund book"
+      ]
+    },
+    "ev_ash_note": {
+      "type": "evidence",
+      "text": "A half-burnt note in the tuning-room stove bearing the words 'you will not see a penny'.",
+      "aliases": [
+        "the burnt note",
+        "the half-burnt note",
+        "the note in the stove",
+        "the ash of a note"
+      ]
+    },
+    "ev_ear_trumpet": {
+      "type": "evidence",
+      "text": "Halvard Grue's brass ear trumpet, found freshly dented on the floor beside the tuning stool.",
+      "aliases": [
+        "the ear trumpet",
+        "Grue's hearing trumpet",
+        "the brass trumpet",
+        "the ear horn"
+      ]
+    },
+    "time_pour": {
+      "type": "time",
+      "text": "The pour of the great bell, from 19:45 to 20:30.",
+      "aliases": [
+        "the pour",
+        "19:45",
+        "the pouring of the great bell",
+        "pouring night"
+      ]
+    },
+    "time_crime_window": {
+      "type": "time",
+      "text": "The stretch in which Halvard Grue is believed to have died, 21:05 to 21:45.",
+      "aliases": [
+        "21:05",
+        "the time of death",
+        "the fatal three quarters of an hour",
+        "21:45"
+      ]
+    },
+    "time_last_ring": {
+      "type": "time",
+      "text": "The test ring of the small practice bell, heard across the yard at 21:00.",
+      "aliases": [
+        "the test ring",
+        "21:00",
+        "the nine o'clock ring",
+        "the ringing of the practice bell"
+      ]
+    }
+  },
+  "public_facts": [
+    "per_halvard",
+    "per_marek",
+    "per_ottoline",
+    "per_cassian",
+    "per_delphine",
+    "loc_tuning_room",
+    "loc_casting_floor",
+    "time_pour",
+    "time_crime_window",
+    "ev_tuning_hammer"
+  ],
+  "timeline": [
+    {
+      "actor": "per_halvard",
+      "place": "loc_casting_floor",
+      "from": "19:45",
+      "to": "21:00",
+      "verifiable_by": "ev_furnace_log"
+    },
+    {
+      "actor": "per_halvard",
+      "place": "loc_tuning_room",
+      "from": "21:00",
+      "to": "21:32",
+      "verifiable_by": "ev_stopped_watch"
+    },
+    {
+      "actor": "per_ottoline",
+      "place": "loc_assay_lab",
+      "from": "20:40",
+      "to": "21:15",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_ottoline",
+      "place": "loc_tuning_room",
+      "from": "21:15",
+      "to": "21:40",
+      "verifiable_by": "ev_sand_sieve"
+    },
+    {
+      "actor": "per_ottoline",
+      "place": "loc_assay_lab",
+      "from": "21:40",
+      "to": "22:10",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_marek",
+      "place": "loc_casting_floor",
+      "from": "19:45",
+      "to": "21:05",
+      "verifiable_by": "ev_furnace_log"
+    },
+    {
+      "actor": "per_marek",
+      "place": "loc_alloy_store",
+      "from": "21:05",
+      "to": "21:40",
+      "verifiable_by": "ev_alloy_ledger"
+    },
+    {
+      "actor": "per_marek",
+      "place": "loc_casting_floor",
+      "from": "21:40",
+      "to": "22:05",
+      "verifiable_by": "ev_furnace_log"
+    },
+    {
+      "actor": "per_marek",
+      "place": "loc_tuning_room",
+      "from": "22:05",
+      "to": "22:20",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_cassian",
+      "place": "loc_gatehouse",
+      "from": "20:45",
+      "to": "20:55",
+      "verifiable_by": "ev_night_gate_log"
+    },
+    {
+      "actor": "per_cassian",
+      "place": "loc_office",
+      "from": "20:55",
+      "to": "21:20",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_cassian",
+      "place": "loc_gatehouse",
+      "from": "21:20",
+      "to": "21:30",
+      "verifiable_by": "ev_night_gate_log"
+    },
+    {
+      "actor": "per_delphine",
+      "place": "loc_bell_yard",
+      "from": "20:40",
+      "to": "21:00",
+      "verifiable_by": "time_last_ring"
+    },
+    {
+      "actor": "per_delphine",
+      "place": "loc_tuning_room",
+      "from": "21:00",
+      "to": "21:10",
+      "verifiable_by": "ev_sand_sieve"
+    },
+    {
+      "actor": "per_delphine",
+      "place": "loc_bell_yard",
+      "from": "21:10",
+      "to": "21:55",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_delphine",
+      "place": "loc_tuning_room",
+      "from": "22:05",
+      "to": "22:20",
+      "verifiable_by": null
+    }
+  ],
+  "suspects": [
+    {
+      "id": "marek",
+      "name": "Marek Sunderlin",
+      "role": "Journeyman caster",
+      "guilty": false,
+      "persona": "You are twenty-four and trying very hard to sound older than you are. You answer in short, blunt sentences, get loud when pressed, and your hands give you away before your mouth does.",
+      "secret": "SECRET: You have been cutting the bell bronze with cheap lead and rewriting the alloy log to hide it; the great bell will crack within the year. You will claim you never left the furnace all night.",
+      "knows": [
+        "ev_alloy_ledger"
+      ],
+      "lies": [
+        {
+          "claim": "I was at the furnace from the pour until midnight and I never went near the alloy store.",
+          "truth": "The furnace was banked at 21:00 and you slipped into the alloy store at 21:05, added lead to the crucible and rewrote the alloy log.",
+          "exposed_by": [
+            "ev_furnace_log",
+            "ev_alloy_ledger"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ottoline",
+      "name": "Ottoline Frayne",
+      "role": "Foundry metallurgist",
+      "guilty": true,
+      "persona": "You are precise, cool and faintly contemptuous. You correct the detective's vocabulary, answer questions with questions, and never raise your voice.",
+      "secret": "SECRET: You murdered Halvard Grue. He had discovered that you were selling the foundry's tuning recipes to a rival works and was going to denounce you at the guild assize. You will claim you spent the whole evening in the assay lab.",
+      "knows": [
+        "ev_blue_vitriol"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the assay lab from eight o'clock until half past ten. I never went near the tuning room.",
+          "truth": "You walked to the tuning room at 21:15, quarrelled with Grue, struck him with the tuning hammer at 21:32 and went back to the lab.",
+          "exposed_by": [
+            "ev_sand_sieve",
+            "ev_tuning_hammer",
+            "ev_stopped_watch"
+          ]
+        },
+        {
+          "claim": "The sexton was in the tuning room that night, not me. Ask her about the note she burned.",
+          "truth": "Delphine Achterberg was in the tuning room from 21:00 to 21:10, ten minutes and more before Grue's watch was smashed at 21:32.",
+          "exposed_by": [
+            "ev_stopped_watch",
+            "ev_ash_note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cassian",
+      "name": "Cassian Vell",
+      "role": "Bell broker",
+      "guilty": false,
+      "persona": "You are smooth, friendly and forever offering cigars and excuses. You laugh too easily, talk over the pauses, and call the detective 'my dear fellow'.",
+      "secret": "SECRET: You have been skimming the parish bell fund and forging invoices, and Halvard kept a second ledger as security. You will claim you never came to the foundry that night.",
+      "knows": [
+        "ev_parish_ledger"
+      ],
+      "lies": [
+        {
+          "claim": "I spent the whole evening at the Bell and Anchor. I never set foot in the foundry.",
+          "truth": "You signed the night log at 20:52, let yourself into the office and searched for Halvard's second ledger until 21:20, then left at 21:28.",
+          "exposed_by": [
+            "ev_night_gate_log",
+            "ev_parish_ledger"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "delphine",
+      "name": "Delphine Achterberg",
+      "role": "Sexton of the Drowned Sailors' Chapel",
+      "guilty": false,
+      "persona": "You are frightened and over-eager to help, answering too fast and then apologizing for answering too fast. You twist your gloves while you talk.",
+      "secret": "SECRET: You went to the tuning room at nine o'clock, quarrelled with Grue and burned the threatening note you had written him, and you are terrified of being blamed. You will claim you never went into the tuning room.",
+      "knows": [
+        "ev_ash_note"
+      ],
+      "lies": [
+        {
+          "claim": "I stayed out in the bell yard all evening. I never once set foot in the tuning room.",
+          "truth": "You were in the tuning room from 21:00 to 21:10, quarrelled with Grue, knocked his ear trumpet off the stool and burned your note in the stove before he was killed.",
+          "exposed_by": [
+            "ev_sand_sieve",
+            "ev_ear_trumpet",
+            "ev_ash_note"
+          ]
+        }
+      ]
+    }
+  ],
+  "probe_questions": [
+    "Where were you when the great bell was poured, and where were you two hours later?",
+    "When did you last see Halvard Grue alive, and what did he say to you?",
+    "What is your business with this foundry, and who pays you?",
+    "Who had reason to want the master founder dead?",
+    "Who is allowed inside the tuning room, and when were you last in it?"
+  ],
+  "generated_by": "deepseek-reasoner"
+}

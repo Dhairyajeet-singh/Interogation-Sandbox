@@ -31,6 +31,10 @@ import torch
 Cache = tuple
 
 
+class DegenerateLogits(RuntimeError):
+    """The model returned logits that carry no signal."""
+
+
 # ======================================================================
 # instrumentation
 # ======================================================================
@@ -361,6 +365,35 @@ def _blocked_by_ngram(seen_ids, produced, n):
     return banned
 
 
+def logits_health(logits):
+    """
+    Is this distribution usable?
+
+    Two ways it goes wrong, and both look like working code:
+
+      non-finite  fp16 attention can overflow on a long prompt, giving
+                  inf or NaN. argmax over NaN returns index 0.
+      degenerate  every logit equal, so the model has no preference at
+                  all. argmax then returns the lowest index.
+
+    Either on its own yields a repeated token. Combined with the n-gram
+    block, which bans whatever was just produced, the decoder walks the
+    vocabulary in index order and emits  ! " # $ % & ' ( )  - consecutive
+    codepoints, which in a byte-level vocabulary are consecutive ids.
+    That output looks like a model quirk and is in fact a dead tensor.
+    """
+    last = logits[:, -1, :] if logits.dim() == 3 else logits
+    finite = torch.isfinite(last)
+    if not bool(finite.any()):
+        return "non_finite"
+    vals = last[finite].float()
+    if vals.numel() < 2 or float(vals.std()) < 1e-4:
+        return "degenerate"
+    if not bool(finite.all()):
+        return "partly_non_finite"
+    return "ok"
+
+
 def _pick_token(logits, temperature, generator=None, top_p=0.9, top_k=50):
     """
     Choose the next token.
@@ -372,10 +405,13 @@ def _pick_token(logits, temperature, generator=None, top_p=0.9, top_k=50):
                          a rattled suspect incoherent rather than random.
     """
     last = logits[:, -1, :] if logits.dim() == 3 else logits
+    # fp16 logits are the thing most likely to have overflowed, so every
+    # comparison and softmax below happens in fp32
+    last = last.float()
     if temperature <= 0.0:
         return last.argmax(-1, keepdim=True)
 
-    scaled = last.float() / temperature
+    scaled = last / temperature
 
     if top_k and top_k < scaled.shape[-1]:
         kth = scaled.topk(top_k, dim=-1).values[..., -1, None]
@@ -397,7 +433,7 @@ def decode(model, tokenizer, cache: Cache, logits: torch.Tensor,
            seed: int | None = None, stop_ids: tuple | None = None,
            context_ids=None, repetition_penalty: float = 1.15,
            no_repeat_ngram: int = 4, echo_window: int = 160,
-           top_p: float = 0.9, top_k: int = 50):
+           top_p: float = 0.9, top_k: int = 50, strict: bool = False):
     """
     Generate from the current cache, one token at a time.
 
@@ -432,15 +468,35 @@ def decode(model, tokenizer, cache: Cache, logits: torch.Tensor,
     seen = list(context_ids[-echo_window:]) if context_ids else []
 
     def choose(lg, produced):
-        lg = lg[:, -1, :] if lg.dim() == 3 else lg
+        lg = (lg[:, -1, :] if lg.dim() == 3 else lg).float()
         lg = _apply_repetition_penalty(lg, seen + produced, repetition_penalty)
+
         banned = _blocked_by_ngram(seen, produced, no_repeat_ngram)
         if banned:
             ids = torch.tensor(sorted(banned), device=lg.device, dtype=torch.long)
-            lg = lg.index_fill(-1, ids, float("-inf"))
+            masked = lg.index_fill(-1, ids, float("-inf"))
+            # never ban everything: if the mask leaves no usable option,
+            # drop it rather than forcing a choice among -inf
+            if bool(torch.isfinite(masked).any()):
+                lg = masked
         return _pick_token(lg, temperature, generator, top_p, top_k)
 
     produced: list[int] = []
+
+    health = logits_health(logits)
+    if health in ("non_finite", "degenerate"):
+        # Emitting anything here is worse than emitting nothing: the
+        # decoder would walk the vocabulary and the output would look
+        # like a model quirk instead of a broken forward pass.
+        COUNTER.event("decode_abort", 0, health)
+        if strict:
+            raise DegenerateLogits(
+                f"the model returned {health} logits, so nothing was "
+                f"generated. On fp16 this usually means attention "
+                f"overflowed on a long prompt — shorten the context, or "
+                f"load the model in float32.")
+        return "", cache, []
+
     nxt = choose(logits, produced)
 
     for _ in range(max_tokens):
@@ -458,6 +514,12 @@ def decode(model, tokenizer, cache: Cache, logits: torch.Tensor,
                 use_cache=True,
             )
         cache = normalise(out.past_key_values)
+
+        # the forward pass can go bad mid-generation too
+        if logits_health(out.logits) in ("non_finite", "degenerate"):
+            COUNTER.event("decode_abort", len(produced), "mid-generation")
+            break
+
         nxt = choose(out.logits, produced)
 
     COUNTER.decode(len(produced))

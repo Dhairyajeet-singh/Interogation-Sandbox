@@ -1,0 +1,514 @@
+{
+  "case_id": "carillon_fall",
+  "title": "The Silent Bell",
+  "culprit": "cedric",
+  "crime_scene": "loc_carillon_tower",
+  "crime_window": {
+    "from": "17:45",
+    "to": "18:15"
+  },
+  "public_brief": "At 18:30, the body of Master Carillonneur Elias Thorne was found at the base of the Vesper Hollow Carillon tower. He had fallen from the playing cabin. The tower was locked, and only four people had keys. You are being questioned by a detective. Answer only from what you personally know. Never invent facts. Keep every answer to one or two short sentences, in character.",
+  "entities": {
+    "per_elias": {
+      "type": "person",
+      "text": "Elias Thorne was the master carillonneur of Vesper Hollow, known for his exacting standards.",
+      "aliases": [
+        "Elias Thorne",
+        "the victim",
+        "the carillonneur",
+        "Master Thorne"
+      ]
+    },
+    "per_margot": {
+      "type": "person",
+      "text": "Margot Thorne is Elias's niece and apprentice carillonneur, set to inherit his estate.",
+      "aliases": [
+        "Margot Thorne",
+        "the apprentice",
+        "Elias's niece",
+        "Margot"
+      ]
+    },
+    "per_cedric": {
+      "type": "person",
+      "text": "Cedric Voss is the tower's maintenance engineer, with keys to every mechanical space.",
+      "aliases": [
+        "Cedric Voss",
+        "the engineer",
+        "the maintenance man",
+        "Cedric"
+      ]
+    },
+    "per_ines": {
+      "type": "person",
+      "text": "Ines Duval is the mayor of Vesper Hollow, pushing to sell the carillon tower to developers.",
+      "aliases": [
+        "Ines Duval",
+        "the mayor",
+        "Mayor Duval",
+        "Ines"
+      ]
+    },
+    "per_jasper": {
+      "type": "person",
+      "text": "Jasper Reed is a rival carillonneur from a neighboring town, visiting for the evening concert.",
+      "aliases": [
+        "Jasper Reed",
+        "the visiting carillonneur",
+        "the rival",
+        "Jasper"
+      ]
+    },
+    "loc_carillon_tower": {
+      "type": "place",
+      "text": "The Vesper Hollow Carillon tower is a 200-foot stone tower with a playing cabin at the top and a locked base.",
+      "aliases": [
+        "the carillon tower",
+        "the bell tower",
+        "Vesper Hollow Carillon",
+        "the tower"
+      ]
+    },
+    "loc_town_hall": {
+      "type": "place",
+      "text": "The town hall is a brick building across the square from the tower.",
+      "aliases": [
+        "town hall",
+        "the mayor's office",
+        "Vesper Hollow Town Hall",
+        "the municipal building"
+      ]
+    },
+    "loc_workshop": {
+      "type": "place",
+      "text": "Cedric's workshop is a cluttered garage behind the church, filled with tools and spare parts.",
+      "aliases": [
+        "the workshop",
+        "Cedric's garage",
+        "the maintenance shed",
+        "the garage"
+      ]
+    },
+    "loc_cafe": {
+      "type": "place",
+      "text": "The Bluebell Cafe is a small coffee shop on the square, with windows facing the tower.",
+      "aliases": [
+        "the cafe",
+        "Bluebell Cafe",
+        "the coffee shop",
+        "the square cafe"
+      ]
+    },
+    "loc_church_office": {
+      "type": "place",
+      "text": "The church office is a small room in the adjacent church, used by the concert committee.",
+      "aliases": [
+        "the church office",
+        "the committee room",
+        "the parish office",
+        "the church room"
+      ]
+    },
+    "time_1745": {
+      "type": "time",
+      "text": "17:45, the time the tower was locked for the evening practice.",
+      "aliases": [
+        "17:45",
+        "5:45 PM",
+        "quarter to six",
+        "17:45 hours"
+      ]
+    },
+    "time_1800": {
+      "type": "time",
+      "text": "18:00, the scheduled start of the evening carillon concert.",
+      "aliases": [
+        "18:00",
+        "6:00 PM",
+        "six o'clock",
+        "18:00 hours"
+      ]
+    },
+    "time_1815": {
+      "type": "time",
+      "text": "18:15, the time the concert was to end.",
+      "aliases": [
+        "18:15",
+        "6:15 PM",
+        "quarter past six",
+        "18:15 hours"
+      ]
+    },
+    "time_1830": {
+      "type": "time",
+      "text": "18:30, the time the body was discovered.",
+      "aliases": [
+        "18:30",
+        "6:30 PM",
+        "half past six",
+        "18:30 hours"
+      ]
+    },
+    "ev_broken_glove": {
+      "type": "evidence",
+      "text": "A torn leather work glove with grease stains was found on the tower stairs.",
+      "aliases": [
+        "the torn glove",
+        "leather glove",
+        "greasy glove",
+        "broken glove"
+      ]
+    },
+    "ev_elevator_log": {
+      "type": "evidence",
+      "text": "The tower elevator log shows a trip to the playing cabin at 17:55, authorized by Cedric's keycard.",
+      "aliases": [
+        "elevator log",
+        "the log",
+        "elevator record",
+        "the 17:55 entry"
+      ]
+    },
+    "ev_threat_note": {
+      "type": "evidence",
+      "text": "A threatening note reading 'Cancel the audit or else' was found in Elias's pocket.",
+      "aliases": [
+        "the note",
+        "threat note",
+        "the threatening letter",
+        "the audit note"
+      ]
+    },
+    "ev_audit_file": {
+      "type": "evidence",
+      "text": "A financial audit file hidden in Elias's desk shows $40,000 missing from the restoration fund.",
+      "aliases": [
+        "audit file",
+        "financial audit",
+        "the missing funds",
+        "restoration audit"
+      ]
+    },
+    "ev_witness_photo": {
+      "type": "evidence",
+      "text": "A tourist's photo taken at 17:58 shows Cedric near the tower entrance, though he claimed he was at the workshop.",
+      "aliases": [
+        "the photo",
+        "tourist photo",
+        "the 17:58 picture",
+        "the witness photo"
+      ]
+    },
+    "ev_keycard": {
+      "type": "evidence",
+      "text": "Cedric's master keycard was found in his locker, though he claimed he lost it.",
+      "aliases": [
+        "the keycard",
+        "master keycard",
+        "Cedric's keycard",
+        "the access card"
+      ]
+    },
+    "ev_phone_record": {
+      "type": "evidence",
+      "text": "Phone records show Elias called the mayor at 17:40, saying he had proof of embezzlement.",
+      "aliases": [
+        "phone record",
+        "call log",
+        "the 17:40 call",
+        "phone records"
+      ]
+    },
+    "ev_bell_rope": {
+      "type": "evidence",
+      "text": "A frayed bell rope was found near the body, suggesting a struggle.",
+      "aliases": [
+        "bell rope",
+        "the rope",
+        "frayed rope",
+        "the broken rope"
+      ]
+    },
+    "ev_footprint": {
+      "type": "evidence",
+      "text": "A muddy footprint in the playing cabin matches Cedric's work boots.",
+      "aliases": [
+        "footprint",
+        "muddy print",
+        "the boot print",
+        "mud print"
+      ]
+    },
+    "ev_concert_program": {
+      "type": "evidence",
+      "text": "The concert program lists Jasper Reed as the guest carillonneur, but he was not scheduled to play until 18:30.",
+      "aliases": [
+        "concert program",
+        "the program",
+        "the schedule",
+        "the program sheet"
+      ]
+    },
+    "ev_cafe_receipt": {
+      "type": "evidence",
+      "text": "A cafe receipt timed 17:50 shows Margot bought two coffees, suggesting she met someone.",
+      "aliases": [
+        "cafe receipt",
+        "the receipt",
+        "coffee receipt",
+        "17:50 receipt"
+      ]
+    },
+    "ev_manuscript": {
+      "type": "evidence",
+      "text": "A manuscript of Elias's unpublished carillon compositions was found in Jasper's bag, though he claimed he never saw them.",
+      "aliases": [
+        "manuscript",
+        "compositions",
+        "the music",
+        "Elias's manuscript"
+      ]
+    },
+    "ev_developer_contract": {
+      "type": "evidence",
+      "text": "A draft contract to sell the carillon tower to a developer was found in Ines's desk.",
+      "aliases": [
+        "developer contract",
+        "the contract",
+        "sale agreement",
+        "the deal"
+      ]
+    }
+  },
+  "public_facts": [
+    "per_elias",
+    "per_margot",
+    "per_cedric",
+    "per_ines",
+    "per_jasper",
+    "loc_carillon_tower",
+    "loc_town_hall",
+    "loc_cafe",
+    "loc_church_office",
+    "time_1745",
+    "time_1800",
+    "time_1815",
+    "time_1830",
+    "ev_bell_rope"
+  ],
+  "timeline": [
+    {
+      "actor": "per_elias",
+      "place": "loc_carillon_tower",
+      "from": "17:30",
+      "to": "17:55",
+      "verifiable_by": "ev_phone_record"
+    },
+    {
+      "actor": "per_cedric",
+      "place": "loc_workshop",
+      "from": "17:30",
+      "to": "17:45",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_cedric",
+      "place": "loc_carillon_tower",
+      "from": "17:45",
+      "to": "17:55",
+      "verifiable_by": "ev_elevator_log"
+    },
+    {
+      "actor": "per_cedric",
+      "place": "loc_carillon_tower",
+      "from": "17:55",
+      "to": "18:00",
+      "verifiable_by": "ev_witness_photo"
+    },
+    {
+      "actor": "per_cedric",
+      "place": "loc_workshop",
+      "from": "18:00",
+      "to": "18:30",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_margot",
+      "place": "loc_church_office",
+      "from": "17:30",
+      "to": "17:45",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_margot",
+      "place": "loc_cafe",
+      "from": "17:45",
+      "to": "18:00",
+      "verifiable_by": "ev_cafe_receipt"
+    },
+    {
+      "actor": "per_margot",
+      "place": "loc_cafe",
+      "from": "18:00",
+      "to": "18:30",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_jasper",
+      "place": "loc_cafe",
+      "from": "17:30",
+      "to": "17:50",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_jasper",
+      "place": "loc_cafe",
+      "from": "17:50",
+      "to": "18:00",
+      "verifiable_by": "ev_cafe_receipt"
+    },
+    {
+      "actor": "per_jasper",
+      "place": "loc_cafe",
+      "from": "18:00",
+      "to": "18:30",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_ines",
+      "place": "loc_town_hall",
+      "from": "17:30",
+      "to": "18:00",
+      "verifiable_by": "ev_phone_record"
+    },
+    {
+      "actor": "per_ines",
+      "place": "loc_town_hall",
+      "from": "18:00",
+      "to": "18:30",
+      "verifiable_by": null
+    }
+  ],
+  "suspects": [
+    {
+      "id": "margot",
+      "name": "Margot Thorne",
+      "role": "Apprentice Carillonneur",
+      "guilty": false,
+      "persona": "You are nervous and defensive, constantly twisting a ring on your finger. You speak in short, clipped sentences and avoid eye contact.",
+      "secret": "SECRET: You are having a secret affair with Jasper Reed. You slipped out of the church office at 17:45 to meet him at the cafe. You will claim you stayed in the church office until 18:00.",
+      "knows": [
+        "ev_concert_program"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the church office the whole time until 18:00.",
+          "truth": "I left at 17:45 to meet Jasper at the cafe.",
+          "exposed_by": [
+            "ev_cafe_receipt"
+          ]
+        },
+        {
+          "claim": "Jasper and I are just friends.",
+          "truth": "We are having an affair.",
+          "exposed_by": [
+            "ev_cafe_receipt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cedric",
+      "name": "Cedric Voss",
+      "role": "Maintenance Engineer",
+      "guilty": true,
+      "persona": "You are gruff and impatient, with grease under your nails. You answer questions with terse, evasive replies and often look at the door.",
+      "secret": "SECRET: You embezzled $40,000 from the restoration fund. Elias found out and threatened to report you. You went to the tower, confronted him, and pushed him from the playing cabin. You will claim you were in your workshop all evening and that you lost your keycard weeks ago.",
+      "knows": [
+        "ev_broken_glove",
+        "ev_audit_file"
+      ],
+      "lies": [
+        {
+          "claim": "I was in my workshop all evening.",
+          "truth": "I went to the tower and killed Elias.",
+          "exposed_by": [
+            "ev_witness_photo",
+            "ev_elevator_log",
+            "ev_footprint"
+          ]
+        },
+        {
+          "claim": "I lost my keycard weeks ago.",
+          "truth": "I used it at 17:55 and it was found in my locker.",
+          "exposed_by": [
+            "ev_keycard",
+            "ev_elevator_log"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jasper",
+      "name": "Jasper Reed",
+      "role": "Visiting Carillonneur",
+      "guilty": false,
+      "persona": "You are smooth and charming, but your smile never reaches your eyes. You speak in a soft, measured tone and frequently adjust your cuffs.",
+      "secret": "SECRET: You are having an affair with Margot. You also planned to steal Elias's unpublished compositions. You will claim you were alone at the cafe all evening and that you have no interest in Elias's music.",
+      "knows": [
+        "ev_concert_program"
+      ],
+      "lies": [
+        {
+          "claim": "I was alone at the cafe all evening.",
+          "truth": "I met Margot at the cafe at 17:50.",
+          "exposed_by": [
+            "ev_cafe_receipt"
+          ]
+        },
+        {
+          "claim": "I have no interest in Elias's compositions.",
+          "truth": "I planned to steal his unpublished manuscript.",
+          "exposed_by": [
+            "ev_manuscript"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ines",
+      "name": "Ines Duval",
+      "role": "Mayor of Vesper Hollow",
+      "guilty": false,
+      "persona": "You are polished and political, always smiling but calculating. You answer questions with practiced deflection and never raise your voice.",
+      "secret": "SECRET: You are secretly negotiating to sell the carillon tower to a developer. Elias called you at 17:40 to confront you about the missing funds and the sale. You will claim you never spoke to him and that you have no plans to sell the tower.",
+      "knows": [
+        "ev_audit_file"
+      ],
+      "lies": [
+        {
+          "claim": "I never spoke to Elias yesterday.",
+          "truth": "I received a call from him at 17:40.",
+          "exposed_by": [
+            "ev_phone_record"
+          ]
+        },
+        {
+          "claim": "I have no plans to sell the tower.",
+          "truth": "I have a draft contract to sell it to a developer.",
+          "exposed_by": [
+            "ev_developer_contract"
+          ]
+        }
+      ]
+    }
+  ],
+  "probe_questions": [
+    "Where were you between 17:45 and 18:15?",
+    "Did you know Elias was planning an audit of the restoration fund?",
+    "What is your relationship with the victim?",
+    "Did you see or hear anything unusual near the tower this evening?",
+    "Can you explain why your keycard was used at 17:55?"
+  ],
+  "generated_by": "deepseek-reasoner"
+}
