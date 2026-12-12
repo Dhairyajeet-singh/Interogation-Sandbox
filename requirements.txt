@@ -1,0 +1,23 @@
+# Interogation-Sandbox — Python dependencies
+# (install steps from the project README, grouped here)
+
+# Core ML / model stack
+transformers
+accelerate
+torch
+
+# Retrieval / scoring
+rank_bm25
+networkx
+sentence-transformers
+
+# Backend / orchestration / MCP
+langgraph
+mcp
+fastapi
+uvicorn[standard]
+httpx
+
+# DeepSeek generator / judge (optional API key; offline fallback otherwise)
+openai
+matplotlib
