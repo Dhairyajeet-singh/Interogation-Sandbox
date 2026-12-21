@@ -1,0 +1,410 @@
+{
+  "case_id": "hollowmere_bell_cold_shut",
+  "title": "The Cold Shut at Hollowmere",
+  "culprit": "odile",
+  "crime_scene": "loc_tuning_room",
+  "crime_window": {
+    "from": "21:15",
+    "to": "21:40"
+  },
+  "public_brief": "Hollowmere Bell Foundry has just cast a great bell for the cathedral at St. Cuthbert's, and last night it hung on its test frame in the tuning room awaiting its final check. At 21:45 Hesper Bly came down from the belfry and found Alban Roche, the master founder, dead on the tuning-room floor, struck once on the head. Only three other people were on the premises: Odile Marchetti, the apprentice tuner; Teodor Vance, the foundry partner; and Bly herself. You are being questioned by a detective. Answer only from what you personally know. Never invent facts. Keep every answer to one or two short sentences, in character.",
+  "entities": {
+    "loc_tuning_room": {
+      "type": "place",
+      "text": "The tuning room at the top of the foundry tower, where the great bell hangs on its iron test frame.",
+      "aliases": [
+        "the tuning room",
+        "the tuning floor",
+        "the bell-testing chamber",
+        "the room where the great bell hangs"
+      ]
+    },
+    "loc_casting_floor": {
+      "type": "place",
+      "text": "The casting floor at ground level, its paving buried under red moulding sand and wet clay slurry.",
+      "aliases": [
+        "the casting floor",
+        "the foundry floor",
+        "the pour floor",
+        "where the molds are poured"
+      ]
+    },
+    "loc_belfry": {
+      "type": "place",
+      "text": "The belfry above the tuning room, home to the foundry's own old tower bell and a tone recorder.",
+      "aliases": [
+        "the belfry",
+        "the ringing chamber",
+        "the tower loft",
+        "the bell loft"
+      ]
+    },
+    "loc_counting_house": {
+      "type": "place",
+      "text": "The little counting house behind the moulding shop, where the foundry's ledgers and its cast-iron stove are kept.",
+      "aliases": [
+        "the counting house",
+        "the foundry office",
+        "Vance's office",
+        "the bookkeeping room"
+      ]
+    },
+    "loc_yard": {
+      "type": "place",
+      "text": "The walled loading yard behind the foundry, entered through a gate fitted with a keycard reader.",
+      "aliases": [
+        "the loading yard",
+        "the foundry yard",
+        "the rear yard",
+        "the cart yard"
+      ]
+    },
+    "per_alban": {
+      "type": "person",
+      "text": "Alban Roche, the master founder, was found dead in the tuning room at 21:45 with a single blow to the head.",
+      "aliases": [
+        "Alban Roche",
+        "Alban",
+        "Mr. Roche",
+        "the master founder"
+      ]
+    },
+    "per_odile": {
+      "type": "person",
+      "text": "Odile Marchetti, twenty-four, is the apprentice bell tuner who works the casting floor and the tuning rack.",
+      "aliases": [
+        "Odile Marchetti",
+        "Odile",
+        "Miss Marchetti",
+        "the apprentice tuner"
+      ]
+    },
+    "per_teodor": {
+      "type": "person",
+      "text": "Teodor Vance is the foundry's partner and bookkeeper, and keeps the counting house and its ledgers.",
+      "aliases": [
+        "Teodor Vance",
+        "Teodor",
+        "Mr. Vance",
+        "the foundry partner"
+      ]
+    },
+    "per_hesper": {
+      "type": "person",
+      "text": "Hesper Bly is the visiting bell expert who came to pass the great bell and who found the body.",
+      "aliases": [
+        "Hesper Bly",
+        "Hesper",
+        "Miss Bly",
+        "the visiting campanologist"
+      ]
+    },
+    "time_2050": {
+      "type": "time",
+      "text": "Ten minutes to nine in the evening, when Hesper Bly actually arrived at the foundry gate.",
+      "aliases": [
+        "20:50",
+        "ten minutes to nine",
+        "eight fifty at night"
+      ]
+    },
+    "time_2115": {
+      "type": "time",
+      "text": "A quarter past nine in the evening, the earliest moment the blow could have been struck.",
+      "aliases": [
+        "21:15",
+        "quarter past nine",
+        "nine fifteen in the evening"
+      ]
+    },
+    "time_2130": {
+      "type": "time",
+      "text": "Half past nine at night, when the old tower bell was rung once.",
+      "aliases": [
+        "21:30",
+        "half past nine",
+        "nine thirty at night"
+      ]
+    },
+    "time_2145": {
+      "type": "time",
+      "text": "A quarter to ten at night, when the body was found and the alarm raised.",
+      "aliases": [
+        "21:45",
+        "quarter to ten",
+        "nine forty-five at night"
+      ]
+    },
+    "ev_clay_footprints": {
+      "type": "evidence",
+      "text": "A line of wet red casting sand runs from the casting floor up the tower stair to the tuning room door, in a small bootprint matching the pair Odile Marchetti wore last night.",
+      "aliases": [
+        "the clay footprints",
+        "the sandy boot tracks",
+        "the red clay tracks on the stair",
+        "the wet boot prints"
+      ]
+    },
+    "ev_tuning_hammer": {
+      "type": "evidence",
+      "text": "A short bronze tuning hammer was found under the great bell's frame, wiped clean but with a dried dark trace in the head joint.",
+      "aliases": [
+        "the tuning hammer",
+        "the small bronze hammer",
+        "the hammer under the bell frame",
+        "the bell tuner's hammer"
+      ]
+    },
+    "ev_rack_dust_outline": {
+      "type": "evidence",
+      "text": "The dust on the tuning-hammer rack shows a clean rectangle where the hammer was lifted off its hook recently.",
+      "aliases": [
+        "the clean patch on the hammer rack",
+        "the dust outline on the rack",
+        "the gap in the dust",
+        "the empty hook outline"
+      ]
+    },
+    "ev_gate_log": {
+      "type": "evidence",
+      "text": "The yard gate's keycard reader log records Vance's badge at the yard gate at 21:22 and again at 21:44.",
+      "aliases": [
+        "the gate keycard log",
+        "the yard gate reader",
+        "the keycard record",
+        "the badge log"
+      ]
+    },
+    "ev_ledger_scraps": {
+      "type": "evidence",
+      "text": "Charred scraps pulled from the counting-house stove grate are the torn-out bronze-stock pages of the foundry ledger, and the figures are still readable.",
+      "aliases": [
+        "the burned ledger scraps",
+        "the charred pages in the stove",
+        "the scorched stock ledger",
+        "the ash in the counting-house stove"
+      ]
+    },
+    "ev_plaster_dust": {
+      "type": "evidence",
+      "text": "A fine white plaster smear clings to the great bell's crown staples and the tuning platform, and it is a plaster the foundry never uses.",
+      "aliases": [
+        "the white plaster dust",
+        "the plaster smear on the bell",
+        "the plaster residue",
+        "the white powder on the crown"
+      ]
+    },
+    "ev_sound_tape": {
+      "type": "evidence",
+      "text": "The belfry's tone recorder strip shows the old tower bell struck once, at 21:30, and silent for the rest of the evening.",
+      "aliases": [
+        "the tone recorder strip",
+        "the belfry recorder tape",
+        "the sound recorder tape",
+        "the bell-strike record"
+      ]
+    },
+    "ev_cold_shut": {
+      "type": "evidence",
+      "text": "A hairline cold shut is chalked on the great bell's rim, and beside it in Roche's hand: 'melt short of tin - O.M. knew.'",
+      "aliases": [
+        "the chalked cold shut",
+        "the flaw on the bell rim",
+        "Roche's chalk note",
+        "the tin-short note"
+      ]
+    },
+    "ev_retainer_letter": {
+      "type": "evidence",
+      "text": "A letter in Hesper Bly's valise from Meridian Bell Works offers her payment for a plaster pattern of the Hollowmere crown.",
+      "aliases": [
+        "the retainer letter",
+        "the Meridian letter",
+        "the letter in her valise",
+        "the commission letter"
+      ]
+    }
+  },
+  "public_facts": [
+    "per_alban",
+    "per_odile",
+    "per_teodor",
+    "per_hesper",
+    "loc_tuning_room",
+    "loc_casting_floor",
+    "loc_belfry",
+    "loc_counting_house",
+    "loc_yard",
+    "time_2145",
+    "ev_sound_tape"
+  ],
+  "timeline": [
+    {
+      "actor": "per_odile",
+      "place": "loc_casting_floor",
+      "from": "20:30",
+      "to": "21:10",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_odile",
+      "place": "loc_tuning_room",
+      "from": "21:15",
+      "to": "21:35",
+      "verifiable_by": "ev_clay_footprints"
+    },
+    {
+      "actor": "per_odile",
+      "place": "loc_casting_floor",
+      "from": "21:35",
+      "to": "22:00",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_teodor",
+      "place": "loc_counting_house",
+      "from": "20:45",
+      "to": "21:20",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_teodor",
+      "place": "loc_yard",
+      "from": "21:20",
+      "to": "21:45",
+      "verifiable_by": "ev_gate_log"
+    },
+    {
+      "actor": "per_teodor",
+      "place": "loc_counting_house",
+      "from": "21:45",
+      "to": "22:05",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_hesper",
+      "place": "loc_tuning_room",
+      "from": "20:55",
+      "to": "21:10",
+      "verifiable_by": "ev_plaster_dust"
+    },
+    {
+      "actor": "per_hesper",
+      "place": "loc_belfry",
+      "from": "21:10",
+      "to": "21:45",
+      "verifiable_by": "ev_sound_tape"
+    },
+    {
+      "actor": "per_hesper",
+      "place": "loc_tuning_room",
+      "from": "21:45",
+      "to": "22:00",
+      "verifiable_by": null
+    }
+  ],
+  "suspects": [
+    {
+      "id": "odile",
+      "name": "Odile Marchetti",
+      "role": "apprentice bell tuner",
+      "guilty": true,
+      "persona": "You answer quickly and a little too brightly, filling silences with chatter about your work; when pressed you turn sharp and start correcting the questioner's vocabulary.",
+      "secret": "SECRET: You have been skimming tin from the melt and selling it; the melt ran short and the great bell came out with a cold shut, and Roche chalked the flaw and told you he would send for the constable at dawn. You struck him with the tuning hammer at about 21:20, wiped it, shoved it under the bell frame, and scuffed out your tracks at the tuning room door. You will claim you never left the casting floor and that the hammer never left its hook.",
+      "knows": [
+        "ev_tuning_hammer",
+        "ev_cold_shut",
+        "per_alban",
+        "loc_casting_floor",
+        "loc_tuning_room"
+      ],
+      "lies": [
+        {
+          "claim": "I never went up to the tuning room last night; I was on the casting floor from half past eight until they found him.",
+          "truth": "She climbed the tower stair just after 21:10 and was in the tuning room from 21:15 to 21:35, where she killed Roche.",
+          "exposed_by": [
+            "ev_clay_footprints"
+          ]
+        },
+        {
+          "claim": "That tuning hammer has hung on its hook all evening and nobody has touched it.",
+          "truth": "She lifted the tuning hammer off its hook at about 21:15, struck Roche with it, wiped it, and pushed it under the bell frame.",
+          "exposed_by": [
+            "ev_rack_dust_outline",
+            "ev_tuning_hammer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "teodor",
+      "name": "Teodor Vance",
+      "role": "foundry partner and bookkeeper",
+      "guilty": false,
+      "persona": "You are smooth, dry and faintly condescending, answering questions with questions about paperwork, and you sweat whenever the counting-house stove is mentioned.",
+      "secret": "SECRET: You have been quietly selling the foundry's surplus tin and bronze ingots to a scrap dealer and pocketing the money, and you burned the stock ledger pages in the counting-house stove. You will claim you sat at your desk from eight o'clock until the alarm and never once stepped into the yard.",
+      "knows": [
+        "loc_counting_house",
+        "loc_yard",
+        "per_alban"
+      ],
+      "lies": [
+        {
+          "claim": "I was at my desk in the counting house from eight o'clock until the alarm was raised, and I never stepped into the yard.",
+          "truth": "He was out in the loading yard from about 21:20 to 21:45, taking payment and helping a scrap dealer load ingots.",
+          "exposed_by": [
+            "ev_gate_log"
+          ]
+        },
+        {
+          "claim": "The bronze-stock ledger is complete and nothing has been burned in that stove for weeks.",
+          "truth": "He tore the stock pages out and fed them to the counting-house stove at about 21:05.",
+          "exposed_by": [
+            "ev_ledger_scraps"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hesper",
+      "name": "Hesper Bly",
+      "role": "visiting campanologist",
+      "guilty": false,
+      "persona": "You speak in precise, unhurried sentences and treat every question as a technical one; you go cold and clipped the moment anyone questions your credentials.",
+      "secret": "SECRET: You are not an independent campanologist but a paid scout for Meridian Bell Works, and you were pressing a plaster cast of the great bell's crown ornament to have it copied. You will claim you arrived, went straight up to the belfry, and never set foot in the tuning room.",
+      "knows": [
+        "loc_tuning_room",
+        "loc_belfry",
+        "per_alban",
+        "ev_retainer_letter",
+        "time_2130"
+      ],
+      "lies": [
+        {
+          "claim": "I went straight up to the belfry when I arrived and never set foot in the tuning room until I found him.",
+          "truth": "She was in the tuning room from about 20:55 to 21:10 pressing plaster onto the great bell's crown; Roche caught her and ordered her out, and he was alive when she left.",
+          "exposed_by": [
+            "ev_plaster_dust"
+          ]
+        },
+        {
+          "claim": "I am an independent campanologist engaged by the cathedral and I have no interest in copying anyone's bell.",
+          "truth": "She is a paid scout for Meridian Bell Works and was taking a plaster pattern of the Hollowmere crown.",
+          "exposed_by": [
+            "ev_retainer_letter",
+            "ev_plaster_dust"
+          ]
+        }
+      ]
+    }
+  ],
+  "probe_questions": [
+    "Where were you last night between a quarter past nine and a quarter to ten?",
+    "When did you last see Alban Roche alive, and where?",
+    "What was happening at the foundry yesterday evening?",
+    "Did you go into the tuning room at any point last night?",
+    "Who else was on the premises, and where were they?"
+  ],
+  "generated_by": "deepseek-reasoner"
+}

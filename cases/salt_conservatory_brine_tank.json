@@ -1,0 +1,332 @@
+{
+  "case_id": "salt_conservatory_brine_tank",
+  "title": "The Brine Tank at Low Tide",
+  "culprit": "tobias",
+  "crime_scene": "loc_brine_tank",
+  "crime_window": {
+    "from": "21:10",
+    "to": "21:30"
+  },
+  "public_brief": "Dr. Eleanor Mbeki, director of the Salt Conservatory, was found dead in the brine tank at 21:40. She had been struck with a brass hydrometer between 21:10 and 21:30. The conservatory's three remaining staff and visitors are Ines Calder\u00f3n, Tobias Vane, and Priya Nandakumar. You are being questioned by a detective. Answer only from what you personally know. Never invent facts. Keep every answer to one or two short sentences, in character.",
+  "entities": {
+    "loc_brine_tank": {
+      "type": "place",
+      "text": "The brine tank in the salt conservatory is where Dr. Mbeki was found.",
+      "aliases": [
+        "brine tank",
+        "saltwater tank",
+        "conservatory brine reservoir",
+        "the tank behind the fern wall"
+      ]
+    },
+    "loc_seed_vault": {
+      "type": "place",
+      "text": "The locked seed vault sits off the conservatory's north corridor.",
+      "aliases": [
+        "seed vault",
+        "germplasm vault",
+        "north seed room",
+        "locked seed repository"
+      ]
+    },
+    "loc_acoustic_booth": {
+      "type": "place",
+      "text": "The soundproof acoustic booth overlooks the conservatory floor.",
+      "aliases": [
+        "acoustic booth",
+        "soundproof listening booth",
+        "booth overlooking the conservatory",
+        "recording booth"
+      ]
+    },
+    "loc_gatehouse": {
+      "type": "place",
+      "text": "The security gatehouse controls the conservatory entrance.",
+      "aliases": [
+        "gatehouse",
+        "security gatehouse",
+        "entrance guardhouse",
+        "front gate office"
+      ]
+    },
+    "loc_office": {
+      "type": "place",
+      "text": "The conservatory office is where the director's paperwork is kept.",
+      "aliases": [
+        "conservatory office",
+        "director's office",
+        "admin office",
+        "glass office"
+      ]
+    },
+    "time_window": {
+      "type": "time",
+      "text": "The estimated time of death is between 21:10 and 21:30.",
+      "aliases": [
+        "21:10 to 21:30",
+        "between 21:10 and 21:30",
+        "the 21:10-21:30 death window",
+        "twenty-one ten to twenty-one thirty"
+      ]
+    },
+    "per_mbeki": {
+      "type": "person",
+      "text": "Dr. Eleanor Mbeki was the conservatory director and the victim.",
+      "aliases": [
+        "Dr. Eleanor Mbeki",
+        "Eleanor Mbeki",
+        "Dr. Mbeki",
+        "the conservatory director"
+      ]
+    },
+    "per_ines": {
+      "type": "person",
+      "text": "Ines Calder\u00f3n is the hydroponics curator.",
+      "aliases": [
+        "Ines Calder\u00f3n",
+        "Ines",
+        "the hydroponics curator",
+        "curator Calder\u00f3n"
+      ]
+    },
+    "per_tobias": {
+      "type": "person",
+      "text": "Tobias Vane is the night security technician.",
+      "aliases": [
+        "Tobias Vane",
+        "Tobias",
+        "the night security technician",
+        "technician Vane"
+      ]
+    },
+    "per_priya": {
+      "type": "person",
+      "text": "Priya Nandakumar is the visiting acoustician.",
+      "aliases": [
+        "Priya Nandakumar",
+        "Priya",
+        "the visiting acoustician",
+        "acoustician Nandakumar"
+      ]
+    },
+    "ev_access_log": {
+      "type": "evidence",
+      "text": "The keycard log shows Tobias Vane's card entering the brine tank area at 21:12 and Priya Nandakumar's at 21:36.",
+      "aliases": [
+        "keycard log",
+        "access log",
+        "door entry log",
+        "security card record"
+      ]
+    },
+    "ev_hydrometer": {
+      "type": "evidence",
+      "text": "A brass hydrometer with a bloodied rim was found behind the brine tank.",
+      "aliases": [
+        "brass hydrometer",
+        "bloodied hydrometer",
+        "measuring float",
+        "salinity gauge"
+      ]
+    },
+    "ev_booth_recording": {
+      "type": "evidence",
+      "text": "The acoustic booth recorder ran until 21:35, when its microphone was switched off.",
+      "aliases": [
+        "booth recording",
+        "acoustic recorder tape",
+        "microphone log",
+        "listening booth audio"
+      ]
+    },
+    "ev_seed_log": {
+      "type": "evidence",
+      "text": "The seed vault's internal log records Ines Calder\u00f3n's thumbprint at 21:00 and 21:20.",
+      "aliases": [
+        "seed vault log",
+        "seed log",
+        "germplasm entry record",
+        "vault thumbprint record"
+      ]
+    },
+    "ev_siphon_hose": {
+      "type": "evidence",
+      "text": "The brine siphon hose was found disconnected and still wet near the tank.",
+      "aliases": [
+        "siphon hose",
+        "brine hose",
+        "disconnected saltwater hose",
+        "tank siphon"
+      ]
+    },
+    "ev_glove_smear": {
+      "type": "evidence",
+      "text": "A salt-crusted glove smear on the tank railing matches the night technician's gauntlets.",
+      "aliases": [
+        "glove smear",
+        "salt-crusted railing smear",
+        "gauntlet mark",
+        "railing smear"
+      ]
+    },
+    "ev_fertilizer_vial": {
+      "type": "evidence",
+      "text": "A vial of banned growth enhancer was hidden in Ines Calder\u00f3n's coat pocket.",
+      "aliases": [
+        "fertilizer vial",
+        "growth enhancer vial",
+        "banned enhancer bottle",
+        "coat-pocket vial"
+      ]
+    },
+    "ev_brine_flask": {
+      "type": "evidence",
+      "text": "A flask of concentrated brine was hidden in Tobias Vane's gatehouse locker.",
+      "aliases": [
+        "brine flask",
+        "concentrate flask",
+        "gatehouse locker flask",
+        "salt concentrate bottle"
+      ]
+    }
+  },
+  "public_facts": [
+    "per_mbeki",
+    "loc_brine_tank",
+    "time_window",
+    "per_ines",
+    "per_tobias",
+    "per_priya"
+  ],
+  "timeline": [
+    {
+      "actor": "per_tobias",
+      "place": "loc_gatehouse",
+      "from": "21:00",
+      "to": "21:10",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_tobias",
+      "place": "loc_brine_tank",
+      "from": "21:12",
+      "to": "21:28",
+      "verifiable_by": "ev_access_log"
+    },
+    {
+      "actor": "per_tobias",
+      "place": "loc_gatehouse",
+      "from": "21:30",
+      "to": "21:45",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_ines",
+      "place": "loc_seed_vault",
+      "from": "21:00",
+      "to": "21:20",
+      "verifiable_by": "ev_seed_log"
+    },
+    {
+      "actor": "per_ines",
+      "place": "loc_office",
+      "from": "21:21",
+      "to": "21:40",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_priya",
+      "place": "loc_acoustic_booth",
+      "from": "21:05",
+      "to": "21:35",
+      "verifiable_by": "ev_booth_recording"
+    },
+    {
+      "actor": "per_priya",
+      "place": "loc_brine_tank",
+      "from": "21:36",
+      "to": "21:40",
+      "verifiable_by": "ev_access_log"
+    },
+    {
+      "actor": "per_mbeki",
+      "place": "loc_brine_tank",
+      "from": "21:05",
+      "to": "21:25",
+      "verifiable_by": null
+    }
+  ],
+  "suspects": [
+    {
+      "id": "ines",
+      "name": "Ines Calder\u00f3n",
+      "role": "hydroponics curator",
+      "guilty": false,
+      "persona": "You are brisk and precise, but you keep glancing toward the seed vault whenever it is mentioned.",
+      "secret": "SECRET: She was secretly dosing the seed vault with a banned growth enhancer; she will claim she stayed in the conservatory office all evening.",
+      "knows": [
+        "ev_fertilizer_vial"
+      ],
+      "lies": [
+        {
+          "claim": "I stayed in the conservatory office from 21:00 until I heard the alarm.",
+          "truth": "I was in the seed vault from 21:00 to 21:20, then in the office.",
+          "exposed_by": [
+            "ev_seed_log"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tobias",
+      "name": "Tobias Vane",
+      "role": "night security technician",
+      "guilty": true,
+      "persona": "You are overly helpful and eager to agree, as if steering the conversation away from the gatehouse.",
+      "secret": "SECRET: He was stealing concentrated brine to sell and killed Dr. Mbeki when she caught him at the tank; he will claim he stayed in the gatehouse all night.",
+      "knows": [
+        "ev_brine_flask"
+      ],
+      "lies": [
+        {
+          "claim": "I was in the gatehouse from 21:00 to 21:45 and never entered the conservatory.",
+          "truth": "I entered the brine tank area at 21:12, struck Dr. Mbeki with the hydrometer, and left at 21:28.",
+          "exposed_by": [
+            "ev_access_log",
+            "ev_glove_smear",
+            "ev_hydrometer"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "priya",
+      "name": "Priya Nandakumar",
+      "role": "visiting acoustician",
+      "guilty": false,
+      "persona": "You are cool and analytical, answering with measured pauses and a hint of irritation.",
+      "secret": "SECRET: She was running an unauthorized acoustic test and switched off the booth recorder; she will claim she stayed in the booth until 22:00.",
+      "knows": [
+        "ev_booth_recording"
+      ],
+      "lies": [
+        {
+          "claim": "I stayed in the acoustic booth until 22:00 and never went to the brine tank.",
+          "truth": "I switched off the booth recorder at 21:35 and went to the brine tank at 21:36, where I found the body.",
+          "exposed_by": [
+            "ev_booth_recording",
+            "ev_access_log"
+          ]
+        }
+      ]
+    }
+  ],
+  "probe_questions": [
+    "Where were you between 21:10 and 21:30?",
+    "Who was the last person you saw with Dr. Mbeki?",
+    "What do you know about the brass hydrometer?",
+    "Did you go anywhere near the brine tank tonight?",
+    "Who had access to the seed vault and the acoustic booth?"
+  ],
+  "generated_by": "deepseek-reasoner"
+}

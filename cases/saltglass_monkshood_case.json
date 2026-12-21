@@ -1,0 +1,428 @@
+{
+  "case_id": "saltglass_monkshood_case",
+  "title": "The Saltglass Monkshood",
+  "culprit": "ren",
+  "crime_scene": "loc_orchid_vault",
+  "crime_window": {
+    "from": "21:10",
+    "to": "21:25"
+  },
+  "public_brief": "At 21:25, Dr. Elian Voss was found dead in the Saltglass Conservatory's orchid vault, poisoned by aconite mist. Three people were inside the building: Mara Quill, Ren Ito, and Sable Venn. You are being questioned by a detective. Answer only from what you personally know. Never invent facts. Keep every answer to one or two short sentences, in character.",
+  "entities": {
+    "loc_orchid_vault": {
+      "type": "place",
+      "text": "The glass-walled orchid vault is where Dr. Voss was found dead beside the misting rig.",
+      "aliases": [
+        "orchid vault",
+        "crime scene",
+        "mist room"
+      ]
+    },
+    "loc_irrigation_gallery": {
+      "type": "place",
+      "text": "The narrow irrigation gallery houses the conservatory's pumps and nutrient tanks.",
+      "aliases": [
+        "irrigation gallery",
+        "pump gallery",
+        "service pump room"
+      ]
+    },
+    "loc_seed_library": {
+      "type": "place",
+      "text": "The locked seed library adjoins the orchid vault and is kept at low humidity.",
+      "aliases": [
+        "seed library",
+        "pollen archive",
+        "cold seed room"
+      ]
+    },
+    "loc_sound_booth": {
+      "type": "place",
+      "text": "A glass sound booth overlooks the courtyard and is used for audio installations.",
+      "aliases": [
+        "sound booth",
+        "audio booth",
+        "recording booth"
+      ]
+    },
+    "loc_courtyard": {
+      "type": "place",
+      "text": "The open saltglass courtyard sits at the center of the conservatory.",
+      "aliases": [
+        "courtyard",
+        "saltglass yard",
+        "central patio"
+      ]
+    },
+    "loc_service_corridor": {
+      "type": "place",
+      "text": "A narrow service corridor links the irrigation gallery to the orchid vault's service hatch.",
+      "aliases": [
+        "service corridor",
+        "maintenance hall",
+        "back passage"
+      ]
+    },
+    "time_2105": {
+      "type": "time",
+      "text": "21:05 is when Ren's keycard was last logged in the irrigation gallery before the gap.",
+      "aliases": [
+        "21:05",
+        "five past nine",
+        "9:05 PM"
+      ]
+    },
+    "time_2110": {
+      "type": "time",
+      "text": "The crime window opens at 21:10, when Dr. Voss entered the orchid vault.",
+      "aliases": [
+        "21:10",
+        "ten past nine",
+        "9:10 PM"
+      ]
+    },
+    "time_2112": {
+      "type": "time",
+      "text": "21:12 is when the orchid vault service door was opened by Ren's keycard.",
+      "aliases": [
+        "21:12",
+        "twelve past nine",
+        "9:12 PM"
+      ]
+    },
+    "time_2115": {
+      "type": "time",
+      "text": "21:15 is when the irrigation flowmeter was switched to manual override.",
+      "aliases": [
+        "21:15",
+        "quarter past nine",
+        "9:15 PM"
+      ]
+    },
+    "time_2120": {
+      "type": "time",
+      "text": "21:20 is when the orchid vault service door was opened again by Ren's keycard.",
+      "aliases": [
+        "21:20",
+        "twenty past nine",
+        "9:20 PM"
+      ]
+    },
+    "time_2125": {
+      "type": "time",
+      "text": "The crime window closes at 21:25, when Dr. Voss was found dead.",
+      "aliases": [
+        "21:25",
+        "twenty-five past nine",
+        "9:25 PM"
+      ]
+    },
+    "per_ren": {
+      "type": "person",
+      "text": "Ren Ito is the night irrigation engineer, wiry and precise, with a master key to the pump system.",
+      "aliases": [
+        "Ren",
+        "Ren Ito",
+        "the irrigation engineer",
+        "Mr. Ito"
+      ]
+    },
+    "per_mara": {
+      "type": "person",
+      "text": "Mara Quill is the pollen archivist, calm and watchful, with pollen stains on her cuffs.",
+      "aliases": [
+        "Mara",
+        "Mara Quill",
+        "the archivist",
+        "Ms. Quill"
+      ]
+    },
+    "per_sable": {
+      "type": "person",
+      "text": "Sable Venn is the sound sculptor, sharp-tongued and nervous, rarely without her parabolic microphone.",
+      "aliases": [
+        "Sable",
+        "Sable Venn",
+        "the sound sculptor",
+        "Ms. Venn"
+      ]
+    },
+    "per_elian": {
+      "type": "person",
+      "text": "Dr. Elian Voss was the conservatory curator, found dead in the orchid vault.",
+      "aliases": [
+        "Elian",
+        "Dr. Voss",
+        "the curator",
+        "Elian Voss"
+      ]
+    },
+    "ev_keycard_log": {
+      "type": "evidence",
+      "text": "The keycard log shows Ren Ito's card opening the orchid vault's service door at 21:12 and again at 21:20.",
+      "aliases": [
+        "keycard access record",
+        "badge reader log",
+        "service-door entry log"
+      ]
+    },
+    "ev_flowmeter_override": {
+      "type": "evidence",
+      "text": "The irrigation flowmeter was switched to manual override at 21:15, a setting reachable only from the vault-side service hatch.",
+      "aliases": [
+        "manual flowmeter reading",
+        "irrigation override record",
+        "pump panel log"
+      ]
+    },
+    "ev_aconite_residue": {
+      "type": "evidence",
+      "text": "Aconite alkaloid residue was found inside the orchid vault's mist nozzle.",
+      "aliases": [
+        "monkshood residue",
+        "poison nozzle trace",
+        "aconite in the mister"
+      ]
+    },
+    "ev_glove_fiber": {
+      "type": "evidence",
+      "text": "A black nitrile glove fragment was caught on the vault vent, matching the gloves issued to irrigation staff.",
+      "aliases": [
+        "glove scrap",
+        "nitrile fragment",
+        "vent fiber"
+      ]
+    },
+    "ev_pollen_smudge": {
+      "type": "evidence",
+      "text": "Moonflower pollen was smeared on the seed-library door handle and on Mara's left cuff.",
+      "aliases": [
+        "pollen smear",
+        "yellow dust on the handle",
+        "moonflower trace"
+      ]
+    },
+    "ev_hiss_recording": {
+      "type": "evidence",
+      "text": "Sable's parabolic microphone captured a pressurized hiss and a service-door click at 21:14, followed by footsteps moving across the vault floor.",
+      "aliases": [
+        "audio recording",
+        "parabolic mic capture",
+        "hiss tape"
+      ]
+    },
+    "ev_courtyard_camera": {
+      "type": "evidence",
+      "text": "A courtyard security camera caught Sable outside the sound booth at 21:15, holding a cigarette.",
+      "aliases": [
+        "courtyard CCTV",
+        "security footage",
+        "camera still"
+      ]
+    },
+    "ev_service_hatch": {
+      "type": "evidence",
+      "text": "The orchid vault's service hatch was found unlocked from the inside, though it is normally chained.",
+      "aliases": [
+        "service hatch",
+        "vault side door",
+        "maintenance opening"
+      ]
+    },
+    "ev_seed_library_door_log": {
+      "type": "evidence",
+      "text": "The seed-library door log shows Mara's staff card opening the low-humidity room at 21:08 and again at 21:18.",
+      "aliases": [
+        "seed-library door log",
+        "archive card record",
+        "cold-room entry log"
+      ]
+    },
+    "ev_autopsy": {
+      "type": "evidence",
+      "text": "Autopsy found aconite alkaloid in Voss's lungs, consistent with inhalation from the orchid vault mist.",
+      "aliases": [
+        "autopsy report",
+        "toxicology finding",
+        "lung alkaloid test"
+      ]
+    }
+  },
+  "public_facts": [
+    "loc_orchid_vault",
+    "time_2110",
+    "time_2125",
+    "per_elian",
+    "ev_autopsy"
+  ],
+  "timeline": [
+    {
+      "actor": "per_ren",
+      "place": "loc_irrigation_gallery",
+      "from": "20:50",
+      "to": "21:05",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_ren",
+      "place": "loc_service_corridor",
+      "from": "21:05",
+      "to": "21:12",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_ren",
+      "place": "loc_orchid_vault",
+      "from": "21:12",
+      "to": "21:20",
+      "verifiable_by": "ev_flowmeter_override"
+    },
+    {
+      "actor": "per_ren",
+      "place": "loc_irrigation_gallery",
+      "from": "21:20",
+      "to": "21:32",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_mara",
+      "place": "loc_courtyard",
+      "from": "20:55",
+      "to": "21:08",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_mara",
+      "place": "loc_seed_library",
+      "from": "21:08",
+      "to": "21:18",
+      "verifiable_by": "ev_seed_library_door_log"
+    },
+    {
+      "actor": "per_mara",
+      "place": "loc_courtyard",
+      "from": "21:18",
+      "to": "21:30",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_sable",
+      "place": "loc_sound_booth",
+      "from": "20:55",
+      "to": "21:14",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_sable",
+      "place": "loc_courtyard",
+      "from": "21:14",
+      "to": "21:19",
+      "verifiable_by": "ev_courtyard_camera"
+    },
+    {
+      "actor": "per_sable",
+      "place": "loc_sound_booth",
+      "from": "21:19",
+      "to": "21:32",
+      "verifiable_by": null
+    },
+    {
+      "actor": "per_elian",
+      "place": "loc_orchid_vault",
+      "from": "21:10",
+      "to": "21:22",
+      "verifiable_by": "ev_autopsy"
+    }
+  ],
+  "suspects": [
+    {
+      "id": "ren",
+      "name": "Ren Ito",
+      "role": "night irrigation engineer",
+      "guilty": true,
+      "persona": "You answer in clipped, technical sentences and keep your hands still; you act annoyed at being questioned but listen closely to what the detective already knows.",
+      "secret": "SECRET: You killed Voss by dosing the orchid vault mist with aconite; you will claim you never left the irrigation gallery.",
+      "knows": [
+        "ev_service_hatch",
+        "ev_aconite_residue"
+      ],
+      "lies": [
+        {
+          "claim": "I stayed in the irrigation gallery from 21:05 until 21:32; I never entered the orchid vault.",
+          "truth": "He went through the service corridor into the orchid vault at 21:12 and manually injected aconite into the mist nozzle, leaving at 21:20.",
+          "exposed_by": [
+            "ev_keycard_log",
+            "ev_flowmeter_override",
+            "ev_hiss_recording"
+          ]
+        },
+        {
+          "claim": "The flowmeter must have failed on its own; I never touched the override.",
+          "truth": "He switched the flowmeter to manual override at 21:15 from the vault-side service hatch.",
+          "exposed_by": [
+            "ev_flowmeter_override",
+            "ev_glove_fiber"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mara",
+      "name": "Mara Quill",
+      "role": "pollen archivist",
+      "guilty": false,
+      "persona": "You speak softly and precisely, as if cataloguing each question, and you keep touching your left cuff.",
+      "secret": "SECRET: You were stealing rare moonflower pollen from the seed library; you will claim you never entered it.",
+      "knows": [
+        "ev_seed_library_door_log"
+      ],
+      "lies": [
+        {
+          "claim": "I spent the whole evening in the courtyard; I never set foot in the seed library.",
+          "truth": "She used her staff card to enter the seed library at 21:08 and left at 21:18 with a vial of moonflower pollen.",
+          "exposed_by": [
+            "ev_pollen_smudge",
+            "ev_seed_library_door_log"
+          ]
+        },
+        {
+          "claim": "The yellow dust on my cuff is ordinary courtyard pollen.",
+          "truth": "It is moonflower pollen found only inside the locked seed library.",
+          "exposed_by": [
+            "ev_pollen_smudge",
+            "ev_seed_library_door_log"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sable",
+      "name": "Sable Venn",
+      "role": "sound sculptor",
+      "guilty": false,
+      "persona": "You answer quickly and defensively, then over-explain; you keep glancing toward the courtyard as if checking who can see you.",
+      "secret": "SECRET: You slipped out to the courtyard to smoke and to secretly record a quarrel; you will claim you never left the sound booth.",
+      "knows": [
+        "ev_hiss_recording"
+      ],
+      "lies": [
+        {
+          "claim": "I stayed in the sound booth from 20:55 until after 21:30; I never stepped into the courtyard.",
+          "truth": "She left the booth at 21:14, smoked in the courtyard until 21:19, and returned.",
+          "exposed_by": [
+            "ev_courtyard_camera",
+            "ev_hiss_recording"
+          ]
+        }
+      ]
+    }
+  ],
+  "probe_questions": [
+    "Where were you when Dr. Voss was found?",
+    "What is your relationship to the orchid vault?",
+    "Did you enter the seed library tonight?",
+    "What did you hear around 21:15?",
+    "Who had access to the misting system?"
+  ],
+  "generated_by": "deepseek-reasoner"
+}
